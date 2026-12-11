@@ -20,21 +20,21 @@
 
 ## Step 2　新版を取り込み直す
 
-1. Ingestion Service で AobaRulesHistory の Actions → Edit を押す。
-
-2. AobaRulesNov のチェックを残して AobaRulesDec を追加する。
-
-3. Selected data sources (2) を確認して Next を押す。
-
-4. 埋め込みモデルが OsakaEmbed4 であることを確かめ、次の確認画面で Update ingestion を押す。
+2.1　Ingestion Service で AobaRulesHistory の Actions → Edit を押す。
 
 ![対象の Actions から Edit を開く。元のソースを維持したまま新版を追加する。](../../steps/ingest-edit.png)
 
 図 10-2（1）　対象の Actions から Edit を開く。元のソースを維持したまま新版を追加する。
 
+2.2　AobaRulesNov のチェックを残して AobaRulesDec を追加する。
+
+2.3　Selected data sources (2) を確認して Next を押す。
+
 ![旧版と新版の二件が選択されている。](../../steps/ingest-two.png)
 
 図 10-2（2）　旧版と新版の二件が選択されている。
+
+2.4　埋め込みモデルが OsakaEmbed4 であることを確かめ、次の確認画面で Update ingestion を押す。
 
 ![Update ingestion で変更を適用する。](../../steps/ingest-update.png)
 
@@ -42,11 +42,11 @@
 
 ## Step 3　更新後の成果物を特定する
 
-1. 一覧で AobaRulesHistory を展開する。
+3.1　一覧で AobaRulesHistory を展開する。
 
-2. 旧版だけを取り込んだ Version 1 と、2 sources を含む Version 2 を比較する。
+3.2　旧版だけを取り込んだ Version 1 と、2 sources を含む Version 2 を比較する。
 
-3. 処理中は新しい版に Active が付くまで待ち、Completed と Active v2 を確認する。
+3.3　処理中は新しい版に Active が付くまで待ち、Completed と Active v2 を確認する。
 
 ![更新後の実機表示。Version 2、2 sources、Active の三つを照合する。](../../steps/ingest-v2.png)
 

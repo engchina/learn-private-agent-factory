@@ -10,9 +10,9 @@
 
 ## Step 1　提供側のAgent Cardを確認する
 
-1. 提供側の A2A → Agent Factory agents で対象の公開フローを確認する。
+1.1　提供側の A2A → Agent Factory agents で対象の公開フローを確認する。
 
-2. 準備状態と利用範囲を確認して演習用のA2A公開を有効にし、Agent Cardの場所を控える。
+1.2　準備状態と利用範囲を確認して演習用のA2A公開を有効にし、Agent Cardの場所を控える。
 
 ![提供側は Agent Factory agents を開く。](../../steps/a2a-provider.png)
 
@@ -20,9 +20,9 @@
 
 ## Step 2　利用側で相手を登録する
 
-1. 利用側の External agents → Add external agent にそのCardを指定し、検出された名称・機能・認証を確認する。
+2.1　利用側の External agents → Add external agent にそのCardを指定し、検出された名称・機能・認証を確認する。
 
-2. 研修用接続を保存する。
+2.2　研修用接続を保存する。
 
 ![① Add external agent で相手側の登録を始める。](../../steps/a2a-register.png)
 
@@ -34,9 +34,9 @@
 
 ## Step 3　予約照会を委ねる
 
-1. 利用側のAgent Builderで External Agent を選び、登録済みAgentに「PJ02、2026-12-12の予約を確認」と依頼する。
+3.1　利用側のAgent Builderで External Agent を選び、登録済みAgentに「PJ02、2026-12-12の予約を確認」と依頼する。
 
-2. 提供側がB01を照会可能な構成であることを事前に確認する。
+3.2　提供側がB01を照会可能な構成であることを事前に確認する。
 
 [台帳照合の実習ファイル](../../../実習/台帳を照合.py)　教材ZIPを展開し、ルートで python 実習/台帳を照合.py を起動する。表示されたローカルURLを開き、下図の演習名と入力値で「照合する」を押す。「実行するSQL」を開くと問い合わせ式を読める。
 

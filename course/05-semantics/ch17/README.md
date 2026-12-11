@@ -10,9 +10,9 @@
 
 ## Step 1　対象スキーマを選ぶ
 
-1. Deep NL2SQL → Create agent で研修DBとスキーマを選び、注文・請求に範囲を限定する。
+1.1　Deep NL2SQL → Create agent で研修DBとスキーマを選び、注文・請求に範囲を限定する。
 
-2. モデルとペルソナを控える。
+1.2　モデルとペルソナを控える。
 
 ![① 対象スキーマを選ぶ。](../../steps/nl-schema.png)
 
@@ -20,15 +20,15 @@
 
 ## Step 2　最初の回答を保存する
 
-1. Messages で「2026年12月の売上を教えて」と尋ねる。
+2.1　Messages で「2026年12月の売上を教えて」と尋ねる。
 
-2. 確認質問があったらその内容を保存し、回答時の定義を記録する。
+2.2　確認質問があったらその内容を保存し、回答時の定義を記録する。
 
 ## Step 3　SQLと活動履歴を読む
 
-1. Review SQL Query と Agent activity を開き、対象金額、日付列、取消条件を記録する。
+3.1　Review SQL Query と Agent activity を開き、対象金額、日付列、取消条件を記録する。
 
-2. SQL Database User で SQL Executor が利用できれば読取SQLを照合する。
+3.2　SQL Database User で SQL Executor が利用できれば読取SQLを照合する。
 
 [台帳照合の実習ファイル](../../../実習/台帳を照合.py)　教材ZIPを展開し、ルートで python 実習/台帳を照合.py を起動する。表示されたローカルURLを開き、下図の演習名と入力値で「照合する」を押す。「実行するSQL」を開くと問い合わせ式を読める。
 

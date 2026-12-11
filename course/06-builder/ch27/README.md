@@ -10,9 +10,9 @@
 
 ## Step 1　公開フローの呼出情報を確認する
 
-1. AobaDeskをPublishし、チャットの Integration options でAgent IDと利用できる認証方式を確認する。
+1.1　AobaDeskをPublishし、チャットの Integration options でAgent IDと利用できる認証方式を確認する。
 
-2. Sample Code の対象が今回のCustom Workflowかを確かめる。
+1.2　Sample Code の対象が今回のCustom Workflowかを確かめる。
 
 ![公開対象が AobaDeskIntake であることを確認し、Confirm。](../../steps/flow-publish.png)
 
@@ -28,11 +28,11 @@
 
 ## Step 2　RESTで一件送る
 
-1. 「連携/呼出例.py」の説明に従い、まずrestモードでQ01を送る。
+2.1　「連携/呼出例.py」の説明に従い、まずrestモードでQ01を送る。
 
-2. キーは環境変数から読み、画面や教材に転記しない。
+2.2　キーは環境変数から読み、画面や教材に転記しない。
 
-3. エラーなら公開状態、キーの対象Agent、TLSを順に確認する。
+2.3　エラーなら公開状態、キーの対象Agent、TLSを順に確認する。
 
 ![Sample Code を開き、自分のフロー用の呼び方を読む。](../../steps/integration-sample.png)
 
@@ -44,9 +44,9 @@
 
 ## Step 3　SDKで同じ入力を送る
 
-1. PAFの配布キットに含まれる対応版SDK wheelを仮想環境に導入する。
+3.1　PAFの配布キットに含まれる対応版SDK wheelを仮想環境に導入する。
 
-2. 同じスクリプトのsdkモードでPAFユーザーとしてログインし、同じAgent IDと入力で実行する。
+3.2　同じスクリプトのsdkモードでPAFユーザーとしてログインし、同じAgent IDと入力で実行する。
 
 ![Integration options で Agent ID for SDK を選び、スクリプトに渡すIDを取得する。](../../steps/sdk-id-tab.png)
 

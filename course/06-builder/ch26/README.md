@@ -10,9 +10,9 @@
 
 ## Step 1　MCPサーバーの接続を設定する
 
-1. MCP Servers → Add MCP server で研修用URL・認証方式を指定し、接続をテストして保存する。
+1.1　MCP Servers → Add MCP server で研修用URL・認証方式を指定し、接続をテストして保存する。
 
-2. 公開ツール一覧で機器番号と日付を引数に取る読取ツールを確認する。
+1.2　公開ツール一覧で機器番号と日付を引数に取る読取ツールを確認する。
 
 ![① サーバー名　② 研修用の接続URLを入力する。](../../steps/mcp-fields.png)
 
@@ -24,11 +24,11 @@
 
 ## Step 2　在庫確認の引数を渡す
 
-1. AobaDeskの演習コピーでMCPツールを選ぶ。
+2.1　AobaDeskの演習コピーでMCPツールを選ぶ。
 
-2. 同梱版の check_booking には equipment=「PJ01」、requested_date=「2026-12-12」を渡す。
+2.2　同梱版の check_booking には equipment=「PJ01」、requested_date=「2026-12-12」を渡す。
 
-3. 台帳の確定予約データと照合する。
+2.3　台帳の確定予約データと照合する。
 
 [台帳照合の実習ファイル](../../../実習/台帳を照合.py)　教材ZIPを展開し、ルートで python 実習/台帳を照合.py を起動する。表示されたローカルURLを開き、下図の演習名と入力値で「照合する」を押す。「実行するSQL」を開くと問い合わせ式を読める。
 
@@ -38,13 +38,13 @@
 
 ## Step 3　成功時と失敗時を比べる
 
-1. 接続先の名前が誤っている場合を試す。
+3.1　接続先の名前が誤っている場合を試す。
 
-2. Add MCP server に戻り、試験名を AobaUnavailable、URL を https://aoba-training.invalid/mcp、Authentication mode を Direct として Test connection を押す。
+3.2　Add MCP server に戻り、試験名を AobaUnavailable、URL を https://aoba-training.invalid/mcp、Authentication mode を Direct として Test connection を押す。
 
-3. エラーの Unable to resolve destination host を確認し、Cancel で閉じる。
+3.3　エラーの Unable to resolve destination host を確認し、Cancel で閉じる。
 
-4. 利用者への回答には「予約状況を照会できないため、延長可否は担当者が確認します」と記載する。
+3.4　利用者への回答には「予約状況を照会できないため、延長可否は担当者が確認します」と記載する。
 
 ![到達しない研修用ホストでの接続テスト。宛先名を解決できないエラーが出た。](../../steps/mcp-failure.png)
 

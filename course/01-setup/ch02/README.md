@@ -8,11 +8,11 @@
 
 ## Step 1　Wallet でDBを登録する
 
-1. Data Sources → Add data source → Database を開く。
+1.1　Data Sources → Add data source → Database を開く。
 
-2. 名称を Aoba Rental DB とし、Wallet 接続ならZIPを選んでサービス別名を指定する。
+1.2　名称を Aoba Rental DB とし、Wallet 接続ならZIPを選んでサービス別名を指定する。
 
-3. 接続ユーザーとパスワードを入力し、Test connection → Add database source を実行する。
+1.3　接続ユーザーとパスワードを入力し、Test connection → Add database source を実行する。
 
 ![① DB接続を表示する。　② PDFを扱うときは File sources に切り替える。](../../steps/source-list.png)
 
@@ -32,29 +32,29 @@
 
 ## Step 2　規約PDFを分けて登録する
 
-1. Data Sources → File sources → Add data source を開く。
+2.1　Data Sources → File sources → Add data source を開く。
 
-2. Source type が File Source であることを確認する。
+2.2　Source type が File Source であることを確認する。
 
-3. Source name に AobaRulesDec、Description に「研修用の架空資料。2026年12月版。」と入力する。
-
-4. Upload files from your system で 貸出規約・新版.pdf を選ぶ。
-
-5. ファイル名を確認して Add file source を押す。
-
-6. 旧版は AobaRulesNov、法人特約は AobaCorporateTerms として別々に登録し、各ファイルの Completed を確認する。
+2.3　Source name に AobaRulesDec、Description に「研修用の架空資料。2026年12月版。」と入力する。
 
 ![File Source の名前と説明を入力する。](../../steps/file-fields.png)
 
 図 2-2（1）　File Source の名前と説明を入力する。
 
+2.4　Upload files from your system で 貸出規約・新版.pdf を選ぶ。
+
 ![対象のPDFを選ぶ。下の行に選んだファイル名が出る。](../../steps/file-upload.png)
 
 図 2-2（2）　対象のPDFを選ぶ。下の行に選んだファイル名が出る。
 
+2.5　ファイル名を確認して Add file source を押す。
+
 ![選択を確かめ、右下の Add file source を押す。](../../steps/file-add.png)
 
 図 2-2（3）　選択を確かめ、右下の Add file source を押す。
+
+2.6　旧版は AobaRulesNov、法人特約は AobaCorporateTerms として別々に登録し、各ファイルの Completed を確認する。
 
 ![三回のアップロード結果。各ファイル名の下に Completed と表示される。](../../steps/three-pdfs.png)
 
@@ -62,19 +62,19 @@
 
 ## Step 3　知識ストアとDBを対応づける
 
-1. Data Sources → AI Knowledge Stores から追加画面を開く。
+3.1　Data Sources → AI Knowledge Stores から追加画面を開く。
 
-2. 名前に AobaKnowledge、説明に「研修用の業務知識」、タイプに Oracle を指定する。
+3.2　名前に AobaKnowledge、説明に「研修用の業務知識」、タイプに Oracle を指定する。
 
-3. 研修DBの Wallet、サービス名と接続資格情報を入力し、Test connection を押す。
+3.3　研修DBの Wallet、サービス名と接続資格情報を入力し、Test connection を押す。
 
-4. Link database sources で第1ステップで登録した接続を選んで保存する。
+3.4　Link database sources で第1ステップで登録した接続を選んで保存する。
 
-5. 実機では接続テストに成功し、保存時に CTXAPP と CTXSYS.CTX_DDL の EXECUTE 権限を求められた。
+3.5　実機では接続テストに成功し、保存時に CTXAPP と CTXSYS.CTX_DDL の EXECUTE 権限を求められた。
 
-6. 同じエラーの場合はDB管理者に表示内容を渡し、付与後に保存を再試行する。
+3.6　同じエラーの場合はDB管理者に表示内容を渡し、付与後に保存を再試行する。
 
-7. 一覧に AobaKnowledge が現れたことを確認して第18章へ進む。
+3.7　一覧に AobaKnowledge が現れたことを確認して第18章へ進む。
 
 ![① 知識ストア　② 対象DB　③ 埋め込みモデル。図の初期値を使うかは研修環境に合わせて判断する。](../../steps/graph-config.png)
 

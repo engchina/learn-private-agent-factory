@@ -10,9 +10,9 @@
 
 ## Step 1　グラフ名と対象DBを指定する
 
-1. Knowledge Workbench → Add a Business Knowledge Graph で AobaBilling を作る。
+1.1　Knowledge Workbench → Add a Business Knowledge Graph で AobaBilling を作る。
 
-2. Overviewに教材の対象期間、利用表、通貨を記入する。
+1.2　Overviewに教材の対象期間、利用表、通貨を記入する。
 
 ![① Overview name に研修用のグラフ名を入力する。](../../steps/graph-name.png)
 
@@ -24,9 +24,9 @@
 
 ## Step 2　請求の定義を書く
 
-1. 請求を対象とする子Topicを作り、Business Knowledge に日付・状態・単位を明記する。
+2.1　請求を対象とする子Topicを作り、Business Knowledge に日付・状態・単位を明記する。
 
-2. 請求番号が1請求行を識別することも加える。
+2.2　請求番号が1請求行を識別することも加える。
 
 [台帳照合の実習ファイル](../../../実習/台帳を照合.py)　教材ZIPを展開し、ルートで python 実習/台帳を照合.py を起動する。表示されたローカルURLを開き、下図の演習名と入力値で「照合する」を押す。「実行するSQL」を開くと問い合わせ式を読める。
 
@@ -36,9 +36,9 @@
 
 ## Step 3　質問と参照SQLを登録する
 
-1. NL/SQL Collection に「11月の確定延長料は？」と対応する参照SQLを登録する。
+3.1　NL/SQL Collection に「11月の確定延長料は？」と対応する参照SQLを登録する。
 
-2. Documents には料金の根拠となる規約を添え、12月の質問は評価用に残す。
+3.2　Documents には料金の根拠となる規約を添え、12月の質問は評価用に残す。
 
 [台帳照合の実習ファイル](../../../実習/台帳を照合.py)　教材ZIPを展開し、ルートで python 実習/台帳を照合.py を起動する。表示されたローカルURLを開き、下図の演習名と入力値で「照合する」を押す。「実行するSQL」を開くと問い合わせ式を読める。
 

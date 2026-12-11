@@ -58,7 +58,7 @@ def load_database():
     db = sqlite3.connect(":memory:")
     db.executescript((DATA/"台帳/初期投入.sql").read_text(encoding="utf-8-sig").replace("VARCHAR2(64 CHAR)", "TEXT").replace("COMMIT;", ""))
     db.executescript("CREATE TABLE DUAL (dummy TEXT); INSERT INTO DUAL VALUES ('X');")
-    for f in sorted(SQL.glob("*.sql")):
+    for f in [SQL/"15_日別集計.sql", SQL/"25_窓口照会.sql"]:
         db.executescript(f.read_text(encoding="utf-8-sig"))
     for table, path in [("問い合わせ票", DATA/"問い合わせ票.csv"), ("採点表", DATA/"検証/採点表.csv")]:
         with path.open(encoding="utf-8-sig", newline="") as f:

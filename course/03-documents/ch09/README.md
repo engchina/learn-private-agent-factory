@@ -10,9 +10,9 @@ Deep Research RAG は完了した取り込みを利用します。ファイル�
 
 ## Step 1　初回の取り込み対象を選ぶ
 
-1. Ingestion Service → Create new ingestion を開く。
+1.1　Ingestion Service → Create new ingestion を開く。
 
-2. 初回は旧版規約だけを含むソースを選び、AobaRulesHistory と名づける。
+1.2　初回は旧版規約だけを含むソースを選び、AobaRulesHistory と名づける。
 
 ![① データの種類で候補を絞る。](../../steps/ingest-filter.png)
 
@@ -28,19 +28,19 @@ Deep Research RAG は完了した取り込みを利用します。ファイル�
 
 ## Step 2　分割条件を記録して開始する
 
-1. Ingestion name に AobaRulesHistory、説明に「研修用の貸出規約・旧版」と入力する。
+2.1　Ingestion name に AobaRulesHistory、説明に「研修用の貸出規約・旧版」と入力する。
 
-2. Split by は Characters、Maximum chunk size は 500、Split condition は Recursively、Normalize は All とする。
-
-3. Preparation strategy は Vector indexing。
-
-4. Embedding model を OsakaEmbed4 (OCI) に切り替える。
-
-5. Next を押し、Review ingestion に OsakaEmbed4 と表示されたら Create ingestion を押す。
+2.2　Split by は Characters、Maximum chunk size は 500、Split condition は Recursively、Normalize は All とする。
 
 ![Chunking configuration で分割単位を確認する。図では Characters。](../../steps/ingest-chunk.png)
 
 図 9-2（1）　Chunking configuration で分割単位を確認する。図では Characters。
+
+2.3　Preparation strategy は Vector indexing。
+
+2.4　Embedding model を OsakaEmbed4 (OCI) に切り替える。
+
+2.5　Next を押し、Review ingestion に OsakaEmbed4 と表示されたら Create ingestion を押す。
 
 ![確認画面の埋め込みモデル名は OsakaEmbed4。](../../steps/ingest-review.png)
 
@@ -48,9 +48,9 @@ Deep Research RAG は完了した取り込みを利用します。ファイル�
 
 ## Step 3　法人特約を別に取り込む
 
-1. 同じ提供元・モデルで法人特約用の AobaCorporate を作成する。
+3.1　同じ提供元・モデルで法人特約用の AobaCorporate を作成する。
 
-2. 各取り込みが COMPLETED となり、利用可能な成果物ができたことを確認する。
+3.2　各取り込みが COMPLETED となり、利用可能な成果物ができたことを確認する。
 
 ![作成直後は処理中。Completed が表示されてから次へ進む。](../../steps/ingest-completed.png)
 
