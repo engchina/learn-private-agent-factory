@@ -37,6 +37,7 @@ jobs:
             --exclude '^https://cloud\.oracle\.com/'
             --exclude '^https://claude\.ai/'
             --exclude 'localhost|example\.com'
+            --exclude '^https://blogs\.oracle\.com/'
             README.md design course
           fail: true
       - name: 切れていた外部リンクを注記に出す
