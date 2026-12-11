@@ -6,25 +6,67 @@
 
 **始める前に**　Agent Builder と生成モデル。受付だけを担当する AobaDesk フローを新規作成する。
 
-## Step 1　受付に使う部品を配置する
+**実機確認の範囲**　3ノードを実機で結び、注文番号のない質問に聞き返すことを確認した。フロー名は AobaDeskIntake。
 
-Components から Chat Input、指示文を与えるPrompt、生成モデルを使うノード、Chat Output を配置する。入力メッセージをPromptの変数に渡し、モデルの応答を出力へ結ぶ。
+## Step 1　三つの部品を二本の線で結ぶ
+
+1. Agent Builder の空のキャンバスで Components から Chat input、Agent、Chat output を左右に並べる。
+
+2. Agent の Select LLM to use で OsakaGPTOSS120B (oci) を選ぶ。
+
+3. Chat input の Output を Agent の Prompt 左側の青い端子へドラッグする。
+
+4. 次に Agent の Message 出力を Chat output の Message 入力へドラッグする。
+
+5. 二本の線がつながったことを確認する。
 
 ![① Chat Input と入力し、下の検索結果から部品を選ぶ。](../../steps/builder-search.png)
 
-図 24-1　① Chat Input と入力し、下の検索結果から部品を選ぶ。
+図 24-1（1）　① Chat Input と入力し、下の検索結果から部品を選ぶ。
 
-## Step 2　不足項目を尋ねる指示を書く
+![Chat input の Output から、Agent の Prompt 左の青い端子までドラッグする。](../../steps/wire-in.png)
 
-指示に「入力に注文番号がなければ番号だけを尋ねる。希望日がなければ年月日を尋ねる。両方あれば受付票としてそのまま返す。延長可否はまだ判定しない」と書く。
+図 24-1（2）　Chat input の Output から、Agent の Prompt 左の青い端子までドラッグする。
 
-## Step 3　三種類の入力で試す
+![Agent の Message から Chat output の Message に結ぶ。](../../steps/wire-out.png)
 
-PlaygroundでQ01、Q03、存在しない番号R999を順に入力する。R999は受付票に転記できるが、注文の存在確認は次章のDB照会が担う。
+図 24-1（3）　Agent の Message から Chat output の Message に結ぶ。
 
-![① 試す場所は Playground。　② 公開は Publish。図はフローを組む前の状態。](../../steps/builder-play.png)
+![左から Chat input、中央に Agent、右に Chat output。2本の線を指でたどる。](../../steps/flow-overview.png)
 
-図 24-3　① 試す場所は Playground。　② 公開は Publish。図はフローを組む前の状態。
+図 24-1（4）　左から Chat input、中央に Agent、右に Chat output。2本の線を指でたどる。
+
+## Step 2　Agentに受付条件を記入する
+
+1. Agent の Custom instructions に「注文番号がなければ番号を尋ねる。希望日がなければ年月日を尋ねる。延長可否はまだ決めない。」と入力する。
+
+2. フロー名横の Edit から名前を AobaDeskIntake とし、Save changes を押す。
+
+![Custom instructions に注文番号と希望日を尋ねる条件を入力する。](../../steps/builder-instruction.png)
+
+図 24-2　Custom instructions に注文番号と希望日を尋ねる条件を入力する。
+
+## Step 3　入力と実機回答を照合する
+
+1. Playground を開き、「展示会が延びました。明日まで借りられますか。」を入力して Send Message を押す。
+
+2. Orphan node detected in graph と表示されたら Builder に戻り、Step 1 の二本の線と端子を照合して再実行する。
+
+3. 実機では注文番号と希望日を尋ねる回答が返った。
+
+4. 続いてQ01とR999を試し、受付段階で可否まで答えていないか確かめる。
+
+![注文番号を含まないQ03を入力する。](../../steps/desk-question.png)
+
+図 24-3（1）　注文番号を含まないQ03を入力する。
+
+![線が足りないときの実機応答。二つの接続先を見直す。](../../steps/orphan-node.png)
+
+図 24-3（2）　線が足りないときの実機応答。二つの接続先を見直す。
+
+![Playground の実機回答。注文番号と希望日を尋ねている。](../../steps/desk-answer.png)
+
+図 24-3（3）　Playground の実機回答。注文番号と希望日を尋ねている。
 
 ## 確認すること
 

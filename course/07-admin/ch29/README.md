@@ -10,11 +10,19 @@
 
 ## Step 1　別セッションでSSOを試す
 
-Application Settings → SSO settings で研修用IdPを追加する。画面のコールバックURLをIdP側の登録と照合し、既存管理セッションを保ったまま別のテストセッションでログインする。
+1. Application Settings → SSO settings で研修用IdPを追加する。
+
+2. 画面のコールバックURLをIdP側の登録と照合し、既存管理セッションを保ったまま別のテストセッションでログインする。
+
+![SSO登録の先頭でプロバイダーと接続名を指定する。](../../steps/sso-form.png)
+
+図 29-1　SSO登録の先頭でプロバイダーと接続名を指定する。
 
 ## Step 2　通知用SMTPを設定する
 
-SMTP configuration で演習サーバー・ポート・送信元・認証を設定する。SMTPを使う演習用通知を発生させ、受信箱の時刻と件名を記録する。
+1. SMTP configuration で演習サーバー・ポート・送信元・認証を設定する。
+
+2. SMTPを使う演習用通知を発生させ、受信箱の時刻と件名を記録する。
 
 ![① Add SMTP server で通知用の接続先を設定する。](../../steps/smtp-entry.png)
 
@@ -22,7 +30,17 @@ SMTP configuration で演習サーバー・ポート・送信元・認証を設�
 
 ## Step 3　プロキシを通る経路を確認する
 
-Proxy Settings でプロキシ対象と除外する内部宛先を確認する。変更前後で許可済みの外部接続と内部DB接続を各1件試す。
+1. Proxy Settings を開く。
+
+2. Allow Insecure Http Urls、Allow User Supplied Proxy、Block Private Outbound Urls の各行を読む。
+
+3. 講師が許可した接続先のURLについて、どの規則が関係するか記録する。
+
+4. 共有環境では現在の設定のまま確認する。
+
+![Allow Insecure Http Urls、Allow User Supplied Proxy、Block Private Outbound Urls の行を確認する。](../../steps/proxy-policy.png)
+
+図 29-3　Allow Insecure Http Urls、Allow User Supplied Proxy、Block Private Outbound Urls の行を確認する。
 
 ## 確認すること
 

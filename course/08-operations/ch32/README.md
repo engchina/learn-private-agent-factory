@@ -8,7 +8,9 @@
 
 ## Step 1　研修用グループを確認する
 
-User Management のユーザー一覧で、認証方式、状態、ロールを記録する。Manage user groups で研修用の窓口グループとそのメンバーを確認する。
+1. User Management のユーザー一覧で、認証方式、状態、ロールを記録する。
+
+2. Manage user groups で研修用の窓口グループとそのメンバーを確認する。
 
 ![① 新しい研修用グループが必要なときの作成入口。](../../steps/group-entry.png)
 
@@ -20,11 +22,21 @@ Resource Management → Resource access で演習リソースを選び、Users �
 
 ![① Resource type を目的の資源に合わせる。](../../steps/resource-filter.png)
 
-図 32-2　① Resource type を目的の資源に合わせる。
+図 32-2（1）　① Resource type を目的の資源に合わせる。
+
+![AobaRulesDec の Users タブ。追加のユーザーに直接アクセス権を付与していない状態。](../../steps/access-none.png)
+
+図 32-2（2）　AobaRulesDec の Users タブ。追加のユーザーに直接アクセス権を付与していない状態。
 
 ## Step 3　二つの役割で試す
 
-別々の研修セッションで、共有したフローの実行、編集画面の利用、未共有リソースの参照可否を確認する。想定と異なれば所属グループとアプリロールを突き合わせる。
+1. 別々の研修セッションで、共有したフローの実行、編集画面の利用、未共有リソースの参照可否を確認する。
+
+2. 想定と異なれば所属グループとアプリロールを突き合わせる。
+
+![画面の Learn more about Access Levels で、閲覧・編集・管理で可能な操作を比較する。](../../steps/access-levels.png)
+
+図 32-3　画面の Learn more about Access Levels で、閲覧・編集・管理で可能な操作を比較する。
 
 ## 確認すること
 

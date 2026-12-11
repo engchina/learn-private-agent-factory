@@ -20,11 +20,37 @@
 
 ## Step 2　新版を取り込み直す
 
-同じ対象ソースに新版PDFを追加し、既存の取り込みを更新する。変更できないソース構成なら、新版を含む別の取り込みを同じ埋め込みモデルで作成する。
+1. Ingestion Service で AobaRulesHistory の Actions → Edit を押す。
+
+2. AobaRulesNov のチェックを残して AobaRulesDec を追加する。
+
+3. Selected data sources (2) を確認して Next を押す。
+
+4. 埋め込みモデルが OsakaEmbed4 であることを確かめ、次の確認画面で Update ingestion を押す。
+
+![対象の Actions から Edit を開く。元のソースを維持したまま新版を追加する。](../../steps/ingest-edit.png)
+
+図 10-2（1）　対象の Actions から Edit を開く。元のソースを維持したまま新版を追加する。
+
+![旧版と新版の二件が選択されている。](../../steps/ingest-two.png)
+
+図 10-2（2）　旧版と新版の二件が選択されている。
+
+![Update ingestion で変更を適用する。](../../steps/ingest-update.png)
+
+図 10-2（3）　Update ingestion で変更を適用する。
 
 ## Step 3　更新後の成果物を特定する
 
-更新時刻、処理状態、どの文書が含まれるかを記録する。内容の更新だけでは表示上の版番号が変わらない場合がある。成果物が利用可能になったことを確認して第11章へ進む。
+1. 一覧で AobaRulesHistory を展開する。
+
+2. 旧版だけを取り込んだ Version 1 と、2 sources を含む Version 2 を比較する。
+
+3. 処理中は新しい版に Active が付くまで待ち、Completed と Active v2 を確認する。
+
+![更新後の実機表示。Version 2、2 sources、Active の三つを照合する。](../../steps/ingest-v2.png)
+
+図 10-3　更新後の実機表示。Version 2、2 sources、Active の三つを照合する。
 
 ## 確認すること
 

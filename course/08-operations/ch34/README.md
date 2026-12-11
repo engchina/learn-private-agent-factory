@@ -10,7 +10,9 @@
 
 ## Step 1　DBの資格情報とプロファイルを照合する
 
-Select AI Framework で対象DBを選び、CredentialsとProfilesの対象モデルを照合する。Vector indexesとネットワークACL関連機能は必要な権限と用途がある場合に確認する。
+1. Select AI Framework で対象DBを選び、CredentialsとProfilesの対象モデルを照合する。
+
+2. Vector indexesとネットワークACL関連機能は必要な権限と用途がある場合に確認する。
 
 ![① 資格情報　② モデルのプロファイル　③ ベクトル索引。いずれも選択したDBが対象。](../../steps/select-tabs.png)
 
@@ -18,7 +20,9 @@ Select AI Framework で対象DBを選び、CredentialsとProfilesの対象モデ
 
 ## Step 2　実行先の準備状態を確認する
 
-DB Agent Engine でモデルとExecution databaseを選び、Check readiness を実行する。モデルが候補にない、権限不足、到達不能を別々に記録し、必要な項目だけをDB担当者に引き渡す。
+1. DB Agent Engine でモデルとExecution databaseを選び、Check readiness を実行する。
+
+2. モデルが候補にない、権限不足、到達不能を別々に記録し、必要な項目だけをDB担当者に引き渡す。
 
 ![① モデルを選ぶ。　② 実行するDBを選ぶ。](../../steps/engine-target.png)
 
@@ -26,7 +30,15 @@ DB Agent Engine でモデルとExecution databaseを選び、Check readiness を
 
 ## Step 3　小さな入力で試す
 
-準備が完了したら、Agent Builderで演習フローのコピーを開く。DB実行に対応する構成を選び、同じ実行DBを指定し、最小入力で試す。互換性エラーなら示されたノードと実行対象を控える。
+1. 準備が完了したら、Agent Builderで演習フローのコピーを開く。
+
+2. DB実行に対応する構成を選び、同じ実行DBを指定し、最小入力で試す。
+
+3. 互換性エラーなら示されたノードと実行対象を控える。
+
+![Builder の DB Agent Engine スイッチと、実行するDBを選択する場所。](../../steps/engine-builder.png)
+
+図 34-3　Builder の DB Agent Engine スイッチと、実行するDBを選択する場所。
 
 ## 確認すること
 

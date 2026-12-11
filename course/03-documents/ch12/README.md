@@ -10,7 +10,11 @@
 
 ## Step 1　指示を加えずに一度生成する
 
-Prompt Lab で Test name を AobaBaseline とし、大阪の生成モデルを選ぶ。「根拠：標準契約のプロジェクターは1日1,200円。確定予約と重なると延長できません。質問：明日まで延長できますか。」と入力し、Generate を押す。応答が予約の有無を条件に分けているかを読み、Save test で一回目を保存する。
+1. Prompt Lab で Test name を AobaBaseline とし、大阪の生成モデルを選ぶ。
+
+2. 「根拠：標準契約のプロジェクターは1日1,200円。確定予約と重なると延長できません。質問：明日まで延長できますか。」と入力し、Generate を押す。
+
+3. 応答が予約の有無を条件に分けているかを読み、Save test で一回目を保存する。
 
 ![① 初回は AobaBaseline と名づける。](../../steps/lab-baseline-name.png)
 
@@ -26,7 +30,11 @@ Prompt Lab で Test name を AobaBaseline とし、大阪の生成モデルを�
 
 ## Step 2　回答の順序を指定して再生成する
 
-Max Tokens と Top P を前回と同じ値に保つ。同じ根拠と質問の末尾に「料金／確認が必要な情報／根拠の順に、各項目を一行ずつ日本語で答えてください。予約照会が済むまでは可否を断定しないでください。」と加え、Generate を押す。Latest と Previous で回答の構成を比べる。
+1. Max Tokens と Top P を前回と同じ値に保つ。
+
+2. 同じ根拠と質問の末尾に「料金／確認が必要な情報／根拠の順に、各項目を一行ずつ日本語で答えてください。予約照会が済むまでは可否を断定しないでください。」と加え、Generate を押す。
+
+3. Latest と Previous で回答の構成を比べる。
 
 ![① Max Tokens　② Top P。比較時は二つの設定値を固定する。](../../steps/prompt-knobs.png)
 
@@ -38,7 +46,11 @@ Max Tokens と Top P を前回と同じ値に保つ。同じ根拠と質問の�
 
 ## Step 3　二つの試行を保存して採点する
 
-二回目の条件に AobaStructured と名前を付け、Save test を押す。既存テストの更新になる場合は New test で同じ入力・設定を複製して保存する。Saved Tests から二件を開き、料金、条件、追加質問に各1点を付ける。
+1. 二回目の条件に AobaStructured と名前を付け、Save test を押す。
+
+2. 既存テストの更新になる場合は New test で同じ入力・設定を複製して保存する。
+
+3. Saved Tests から二件を開き、料金、条件、追加質問に各1点を付ける。
 
 ![① Save test で現在の条件を保存する。](../../steps/lab-save.png)
 

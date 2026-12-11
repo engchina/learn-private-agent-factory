@@ -8,7 +8,11 @@
 
 ## Step 1　モデル設定を開く
 
-左側の Configuration で Model Management を開く。Generative models タブを選び、右上の Add configuration を押す。右側に設定フォームが開く。
+1. 左側の Configuration で Model Management を開く。
+
+2. Generative models タブを選び、右上の Add configuration を押す。
+
+3. 右側に設定フォームが開く。
 
 ![① 左メニューの Model Management を開く。](../../steps/model-nav.png)
 
@@ -24,7 +28,11 @@
 
 ## Step 2　モデルの種類と認証を選ぶ
 
-Model type は Generative model、提供元は OCI GenAI を選ぶ。Serving mode を On demand、Authentication を API key にする。署名用の入力欄が現れる。
+1. Model type は Generative model、提供元は OCI GenAI を選ぶ。
+
+2. Serving mode を On demand、Authentication を API key にする。
+
+3. 署名用の入力欄が現れる。
 
 ![① 回答を生成する Generative model を選ぶ。](../../steps/model-type.png)
 
@@ -36,7 +44,11 @@ Model type は Generative model、提供元は OCI GenAI を選ぶ。Serving mod
 
 ## Step 3　大阪の接続情報を揃える
 
-名前を OsakaGPTOSS120B、Model ID を openai.gpt-oss-120b、Region を ap-osaka-1 にする。Endpoint は https://inference.generativeai.ap-osaka-1.oci.oraclecloud.com を指定する。対象コンパートメントと同じプロファイルの User、Tenancy、Finger Print、Key File を設定する。
+1. 名前を OsakaGPTOSS120B、Model ID を openai.gpt-oss-120b、Region を ap-osaka-1 にする。
+
+2. Endpoint は https://inference.generativeai.ap-osaka-1.oci.oraclecloud.com を指定する。
+
+3. 対象コンパートメントと同じプロファイルの User、Tenancy、Finger Print、Key File を設定する。
 
 ![生成モデル設定。Model ID の綴りを照合する。](../../steps/genkey.png)
 
@@ -44,7 +56,11 @@ Model type は Generative model、提供元は OCI GenAI を選ぶ。Serving mod
 
 ## Step 4　接続を試して保存する
 
-Test connection を押す。成功したら Save configuration を押し、一覧で OsakaGPTOSS120B が Active になったことを確認する。失敗した場合はリージョンと署名に使ったプロファイルを照合して再テストする。
+1. Test connection を押す。
+
+2. 成功したら Save configuration を押し、一覧で OsakaGPTOSS120B が Active になったことを確認する。
+
+3. 失敗した場合はリージョンと署名に使ったプロファイルを照合して再テストする。
 
 ![① Test connection を実行する。　② テスト後に Save configuration を押す。図はテスト前。](../../steps/model-test.png)
 
@@ -56,7 +72,11 @@ Test connection を押す。成功したら Save configuration を押し、一�
 
 ## Step 5　テスト名とモデルを指定する
 
-Utilities の Prompt Lab で新規テストを開く。Test name に AobaReception と入力し、生成モデルに OsakaGPTOSS120B を選ぶ。名前が空のままだと生成時に必須欄の入力を求められる。
+1. Utilities の Prompt Lab で新規テストを開く。
+
+2. Test name に AobaReception と入力し、生成モデルに OsakaGPTOSS120B を選ぶ。
+
+3. 名前が空のままだと生成時に必須欄の入力を求められる。
 
 ![① 必須の Test name に AobaReception を入力する。](../../steps/lab-test-name.png)
 
@@ -68,7 +88,13 @@ Utilities の Prompt Lab で新規テストを開く。Test name に AobaRecepti
 
 ## Step 6　一文を生成して結果を読む
 
-Prompt に「受付済み、とだけ答えてください。」と入力し、Generate を押す。生成が終わったら Model Response を読む。実機では「受付済み」が返った。ここまででPAFから大阪の生成モデルを呼べたことを確認できる。
+1. Prompt に「受付済み、とだけ答えてください。」と入力し、Generate を押す。
+
+2. 生成が終わったら Model Response を読む。
+
+3. 実機では「受付済み」が返った。
+
+4. ここまででPAFから大阪の生成モデルを呼べたことを確認できる。
 
 ![① 短い日本語の確認文を入力する。](../../steps/lab-question.png)
 
@@ -84,7 +110,13 @@ Prompt に「受付済み、とだけ答えてください。」と入力し、G
 
 ## Step 7　埋め込みモデルを別に登録する
 
-Model Management に戻り、Embedding models で別設定を追加する。Embedding model、OCI GenAI、API key を選び、名前を OsakaEmbed4、Model ID を cohere.embed-v4.0 とする。大阪を指定してテストし、成功後に保存する。第9章では取り込み画面の候補にこの名前が現れるかを確認する。
+1. Model Management に戻り、Embedding models で別設定を追加する。
+
+2. Embedding model、OCI GenAI、API key を選び、名前を OsakaEmbed4、Model ID を cohere.embed-v4.0 とする。
+
+3. 大阪を指定してテストし、成功後に保存する。
+
+4. 第9章では取り込み画面の候補にこの名前が現れるかを確認する。
 
 ![① Embedding provider の選択値を OCI GenAI にする。](../../steps/embed-provider.png)
 
@@ -94,9 +126,17 @@ Model Management に戻り、Embedding models で別設定を追加する。Embe
 
 図 1-7（2）　埋め込みモデル設定。Model ID は cohere.embed-v4.0。
 
+![接続テスト成功後に有効になった Save configuration を押す。](../../steps/embed-save.png)
+
+図 1-7（3）　接続テスト成功後に有効になった Save configuration を押す。
+
+![Embedding models の保存済み一覧に OsakaEmbed4 が現れる。](../../steps/embed-active.png)
+
+図 1-7（4）　Embedding models の保存済み一覧に OsakaEmbed4 が現れる。
+
 ## 確認すること
 
-大阪の openai.gpt-oss-120b はPAFの保存済み一覧で Active を確認し、Prompt Lab から「受付済み」という応答を確認した。cohere.embed-v4.0 は大阪OCIの推論APIで文書入力・検索入力とも HTTP 200、検索入力で1,536次元を確認した。PAF経由の埋め込み・取り込みは未検証。
+大阪の openai.gpt-oss-120b は Prompt Lab と Agent Builder の Playground で日本語の応答を確認した。cohere.embed-v4.0 は大阪OCI APIで検索入力1,536次元を確認した。PAFでも接続テスト後に OsakaEmbed4 を保存し、同モデルで2件の文書取り込みが Completed になった。
 
 ## 自力演習
 

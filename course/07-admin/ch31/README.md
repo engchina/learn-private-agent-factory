@@ -10,7 +10,9 @@
 
 ## Step 1　研修用の課題を読む
 
-Application Settings → Jira config で研修サイトと参照可能プロジェクトを設定する。共有に許可した読み取り範囲で、あらかじめ作成された確認用課題のキーと要約が取得できることを試す。
+1. Application Settings → Jira config で研修サイトと参照可能プロジェクトを設定する。
+
+2. 共有に許可した読み取り範囲で、あらかじめ作成された確認用課題のキーと要約が取得できることを試す。
 
 ![① Jira config　② Confluence config　③ Change DB。DB切替の机上演習では設定項目を読む。](../../steps/jira-tabs.png)
 
@@ -18,11 +20,25 @@ Application Settings → Jira config で研修サイトと参照可能プロジ�
 
 ## Step 2　研修用のページを取り込む
 
-Confluence config で研修サイトの設定を確認する。Data Sources → Confluence で対象スペースを選び、手順ページを取り込む。ページ名と引用文を照合する。
+1. Confluence config で研修サイトの設定を確認する。
+
+2. Data Sources → Confluence で対象スペースを選び、手順ページを取り込む。
+
+3. ページ名と引用文を照合する。
+
+![Allowed operations の欄で許可する操作を確認する。](../../steps/confluence-policy.png)
+
+図 31-2　Allowed operations の欄で許可する操作を確認する。
 
 ## Step 3　DB切替を机上で予行する
 
-Change DB を開いて必要な対象情報を読み取る。机上表に現行DB、新DB、対象Wallet、切替後に確かめるログイン・資料検索・フロー実行と復旧担当を記入する。
+1. Change DB を開いて必要な対象情報を読み取る。
+
+2. 机上表に現行DB、新DB、対象Wallet、切替後に確かめるログイン・資料検索・フロー実行と復旧担当を記入する。
+
+![Change DB にある、切替先の Wallet ZIP を指定する欄。](../../steps/db-switch-wallet.png)
+
+図 31-3　Change DB にある、切替先の Wallet ZIP を指定する欄。
 
 ## 確認すること
 

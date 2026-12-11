@@ -8,7 +8,9 @@
 
 ## Step 1　テンプレートを検索する
 
-Template Gallery の候補から、入力→生成→出力が分かるものを選ぶ。名称と使用ノードを記録してBuilderで開き、研修用の別名で保存する。
+1. Template Gallery の候補から、入力→生成→出力が分かるものを選ぶ。
+
+2. 名称と使用ノードを記録してBuilderで開き、研修用の別名で保存する。
 
 ![① テンプレート名の一部で検索する。](../../steps/gallery-search.png)
 
@@ -16,15 +18,27 @@ Template Gallery の候補から、入力→生成→出力が分かるものを
 
 ## Step 2　入出力をたどる
 
-モデルの未設定ノードに第1章のモデルを指定する。Playgroundで「注文R101の延長について相談します」と送り、入力から出力までの接続を指でたどる。
+1. モデルの未設定ノードに第1章のモデルを指定する。
+
+2. Playgroundで「注文R101の延長について相談します」と送り、入力から出力までの接続を指でたどる。
+
+![Agent の Select LLM to use で OsakaGPTOSS120B (oci) を選ぶ。](../../steps/builder-llm-live.png)
+
+図 23-2　Agent の Select LLM to use で OsakaGPTOSS120B (oci) を選ぶ。
 
 ## Step 3　保存したフローを開き直す
 
-My Custom Flowsに戻り、保存したフローを再度開く。Import/Export が使える場合は演習用フローの書き出し内容を確認し、別名で読み込んだコピーを同じ入力で試す。
+1. My Custom Flowsに戻り、保存したフローを再度開く。
+
+2. Import/Export が使える場合は演習用フローの書き出し内容を確認し、別名で読み込んだコピーを同じ入力で試す。
 
 ![① 保存したフローの Import/Export を開く。](../../steps/flows-actions.png)
 
-図 23-3　① 保存したフローの Import/Export を開く。
+図 23-3（1）　① 保存したフローの Import/Export を開く。
+
+![Edit details に名前と説明を入力し、Save changes。](../../steps/flow-name.png)
+
+図 23-3（2）　Edit details に名前と説明を入力し、Save changes。
 
 ## 確認すること
 

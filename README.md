@@ -9,7 +9,7 @@
 
 **対象**　生成AIやSQLを初めて業務で使う方。第1部はブラウザーだけで開始します。SQLは第4部で小さな表の手計算から導入し、Pythonは外部連携の章で使います。
 
-**対象版と進捗**　PAF 26.10 対応。全36章・112ステップのうち、56ステップに実機画面または規約の抜粋を配置しました（延べ79図）。各章の自力演習は本文のあとに解答例を掲載しています。
+**対象版と進捗**　PAF 26.10 対応。全36章・112の Step のうち 108 に図を掲載しています。延べ166図の内訳は、PAF操作画面 118、同梱の台帳照合ツール 34、規約原本 14 です。操作画面には前提条件やエラーを示す図も含みます。各章末に自力演習と解答例があります。
 
 [全36章のJIS B5版（PDF）](book/PAF実践ハンズオン_全36章_JIS-B5.pdf)　｜　[付録A〜C](course/付録.md)
 
@@ -29,7 +29,7 @@ PAFにサインインし、User Management で自分のロールを、Resource M
 | 02 | [注文DB・規約ファイル・知識ストアを用意する](course/01-setup/ch02/README.md) | Database の接続状態、File sources のファイル、AI knowledge store と対象DBの関連付けを確認。残る7種は下表の用途に従い、利用できる接続先で検証する |
 | 03 | [空の Select database を診断する](course/01-setup/ch03/README.md) | 接続名・接続ユーザー・対象PDB・利用可能なパッケージを照合。再読み込み後に対象DBを選択し、利用可能な操作を記録する |
 
-**モデルの検証記録（2026年12月11日）**　大阪の openai.gpt-oss-120b はPAFの保存済み一覧で Active を確認し、Prompt Lab から「受付済み」という応答を確認した。cohere.embed-v4.0 は大阪OCIの推論APIで文書入力・検索入力とも HTTP 200、検索入力で1,536次元を確認した。PAF経由の埋め込み・取り込みは未検証。
+**モデルの検証記録（2026年12月11日）**　大阪の openai.gpt-oss-120b は Prompt Lab と Agent Builder の Playground で日本語の応答を確認した。cohere.embed-v4.0 は大阪OCI APIで検索入力1,536次元を確認した。PAFでも接続テスト後に OsakaEmbed4 を保存し、同モデルで2件の文書取り込みが Completed になった。
 
 ### 第2部　入門｜最初の問い合わせに、根拠を添えて答える
 
@@ -91,7 +91,7 @@ PAFにサインインし、User Management で自分のロールを、Resource M
 | 30 | [会話の記憶とトレースを確かめる](course/07-admin/ch30/README.md) | 設定後の実行をトレースで特定し、対象エージェントのメモリ設定と次のセッションでの応答を照合する |
 | 31 | [Jira・Confluenceをつなぎ、DB切替を予行する](course/07-admin/ch31/README.md) | 演習プロジェクトの課題と許可したスペースの文書を1件ずつ取得。Change DB は対象環境・ウォレット・切替後の確認事項を洗い出す机上演習とする |
 
-**検証環境の状態（2026年12月11日）**　MCPサーバー、A2A向けの公開Agent、取り込みは未登録でした。DB Agent Engine は Application Database が選択済みでしたが、モデル候補が0件で readiness は未実行です。
+**検証環境の状態（2026年12月11日）**　OsakaEmbed4 で2件の取り込みが完了し、規約の更新版は Active v2 になりました。Deep Research の回答は単価が一致し、対象日を取り違えました。AobaDeskIntake は公開済みです。知識ストアは接続テスト後、Oracle Text の権限不足で保存が止まりました。
 
 ### 第8部　運用と修了制作｜別の担当者が検証・運用できるようにする
 
@@ -185,3 +185,7 @@ PAFにサインインし、User Management で自分のロールを、Resource M
 - 第5部の順序は、語義を登録する前の結果を記録し、知識を加えた効果を参照SQLで確認できるように設計しました。[Oracle Database Blog の26.10解説](https://blogs.oracle.com/database/announcing-private-agent-factory-26-10-featuring-deep-nl2sql) ／ [Oracle の実装チェックリスト](https://blogs.oracle.com/database/wp-content/uploads/sites/78/2026/11/deep-nl2sql-implementation-checklist.pdf)
 - 第6部では文書と数値を併用する業務例を参考にしました。旧版の記事は演習の発想に用い、コンポーネント名と操作は26.10のガイドを基準にします。[日本オラクルのQiita組織の業務分析例](https://qiita.com/shirok/items/ad6a82f1cfe0ebc72f43) ／ [Knowledge Agent Node の実例](https://qiita.com/ssfujita/items/8be112a1d43ab25f0cd9) ／ [A2Aの呼び出し例](https://qiita.com/yuji-arakawa/items/ac606c89728cb4dc2454) ／ [Oracle の Agent Builder](https://docs.oracle.com/en/database/oracle/agent-factory/26.10/paias/agent-builder.html)
 - 第6〜8部と付録では、外部から呼び出せるエージェントの種類、実行環境、管理者の準備を確認します。[Python SDK](https://docs.oracle.com/en/database/oracle/agent-factory/26.10/paias/agent-factory-sdk.html) ／ [DB Agent Engine の実行条件](https://docs.oracle.com/en/database/oracle/agent-factory/26.10/paias/in-db-executor.html) ／ [Oracle の導入モード比較](https://docs.oracle.com/en/database/oracle/agent-factory/26.10/paias/prerequisites.html) ／ [Oracle Database Blog の配備・運用解説](https://blogs.oracle.com/database/private-ai-agents-end-to-end-new-ways-to-get-deploy-and-scale-oracle-private-agent-factory)
+
+[全章の図版と実機検証の記録](course/検証記録.md)
+
+[演習DBの初期投入（SQLcl・SQL*Plus用、初回のみ）](実習/演習SQL/00_研修スキーマ準備.sql)
