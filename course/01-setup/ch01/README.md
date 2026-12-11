@@ -50,6 +50,10 @@
 
 4.3　失敗した場合はリージョンと署名に使ったプロファイルを照合して再テストする。
 
+4.4　Data Analysis Agents で使う前に、このモデルのアクションメニューから Set as my default LLM を選ぶ。
+
+4.5　一覧でモデル名の横に Default が付く。
+
 ![生成モデル一覧で保存済みの構成を確認する。](../../steps/hd-model-management-generative-models.png)
 
 図 1-4　生成モデル一覧で保存済みの構成を確認する。

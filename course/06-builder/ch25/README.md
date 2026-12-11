@@ -6,73 +6,89 @@
 
 **始める前に**　第24章の受付フロー、AobaRentalRules、研修用DB接続を用意する。第13章の初期投入を済ませ、AOBA_DESK が8行になることを確認する。
 
-**実機確認の範囲**　AobaDeskIntake を複製し AobaDesk と命名した。RAG Agent に AobaRentalRules を指定して中央の Tools に結線し保存した。草稿のPlaygroundでR101の標準日額を尋ね、1,200円（税込）・規約第2条という応答を得た。予約競合の照会と統合判定の検証には台帳ツールも必要。
+**実機確認の範囲**　大阪で AOBA_DESK だけを使う AobaDeskLedger を公開した。AobaDesk に法人特約を含む規約ツールと台帳ツールを結線し、同じ草稿で6問を再実行した。第35章で回答全文を採点する。
 
 ## Step 1　台帳と規約のツールを組み込む
 
-1.1　My Custom Flows で AobaDeskIntake の操作メニューから Clone を選ぶ。
+1.1　受付版 AobaDeskIntake を My Custom Flows の Clone で複製し、Edit で AobaDesk に改名する。
 
-1.2　複製を開き、名前を AobaDesk に変更する。
+1.2　Data Analysis Agents → Create agent → Database sources で演習接続を選ぶ。
 
-1.3　元の受付版を閉じ、作業先が AobaDesk であることを確認する。
+1.3　Add a new source から、自分のスキーマの AOBA_DESK（VIEW）を一つ選ぶ。
 
-1.4　Data Analysis Agents → Create agent で第2章の接続と AOBA_DESK を選び、AobaDeskLedger として作成・公開する。
+1.4　Next を押し、名前を AobaDeskLedger、説明を「あおばレンタルの研修台帳」と入力する。
 
-1.5　AobaDesk のキャンバスで Tools から Data Analysis Agent と RAG Agent を追加する。
+1.5　Next で対象1件を確認して Publish agent を押す。
 
-1.6　前者に AobaDeskLedger、後者に AobaRentalRules を選ぶ。
+1.6　No primary LLM connection found と出たら第1章のモデルを自分の既定値にして再実行する。
 
-1.7　それぞれの Tool 出力を中央の Agent の Tools 入力に結ぶ。
+![台帳の公開時に既定の生成モデルが見つからなかったときの表示。](../../steps/hd-ledger-primary-error.png)
 
-1.8　Chat input → Agent → Chat output の受付用の配線も残す。
+図 25-1（1）　台帳の公開時に既定の生成モデルが見つからなかったときの表示。
 
-1.9　部品を追加するときは左の部品のつまみをキャンバスへドラッグし、見出しが RAG Agent または Data Analysis Agent になったことを確認する。
+![公開後の一覧に AobaDeskLedger と Open agent が現れる。](../../steps/hd-ledger-active.png)
 
-![受付版の下書きが別行にできる。コピーの Edit から名前を変更する。](../../steps/hd-flow-copy.png)
-
-図 25-1（1）　受付版の下書きが別行にできる。コピーの Edit から名前を変更する。
-
-![複製した業務版 AobaDesk。編集先の名前を確認する。](../../steps/hd-flow-business.png)
-
-図 25-1（2）　複製した業務版 AobaDesk。編集先の名前を確認する。
-
-![業務版に AobaRentalRules を選択した RAG Agent を追加し、Tool 出力を中央の Tools に接続した状態。](../../steps/hd-business-rag.png)
-
-図 25-1（3）　業務版に AobaRentalRules を選択した RAG Agent を追加し、Tool 出力を中央の Tools に接続した状態。
+図 25-1（2）　公開後の一覧に AobaDeskLedger と Open agent が現れる。
 
 ## Step 2　判定の順序を指定する
 
-2.1　Custom instructions に次の文を入力する。
+2.1　AobaDesk を Edit で開く。
 
-2.2　「注文番号と希望返却日が不足したら先に尋ねる。揃ったら台帳ツールで注文と希望日に一致する行を調べる。規約ツールで適用条項を検索する。確定予約と重なるときは予約番号を説明する。追加料金が未確定なら担当者に照会し、見積もりは保留する。回答には注文番号、対象日、判定、根拠を含める。」RAG Agent ノードの選択を第8章の AobaContractRules に変更して保存する。
+2.2　Data Analysis Agent と RAG Agent をキャンバスにドラッグする。
 
-![業務草稿の RAG Agent は AobaContractRules を参照する。](../../steps/hd-business-contract.png)
+2.3　前者で AobaDeskLedger、後者で AobaContractRules を選ぶ。
 
-図 25-2　業務草稿の RAG Agent は AobaContractRules を参照する。
+2.4　両方の Tool 出力を中央の Agent の Tools 入力に接続する。
+
+2.5　Chat input と Chat output の線を含めて4本になったことを確かめる。
+
+2.6　中央の Custom instructions に次を入力して Save。
+
+2.7　あなたはあおばレンタルの受付担当です。
+
+2.8　注文番号がない場合は注文番号を質問し、希望返却日がない場合は年月日を質問してください。
+
+2.9　両方あれば、最初にデータ分析ツールへ次の依頼をそのまま渡してください。
+
+2.10　「AOBA_DESK の8行すべてを、注文番号、希望返却日、判定、競合予約例、追加料金円の5列で一覧表示してください」。
+
+2.11　結果から該当する注文・日付の1行を選びます。
+
+2.12　競合予約があれば予約番号と延長不可を、担当者に照会ならその対応を、延長可なら税込追加料金を回答します。
+
+2.13　次に規約ツールで根拠条文を照合します。
+
+2.14　台帳ツールから結果が返らなければ、未確認と明記してください。
+
+![AobaDesk の全景。規約と台帳の Tool 出力が中央の Tools 入力に集まる。](../../steps/hd-business-complete-final.png)
+
+図 25-2　AobaDesk の全景。規約と台帳の Tool 出力が中央の Tools 入力に集まる。
 
 ## Step 3　二日目の予約まで確かめる
 
-3.1　Playground を開き「基準日は2026年12月11日。R101を12月12日まで延長したい。税込の追加料金と根拠を教えてください」と送る。
+3.1　Playground の新規会話で第35章のQ01、Q02、Q06を一件ずつ送る。
 
-3.2　ツール呼出の注文番号と希望日、返った1行、最終回答を写す。
+3.2　R101・12日は1,200円、R102・12日はB01と重複、R101・13日はB03と重複する。
 
-3.3　Q02ではR102と12月12日、Q06ではR101と12月13日を入力し、新しい会話で比較する。
+3.3　金額と予約番号を照合したあと、回答の最後まで読んで希望日と根拠条項も調べる。
 
-3.4　Q01は1,200円、Q02はB01、Q06は2日目のB03が照合点。
+3.4　大阪ではQ06の予約番号が一致した一方、結びの文は15日までと書き換わった。
 
-3.5　差が出たら第13章のビューとStep 2の指示を順に確認し、同じ入力でもう一度試す。
+![演習DBに対する読取結果。8行の中から注文番号と希望日が一致する行を使う。](../../steps/hd-adb-eight-verdict.png)
 
-![AobaDesk の規約ツールを接続した草稿への質問と実回答。R101の標準日額1,200円、根拠は第2条。予約照会はこの実行の対象外。](../../steps/hd-business-rate.png)
+図 25-3（1）　演習DBに対する読取結果。8行の中から注文番号と希望日が一致する行を使う。
 
-図 25-3（1）　AobaDesk の規約ツールを接続した草稿への質問と実回答。R101の標準日額1,200円、根拠は第2条。予約照会はこの実行の対象外。
+![Q01 修正後の草稿の実答。可・1,200円。金額一致、条文未確認。](../../steps/hd-two-q01.png)
 
-![規約に関する実回答の拡大。日額と引用した条項を原本で照合する。](../../steps/hd-business-rate-detail.png)
+図 25-3（2）　Q01 修正後の草稿の実答。可・1,200円。金額一致、条文未確認。
 
-図 25-3（2）　規約に関する実回答の拡大。日額と引用した条項を原本で照合する。
+![Q02 修正後の草稿の実答。不可・B01。予約番号と判定が一致。](../../steps/hd-two-q02.png)
 
-![R103の実回答。1日900円（税込）、法人特約第1条。予約確認は別工程。](../../steps/hd-business-corp.png)
+図 25-3（3）　Q02 修正後の草稿の実答。不可・B01。予約番号と判定が一致。
 
-図 25-3（3）　R103の実回答。1日900円（税込）、法人特約第1条。予約確認は別工程。
+![Q06 修正後の草稿の実答。不可・B03。予約番号一致、末尾の15日は誤り。](../../steps/hd-two-q06.png)
+
+図 25-3（4）　Q06 修正後の草稿の実答。不可・B03。予約番号一致、末尾の15日は誤り。
 
 **教材の照合値　希望日ごとの判定**
 
