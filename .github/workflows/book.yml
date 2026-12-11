@@ -30,6 +30,8 @@ jobs:
       - name: 外部リンク
         uses: lycheeverse/lychee-action@v2
         with:
+          output: lychee.md
+          format: markdown
           args: >-
             --no-progress --max-retries 3 --accept 200,206,429
             --exclude '^https://cloud\.oracle\.com/'
@@ -37,6 +39,9 @@ jobs:
             --exclude 'localhost|example\.com'
             README.md design course
           fail: true
+      - name: 切れていた外部リンクを注記に出す
+        if: failure()
+        run: grep -E '^\* \[' lychee.md | sed 's/^/::error::/' || true
 
   pdf:
     runs-on: ubuntu-latest
