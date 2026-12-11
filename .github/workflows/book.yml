@@ -6,6 +6,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      commit:
+        description: 組んだ PDF を book/ に入れて、このブランチにコミットする
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -35,6 +40,8 @@ jobs:
 
   pdf:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # 手動実行で commit を選んだときだけ、PDF をコミットする
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,3 +57,11 @@ jobs:
         with:
           name: learn-private-agent-factory-ja
           path: book/learn-private-agent-factory-ja.pdf
+      - name: PDF をコミットする（手動実行で commit を選んだときだけ）
+        if: github.event_name == 'workflow_dispatch' && inputs.commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add book/learn-private-agent-factory-ja.pdf
+          git commit -m "B5 判の PDF を組み直す" || exit 0
+          git push
