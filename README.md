@@ -191,3 +191,5 @@ PAFにサインインし、User Management で自分のロールを、Resource M
 [全章の図版と実機検証の記録](course/検証記録.md)
 
 [演習DBの初期投入（SQLcl・SQL*Plus用、初回のみ）](実習/演習SQL/00_研修スキーマ準備.sql)
+
+<!-- Claude によるテスト編集（2026-12-12） -->
