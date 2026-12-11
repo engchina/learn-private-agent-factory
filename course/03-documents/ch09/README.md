@@ -14,17 +14,9 @@ Deep Research RAG は完了した取り込みを利用します。ファイル�
 
 1.2　初回は旧版規約だけを含むソースを選び、AobaRulesHistory と名づける。
 
-![① データの種類で候補を絞る。](../../steps/ingest-filter.png)
+![旧版 AobaRulesNov を選び、選択件数が1件になったところ。](../../steps/hd-ingest-nov.png)
 
-図 9-1（1）　① データの種類で候補を絞る。
-
-![① 選んだソースの件数を確認する。図は選択前。](../../steps/ingest-selected.png)
-
-図 9-1（2）　① 選んだソースの件数を確認する。図は選択前。
-
-![旧版だけを選ぶと、選択件数は1になる。](../../steps/ingest-one.png)
-
-図 9-1（3）　旧版だけを選ぶと、選択件数は1になる。
+図 9-1　旧版 AobaRulesNov を選び、選択件数が1件になったところ。
 
 ## Step 2　分割条件を記録して開始する
 
@@ -32,19 +24,15 @@ Deep Research RAG は完了した取り込みを利用します。ファイル�
 
 2.2　Split by は Characters、Maximum chunk size は 500、Split condition は Recursively、Normalize は All とする。
 
-![Chunking configuration で分割単位を確認する。図では Characters。](../../steps/ingest-chunk.png)
-
-図 9-2（1）　Chunking configuration で分割単位を確認する。図では Characters。
-
 2.3　Preparation strategy は Vector indexing。
 
 2.4　Embedding model を OsakaEmbed4 (OCI) に切り替える。
 
 2.5　Next を押し、Review ingestion に OsakaEmbed4 と表示されたら Create ingestion を押す。
 
-![確認画面の埋め込みモデル名は OsakaEmbed4。](../../steps/ingest-review.png)
+![分割は500文字・再帰的、Normalize は All。埋め込みには OsakaEmbed4 を選ぶ。](../../steps/hd-ingest-settings.png)
 
-図 9-2（2）　確認画面の埋め込みモデル名は OsakaEmbed4。
+図 9-2　分割は500文字・再帰的、Normalize は All。埋め込みには OsakaEmbed4 を選ぶ。
 
 ## Step 3　法人特約を別に取り込む
 
@@ -52,13 +40,9 @@ Deep Research RAG は完了した取り込みを利用します。ファイル�
 
 3.2　各取り込みが COMPLETED となり、利用可能な成果物ができたことを確認する。
 
-![作成直後は処理中。Completed が表示されてから次へ進む。](../../steps/ingest-completed.png)
+![2件とも Completed。版は AobaCorporate が v1、AobaRulesHistory が v2。](../../steps/hd-ingestion-done.png)
 
-図 9-3（1）　作成直後は処理中。Completed が表示されてから次へ進む。
-
-![完了した AobaCorporate と AobaRulesHistory の両方にチェックを付ける。](../../steps/research-sources.png)
-
-図 9-3（2）　完了した AobaCorporate と AobaRulesHistory の両方にチェックを付ける。
+図 9-3　2件とも Completed。版は AobaCorporate が v1、AobaRulesHistory が v2。
 
 ## 確認すること
 

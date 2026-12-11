@@ -16,17 +16,9 @@
 
 1.3　応答が予約の有無を条件に分けているかを読み、Save test で一回目を保存する。
 
-![① 初回は AobaBaseline と名づける。](../../steps/lab-baseline-name.png)
+![Prompt Lab の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-prompt-lab.png)
 
-図 12-1（1）　① 初回は AobaBaseline と名づける。
-
-![① 保存した生成モデルを選ぶ。](../../steps/lab-model.png)
-
-図 12-1（2）　① 保存した生成モデルを選ぶ。
-
-![① 確定予約と重ならない場合　② 重なる場合。回答が条件を分けている箇所を読む。](../../steps/lab-conditional.png)
-
-図 12-1（3）　① 確定予約と重ならない場合　② 重なる場合。回答が条件を分けている箇所を読む。
+図 12-1　Prompt Lab の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## Step 2　回答の順序を指定して再生成する
 
@@ -36,13 +28,9 @@
 
 2.3　Latest と Previous で回答の構成を比べる。
 
-![① Max Tokens　② Top P。比較時は二つの設定値を固定する。](../../steps/prompt-knobs.png)
+![Advanced Settings で Max Tokens と Top P を確認する。](../../steps/hd-prompt-advanced.png)
 
-図 12-2（1）　① Max Tokens　② Top P。比較時は二つの設定値を固定する。
-
-![① 二回目の実機回答。料金、確認する情報、根拠の順に並んだ。](../../steps/lab-structured.png)
-
-図 12-2（2）　① 二回目の実機回答。料金、確認する情報、根拠の順に並んだ。
+図 12-2　Advanced Settings で Max Tokens と Top P を確認する。
 
 ## Step 3　二つの試行を保存して採点する
 
@@ -52,9 +40,9 @@
 
 3.3　Saved Tests から二件を開き、料金、条件、追加質問に各1点を付ける。
 
-![① Save test で現在の条件を保存する。](../../steps/lab-save.png)
+![Saved Tests に AobaStructured と AobaBaseline が並び、保存後に再度開ける。](../../steps/hd-prompt-both.png)
 
-図 12-3　① Save test で現在の条件を保存する。
+図 12-3　Saved Tests に AobaStructured と AobaBaseline が並び、保存後に再度開ける。
 
 ## 確認すること
 

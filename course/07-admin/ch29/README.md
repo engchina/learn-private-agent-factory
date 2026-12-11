@@ -14,9 +14,9 @@
 
 1.2　画面のコールバックURLをIdP側の登録と照合し、既存管理セッションを保ったまま別のテストセッションでログインする。
 
-![SSO登録の先頭でプロバイダーと接続名を指定する。](../../steps/sso-form.png)
+![Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-application-settings-sso-settings.png)
 
-図 29-1　SSO登録の先頭でプロバイダーと接続名を指定する。
+図 29-1　Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## Step 2　通知用SMTPを設定する
 
@@ -24,23 +24,21 @@
 
 2.2　SMTPを使う演習用通知を発生させ、受信箱の時刻と件名を記録する。
 
-![① Add SMTP server で通知用の接続先を設定する。](../../steps/smtp-entry.png)
+![Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-application-settings-smtp-configuration.png)
 
-図 29-2　① Add SMTP server で通知用の接続先を設定する。
+図 29-2　Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## Step 3　プロキシを通る経路を確認する
 
-3.1　Proxy Settings を開く。
+3.1　Proxy Settings を開き、Allow Insecure Http Urls、Allow User Supplied Proxy、Block Private Outbound Urls の現在値を読む。
 
-3.2　Allow Insecure Http Urls、Allow User Supplied Proxy、Block Private Outbound Urls の各行を読む。
+3.2　自分のテスト用接続がどの規則に該当するかを書き出す。
 
-3.3　講師が許可した接続先のURLについて、どの規則が関係するか記録する。
+3.3　共有環境では現在値を記録する。
 
-3.4　共有環境では現在の設定のまま確認する。
+![Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-application-settings-proxy-settings.png)
 
-![Allow Insecure Http Urls、Allow User Supplied Proxy、Block Private Outbound Urls の行を確認する。](../../steps/proxy-policy.png)
-
-図 29-3　Allow Insecure Http Urls、Allow User Supplied Proxy、Block Private Outbound Urls の行を確認する。
+図 29-3　Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## 確認すること
 

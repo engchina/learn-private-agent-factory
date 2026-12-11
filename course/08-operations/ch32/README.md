@@ -12,21 +12,17 @@
 
 1.2　Manage user groups で研修用の窓口グループとそのメンバーを確認する。
 
-![① 新しい研修用グループが必要なときの作成入口。](../../steps/group-entry.png)
+![User Management の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-user-management.png)
 
-図 32-1　① 新しい研修用グループが必要なときの作成入口。
+図 32-1　User Management の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## Step 2　資源の共有先を照合する
 
 Resource Management → Resource access で演習リソースを選び、Users と Groups の直接共有、およびグループ由来の権限を記録する。
 
-![① Resource type を目的の資源に合わせる。](../../steps/resource-filter.png)
+![Resource Management の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-resource-management.png)
 
-図 32-2（1）　① Resource type を目的の資源に合わせる。
-
-![AobaRulesDec の Users タブ。追加のユーザーに直接アクセス権を付与していない状態。](../../steps/access-none.png)
-
-図 32-2（2）　AobaRulesDec の Users タブ。追加のユーザーに直接アクセス権を付与していない状態。
+図 32-2　Resource Management の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## Step 3　二つの役割で試す
 
@@ -34,9 +30,9 @@ Resource Management → Resource access で演習リソースを選び、Users �
 
 3.2　想定と異なれば所属グループとアプリロールを突き合わせる。
 
-![画面の Learn more about Access Levels で、閲覧・編集・管理で可能な操作を比較する。](../../steps/access-levels.png)
+![Resource access の Learn more about Access Levels で各権限に許される操作を読む。](../../steps/hd-access-levels.png)
 
-図 32-3　画面の Learn more about Access Levels で、閲覧・編集・管理で可能な操作を比較する。
+図 32-3　Resource access の Learn more about Access Levels で各権限に許される操作を読む。
 
 ## 確認すること
 

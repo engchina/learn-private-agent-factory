@@ -8,15 +8,15 @@
 
 ## Step 1　登録した接続を調べる
 
-1.1　Data Sources → Database で対象行の詳細を開く。
+1.1　Data Sources → Database で自分が登録した接続行を開く。
 
-1.2　ホスト、サービス、接続ユーザーを確認し、講師管理の接続票と照合する。
+1.2　第2章で選んだサービスとスキーマの組を確認する。
 
-1.3　認証値は記録しない。
+1.3　図に Suite AIDP Select AI と出る箇所は、自分の Aoba Rental DB に読み替える。
 
-![① DB接続を表示する。　② PDFを扱うときは File sources に切り替える。](../../steps/source-list.png)
+![選択を開くと Suite AIDP Select AI が候補に出る。教材では自分の研修用接続を選ぶ。](../../steps/hd-select-db-option.png)
 
-図 3-1　① DB接続を表示する。　② PDFを扱うときは File sources に切り替える。
+図 3-1　選択を開くと Suite AIDP Select AI が候補に出る。教材では自分の研修用接続を選ぶ。
 
 ## Step 2　DBを選び三つのタブを確認する
 
@@ -24,9 +24,17 @@
 
 2.2　業務用の接続を選び、Credentials、Profiles、Vector indexes の表示を確認する。
 
-![① 資格情報　② モデルのプロファイル　③ ベクトル索引。いずれも選択したDBが対象。](../../steps/select-tabs.png)
+![DB選択後の Credentials。資格情報が0件でもデータベース自体は選択済み。](../../steps/hd-select-credentials.png)
 
-図 3-2　① 資格情報　② モデルのプロファイル　③ ベクトル索引。いずれも選択したDBが対象。
+図 3-2（1）　DB選択後の Credentials。資格情報が0件でもデータベース自体は選択済み。
+
+![選択した研修DBの Profiles を確認する。](../../steps/hd-select-profiles.png)
+
+図 3-2（2）　選択した研修DBの Profiles を確認する。
+
+![Vector indexes。RAGでDB側のベクトル索引を使うときに確認する。](../../steps/hd-select-indexes.png)
+
+図 3-2（3）　Vector indexes。RAGでDB側のベクトル索引を使うときに確認する。
 
 ## Step 3　候補が空の理由を絞る
 
@@ -34,9 +42,15 @@
 
 3.2　見えているパッケージだけで実効権限を断定せず、DB担当者に対象ユーザー名を伝える。
 
-![Select database を開き、登録した接続名が候補に現れるかを確認する。](../../steps/select-candidate.png)
+3.3　大阪では Suite AIDP Select AI を実際に選択でき、Access は Partial access (5/6) だった。
 
-図 3-3　Select database を開き、登録した接続名が候補に現れるかを確認する。
+3.4　内訳の Network ACL に DBMS_NETWORK_ACL_ADMIN の不足が表示された。
+
+3.5　DB候補が空の段階と、選んだ後のパッケージ確認を区別する。
+
+![Access の内訳。大阪の演習ユーザーでは Network ACL のパッケージ確認が Missing。](../../steps/hd-select-access.png)
+
+図 3-3　Access の内訳。大阪の演習ユーザーでは Network ACL のパッケージ確認が Missing。
 
 ## 確認すること
 

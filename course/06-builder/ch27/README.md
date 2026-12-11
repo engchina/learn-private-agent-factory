@@ -4,53 +4,53 @@
 
 モデル提供元のOCI APIキーと、完成したPAFフローを呼ぶ資格情報は用途が異なります。本章ではフローに対する利用者権限を使います。
 
-**始める前に**　第25章を公開できる権限、PAFの信頼済みHTTPSホスト、公開Agent ID、対象リソース用の統合キーまたはSDKログイン権限。
+**始める前に**　第25章で自分が公開した AobaDesk と、そのフローを実行できるPAFローカルアカウントを使用する。受付専用の AobaDeskIntake は第24章の成果として残す。
 
-**実機確認の範囲**　AobaDeskIntake の公開を確認した。実行キーを使う外部クライアントの疎通は受講環境で確認する。
+**実機確認の範囲**　受付版の公開は確認済み。業務版 AobaDesk に対するRESTとSDKの応答は実機での採録待ち。ここでは同一のIDと入力で実行し、各自の返答を記録する。
 
 ## Step 1　公開フローの呼出情報を確認する
 
-1.1　AobaDeskをPublishし、チャットの Integration options でAgent IDと利用できる認証方式を確認する。
+1.1　My Custom Flows で業務版 AobaDesk を選んで Publish する。
 
-1.2　Sample Code の対象が今回のCustom Workflowかを確かめる。
+1.2　公開済み一覧で名前を読み返す。
 
-![公開対象が AobaDeskIntake であることを確認し、Confirm。](../../steps/flow-publish.png)
+1.3　AobaDesk のチャットから Integration options を開き、Agent ID for SDK、Endpoint URL、API Key の対象が同じフローであることを確認する。
 
-図 27-1（1）　公開対象が AobaDeskIntake であることを確認し、Confirm。
+![AobaDesk の Integration options から Endpoint URL を確認する。各自の環境の値を使う。](../../steps/hd-business-endpoint.png)
 
-![Integration options の Agent ID for SDK と Sample Code の位置。](../../steps/integration-tabs.png)
-
-図 27-1（2）　Integration options の Agent ID for SDK と Sample Code の位置。
-
-![My Custom Flows の一覧に AobaDeskIntake が Published と表示された。](../../steps/flow-listed.png)
-
-図 27-1（3）　My Custom Flows の一覧に AobaDeskIntake が Published と表示された。
+図 27-1　AobaDesk の Integration options から Endpoint URL を確認する。各自の環境の値を使う。
 
 ## Step 2　RESTで一件送る
 
-2.1　「連携/呼出例.py」の説明に従い、まずrestモードでQ01を送る。
+2.1　API Key で AobaDesk 用の統合キーを用意する。
 
-2.2　キーは環境変数から読み、画面や教材に転記しない。
+2.2　展開フォルダーの端末で PAF_BASE_URL に自分のAPIベースURL（末尾 /agentFactory/v1）、PAF_AGENT_ID に取得したIDを設定する。
 
-2.3　エラーなら公開状態、キーの対象Agent、TLSを順に確認する。
+2.3　PowerShellでは $env:PAF_AGENT_ID="自分のID" の書式を使い、PAF_BASE_URL も同様に設定する。
 
-![Sample Code を開き、自分のフロー用の呼び方を読む。](../../steps/integration-sample.png)
+2.4　Macでは export PAF_AGENT_ID="自分のID" の書式を使う。
 
-図 27-2（1）　Sample Code を開き、自分のフロー用の呼び方を読む。
+2.5　python 実習/連携/呼出例.py rest を実行し、非表示の入力欄で統合キーを渡す。
 
-![公開した研修用フローの API Key タブ。発行前は Generate API key が表示される。](../../steps/flow-api-key-button.png)
+2.6　結果の message から注文、料金、根拠を記録する。
 
-図 27-2（2）　公開した研修用フローの API Key タブ。発行前は Generate API key が表示される。
+![API Key の発行入口。Endpoint と ID だけでは外部から呼び出せない。](../../steps/hd-business-api.png)
+
+図 27-2　API Key の発行入口。Endpoint と ID だけでは外部から呼び出せない。
 
 ## Step 3　SDKで同じ入力を送る
 
-3.1　PAFの配布キットに含まれる対応版SDK wheelを仮想環境に導入する。
+3.1　PAF 26.10配布キットの applied-ai/kit/sdk から対応する .whl を取得する。
 
-3.2　同じスクリプトのsdkモードでPAFユーザーとしてログインし、同じAgent IDと入力で実行する。
+3.2　python -m venv .venv を実行し、Windowsは .venv/Scripts/python.exe、Macは .venv/bin/python を以後の python に使う。
 
-![Integration options で Agent ID for SDK を選び、スクリプトに渡すIDを取得する。](../../steps/sdk-id-tab.png)
+3.3　python -m pip install "取得したwheelのパス" の後、同じ端末で python 実習/連携/呼出例.py sdk を実行する。
 
-図 27-3　Integration options で Agent ID for SDK を選び、スクリプトに渡すIDを取得する。
+3.4　自分のPAFローカルアカウントでログインし、同じ AobaDesk への返答をRESTの返答と比べる。
+
+![同じ業務フローの Agent ID for SDK を選択する。IDの値はマスクした。](../../steps/hd-business-sdk.png)
+
+図 27-3　同じ業務フローの Agent ID for SDK を選択する。IDの値はマスクした。
 
 ## 確認すること
 
@@ -58,7 +58,7 @@ UI、REST、SDKで注文R101・追加料金1,200円・規約の根拠が一致�
 
 ## 自力演習
 
-別Agent用のキーで失敗したら、そのAgent IDを入れ替えて解決してよいか。
+HTTP 403が返ったとき、取得したIDとキーがどの公開フローに属するか、どこで確かめるか。
 
 ## 解答例
 

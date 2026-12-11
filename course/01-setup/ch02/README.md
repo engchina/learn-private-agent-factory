@@ -14,21 +14,9 @@
 
 1.3　接続ユーザーとパスワードを入力し、Test connection → Add database source を実行する。
 
-![① DB接続を表示する。　② PDFを扱うときは File sources に切り替える。](../../steps/source-list.png)
+![データソース一覧の2件が connected。Suite AIDP Select AI が研修用に登録した接続。](../../steps/hd-adb-connected.png)
 
-図 2-1（1）　① DB接続を表示する。　② PDFを扱うときは File sources に切り替える。
-
-![① 対象のADBに合わせて Wallet を選ぶ。](../../steps/source-type.png)
-
-図 2-1（2）　① 対象のADBに合わせて Wallet を選ぶ。
-
-![① 対象DBの Wallet ZIP を選ぶ。](../../steps/wallet-upload.png)
-
-図 2-1（3）　① 対象DBの Wallet ZIP を選ぶ。
-
-![① 接続を試す。　② 成功後に Add database source で登録する。](../../steps/source-actions.png)
-
-図 2-1（4）　① 接続を試す。　② 成功後に Add database source で登録する。
+図 2-1　データソース一覧の2件が connected。Suite AIDP Select AI が研修用に登録した接続。
 
 ## Step 2　規約PDFを分けて登録する
 
@@ -38,27 +26,19 @@
 
 2.3　Source name に AobaRulesDec、Description に「研修用の架空資料。2026年12月版。」と入力する。
 
-![File Source の名前と説明を入力する。](../../steps/file-fields.png)
-
-図 2-2（1）　File Source の名前と説明を入力する。
-
 2.4　Upload files from your system で 貸出規約・新版.pdf を選ぶ。
-
-![対象のPDFを選ぶ。下の行に選んだファイル名が出る。](../../steps/file-upload.png)
-
-図 2-2（2）　対象のPDFを選ぶ。下の行に選んだファイル名が出る。
 
 2.5　ファイル名を確認して Add file source を押す。
 
-![選択を確かめ、右下の Add file source を押す。](../../steps/file-add.png)
-
-図 2-2（3）　選択を確かめ、右下の Add file source を押す。
-
 2.6　旧版は AobaRulesNov、法人特約は AobaCorporateTerms として別々に登録し、各ファイルの Completed を確認する。
 
-![三回のアップロード結果。各ファイル名の下に Completed と表示される。](../../steps/three-pdfs.png)
+![教材3件の名称と uploaded を照合する。索引作成の完了は第9章で確かめる。](../../steps/hd-files-done.png)
 
-図 2-2（4）　三回のアップロード結果。各ファイル名の下に Completed と表示される。
+図 2-2（1）　教材3件の名称と uploaded を照合する。索引作成の完了は第9章で確かめる。
+
+![同じ画面の名前列と状態列を横に並べた拡大。上から新版、法人特約、旧版。](../../steps/hd-files-done-columns.png)
+
+図 2-2（2）　同じ画面の名前列と状態列を横に並べた拡大。上から新版、法人特約、旧版。
 
 ## Step 3　知識ストアとDBを対応づける
 
@@ -76,21 +56,9 @@
 
 3.7　一覧に AobaKnowledge が現れたことを確認して第18章へ進む。
 
-![① 知識ストア　② 対象DB　③ 埋め込みモデル。図の初期値を使うかは研修環境に合わせて判断する。](../../steps/graph-config.png)
+![Data Sources の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-data-sources-ai-knowledge-store.png)
 
-図 2-3（1）　① 知識ストア　② 対象DB　③ 埋め込みモデル。図の初期値を使うかは研修環境に合わせて判断する。
-
-![Store name、Description、Semantic layer type を設定する。](../../steps/store-kind.png)
-
-図 2-3（2）　Store name、Description、Semantic layer type を設定する。
-
-![Link database sources で、研修用に登録した接続を選んだ状態。](../../steps/store-linked.png)
-
-図 2-3（3）　Link database sources で、研修用に登録した接続を選んだ状態。
-
-![接続テスト成功後、保存時に返ったエラー。管理者に依頼する二つの権限が表示される。](../../steps/store-grants.png)
-
-図 2-3（4）　接続テスト成功後、保存時に返ったエラー。管理者に依頼する二つの権限が表示される。
+図 2-3　Data Sources の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## 確認すること
 

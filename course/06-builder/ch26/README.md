@@ -4,39 +4,75 @@
 
 在庫サービスを利用する場合も、注文台帳とは別に「いつの情報か」を扱います。接続できなかったときは担当者に引き継ぎます。
 
-**始める前に**　PAFホストから到達可能な研修用MCPサーバー、読取専用の在庫ツール、接続に応じた認証情報。同梱の「連携/在庫MCP.py」は講師用サンプル。mcp 1.xを導入した演習環境で起動し、認証付きHTTPS経由でPAFから到達できるよう講師が配備する。
+**始める前に**　Step 1 はPAFから Microsoft Learn の公開MCPへのHTTPS接続が可能な環境を使う。Step 2 はPython 3.10以降と教材フォルダーを使い、外部の在庫サービスを用意せずに実行できる。
 
-**実機確認の範囲**　登録フォームを実機で確認。実行にはPAFから到達できる演習サーバーと指定の認証が必要。
+**実機確認の範囲**　大阪PAFで文書サービスの接続テストと保存まで実施した。在庫ツールは読者のPCと同じローカル構成で3回呼び出し、予約番号まで照合した。PAFから教材の在庫サーバーへの呼び出しは別の実習となる。
 
-## Step 1　MCPサーバーの接続を設定する
+## Step 1　公開MCPをPAFに接続して保存する
 
-1.1　MCP Servers → Add MCP server で研修用URL・認証方式を指定し、接続をテストして保存する。
+1.1　MCP Servers → Add MCP server を押す。
 
-1.2　公開ツール一覧で機器番号と日付を引数に取る読取ツールを確認する。
+1.2　Server name は AobaDocsPractice、Server URL は https://learn.microsoft.com/api/mcp、Authentication mode は Direct を選ぶ。
 
-![① サーバー名　② 研修用の接続URLを入力する。](../../steps/mcp-fields.png)
+1.3　Test connection を押し、MCP connection successful を読んでから Add MCP server を押す。
 
-図 26-1（1）　① サーバー名　② 研修用の接続URLを入力する。
+1.4　一覧に名前と状態が表示される。
 
-![① Direct　② Bearer Token。サーバー側で指定された方式に合わせる。](../../steps/mcp-auth.png)
+1.5　自社の接続先では指定された Basic Authentication、Bearer Token、OAuth、Auth Request を選ぶ。
 
-図 26-1（2）　① Direct　② Bearer Token。サーバー側で指定された方式に合わせる。
+1.6　OAuth の Authorization code は管理者の共有接続と利用者別サインインを区別する。
 
-## Step 2　在庫確認の引数を渡す
+1.7　Client credentials はサービス自身の資格情報で接続する。
 
-2.1　AobaDeskの演習コピーでMCPツールを選ぶ。
+![MCP Servers の登録フォーム。サーバー名・URL・Direct を入力して接続を試す。](../../steps/hd-mcp-direct.png)
 
-2.2　同梱版の check_booking には equipment=「PJ01」、requested_date=「2026-12-12」を渡す。
+図 26-1（1）　MCP Servers の登録フォーム。サーバー名・URL・Direct を入力して接続を試す。
 
-2.3　台帳の確定予約データと照合する。
+![AobaDocsPractice のテストに MCP connection successful が表示された。](../../steps/hd-mcp-direct-result.png)
 
-[台帳照合の実習ファイル](../../../実習/台帳を照合.py)　教材ZIPを展開し、ルートで python 実習/台帳を照合.py を起動する。表示されたローカルURLを開き、下図の演習名と入力値で「照合する」を押す。「実行するSQL」を開くと問い合わせ式を読める。
+図 26-1（2）　AobaDocsPractice のテストに MCP connection successful が表示された。
 
-![同梱「台帳照合」の実行画面。① 条件を確認して「照合する」を押す。② 該当行と値を確認する。](../../steps/sheet-booking.png)
+![接続テストが成功したことを確認してから右下の Add MCP server を押す。](../../steps/hd-mcp-direct-result-detail.png)
 
-図 26-2　同梱「台帳照合」の実行画面。① 条件を確認して「照合する」を押す。② 該当行と値を確認する。
+図 26-1（3）　接続テストが成功したことを確認してから右下の Add MCP server を押す。
 
-## Step 3　成功時と失敗時を比べる
+![保存後の一覧。登録名 AobaDocsPractice と接続状態を確認する。](../../steps/hd-mcp-saved.png)
+
+図 26-1（4）　保存後の一覧。登録名 AobaDocsPractice と接続状態を確認する。
+
+![Authorization code を選んだときの接続主体の選択欄。](../../steps/hd-mcp-oauth.png)
+
+図 26-1（5）　Authorization code を選んだときの接続主体の選択欄。
+
+![Client credentials の設定欄。利用するサービスの管理者から値を受け取る。](../../steps/hd-mcp-client.png)
+
+図 26-1（6）　Client credentials の設定欄。利用するサービスの管理者から値を受け取る。
+
+## Step 2　教材の在庫ツールを3回呼び出す
+
+2.1　教材を展開したディレクトリで python -m venv .venv を実行する。
+
+2.2　Windows は .venv/Scripts/python.exe、macOS は .venv/bin/python を以下の python に使う。
+
+2.3　python -m pip install "mcp>=1,<2" でライブラリを入れ、python 実習/連携/在庫MCP.py を起動して待つ。
+
+2.4　もう一つの端末を同じフォルダーで開き、同じ仮想環境の python 実習/連携/MCPを試す.py を実行する。
+
+2.5　公開ツール check_booking に続いて、一日目のPJ01は予約なし、PJ02はB01、翌日のPJ01はB03と出る。
+
+2.6　3行の末尾が「一致」になることを確認する。
+
+2.7　終了時はサーバー側で Ctrl+C を押す。
+
+**MCPクライアントで確認した実行結果**
+
+| 機器 | 照会日 | 実際の予約番号 | 判定 |
+|---|---|---|---|
+| PJ01 | 2026-12-12 | なし | 一致 |
+| PJ02 | 2026-12-12 | B01 | 一致 |
+| PJ01 | 2026-12-13 | B03 | 一致 |
+
+## Step 3　接続失敗と予約なしを区別する
 
 3.1　接続先の名前が誤っている場合を試す。
 
@@ -46,9 +82,19 @@
 
 3.4　利用者への回答には「予約状況を照会できないため、延長可否は担当者が確認します」と記載する。
 
-![到達しない研修用ホストでの接続テスト。宛先名を解決できないエラーが出た。](../../steps/mcp-failure.png)
+3.5　自分の在庫サービスをPAFから呼ぶ場合は、PAFホストから到達できる認証付きHTTPSのURLを別名で登録する。
 
-図 26-3　到達しない研修用ホストでの接続テスト。宛先名を解決できないエラーが出た。
+3.6　Agent Builder の Tools から MCP server を追加し、在庫サーバーと check_booking を選ぶ。
+
+3.7　equipment と requested_date はStep 2と同じ値を使う。
+
+3.8　公開文書用の AobaDocsPractice は在庫ツールを提供しない。
+
+3.9　在庫サービスがない場合はここで第27章に進む。
+
+![テスト用の無効な名前で、400 Bad Request と Unable to resolve destination host が出た。](../../steps/hd-mcp-failed.png)
+
+図 26-3　テスト用の無効な名前で、400 Bad Request と Unable to resolve destination host が出た。
 
 ## 確認すること
 

@@ -12,9 +12,9 @@
 
 1.2　名称と使用ノードを記録してBuilderで開き、研修用の別名で保存する。
 
-![① テンプレート名の一部で検索する。](../../steps/gallery-search.png)
+![Template Gallery の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-template-gallery.png)
 
-図 23-1　① テンプレート名の一部で検索する。
+図 23-1　Template Gallery の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## Step 2　入出力をたどる
 
@@ -22,9 +22,9 @@
 
 2.2　Playgroundで「注文R101の延長について相談します」と送り、入力から出力までの接続を指でたどる。
 
-![Agent の Select LLM to use で OsakaGPTOSS120B (oci) を選ぶ。](../../steps/builder-llm-live.png)
+![受付版の三つのノード。左の Output から中央の Prompt、中央の Message から右の Message へ線をたどる。](../../steps/hd-intake-wired.png)
 
-図 23-2　Agent の Select LLM to use で OsakaGPTOSS120B (oci) を選ぶ。
+図 23-2　受付版の三つのノード。左の Output から中央の Prompt、中央の Message から右の Message へ線をたどる。
 
 ## Step 3　保存したフローを開き直す
 
@@ -32,13 +32,15 @@
 
 3.2　Import/Export が使える場合は演習用フローの書き出し内容を確認し、別名で読み込んだコピーを同じ入力で試す。
 
-![① 保存したフローの Import/Export を開く。](../../steps/flows-actions.png)
+3.3　持ち運ぶ練習は My Custom Flows で自分の下書きを選び、Import/Export からエクスポートする。
 
-図 23-3（1）　① 保存したフローの Import/Export を開く。
+3.4　別環境に取り込む前に必要なモデル・接続・対象Agent名を控え、インポートしたコピーで再指定する。
 
-![Edit details に名前と説明を入力し、Save changes。](../../steps/flow-name.png)
+3.5　Agent Spec は外部仕様に対応する別の入口。
 
-図 23-3（2）　Edit details に名前と説明を入力し、Save changes。
+![My Custom Flows の受付版。Published、Clone、Edit の位置を確認する。](../../steps/hd-flow-intake.png)
+
+図 23-3　My Custom Flows の受付版。Published、Clone、Edit の位置を確認する。
 
 ## 確認すること
 

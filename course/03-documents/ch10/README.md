@@ -10,35 +10,27 @@
 
 旧版第2条と新版第2条を並べて、11月1,000円、12月1,200円という差分と適用日を控える。
 
-![貸出規約・旧版・第2条（配布PDF抜粋）。新版と単価を比較する。](../../steps/old2.png)
+![配布原本「貸出規約・旧版」の見出しと条文。枠内の第2条を照合する。](../../steps/doc-old2.png)
 
-図 10-1（1）　貸出規約・旧版・第2条（配布PDF抜粋）。新版と単価を比較する。
+図 10-1（1）　配布原本「貸出規約・旧版」の見出しと条文。枠内の第2条を照合する。
 
-![貸出規約・新版・第2条（配布PDF抜粋）。適用日と「1台につき1暦日」を照合する。](../../steps/rule2.png)
+![配布原本「貸出規約・新版」の見出しと条文。枠内の第2条を照合する。](../../steps/doc-rule2.png)
 
-図 10-1（2）　貸出規約・新版・第2条（配布PDF抜粋）。適用日と「1台につき1暦日」を照合する。
+図 10-1（2）　配布原本「貸出規約・新版」の見出しと条文。枠内の第2条を照合する。
 
 ## Step 2　新版を取り込み直す
 
 2.1　Ingestion Service で AobaRulesHistory の Actions → Edit を押す。
 
-![対象の Actions から Edit を開く。元のソースを維持したまま新版を追加する。](../../steps/ingest-edit.png)
-
-図 10-2（1）　対象の Actions から Edit を開く。元のソースを維持したまま新版を追加する。
-
 2.2　AobaRulesNov のチェックを残して AobaRulesDec を追加する。
 
 2.3　Selected data sources (2) を確認して Next を押す。
 
-![旧版と新版の二件が選択されている。](../../steps/ingest-two.png)
-
-図 10-2（2）　旧版と新版の二件が選択されている。
-
 2.4　埋め込みモデルが OsakaEmbed4 であることを確かめ、次の確認画面で Update ingestion を押す。
 
-![Update ingestion で変更を適用する。](../../steps/ingest-update.png)
+![既存の v2 を Edit で開いた状態。旧版と新版の2件を照合する。](../../steps/hd-ingest-two.png)
 
-図 10-2（3）　Update ingestion で変更を適用する。
+図 10-2　既存の v2 を Edit で開いた状態。旧版と新版の2件を照合する。
 
 ## Step 3　更新後の成果物を特定する
 
@@ -48,9 +40,9 @@
 
 3.3　処理中は新しい版に Active が付くまで待ち、Completed と Active v2 を確認する。
 
-![更新後の実機表示。Version 2、2 sources、Active の三つを照合する。](../../steps/ingest-v2.png)
+![展開した履歴。Version 2 のソース数、分割条件、OsakaEmbed4 を読み取る。](../../steps/hd-ingestion-versions.png)
 
-図 10-3　更新後の実機表示。Version 2、2 sources、Active の三つを照合する。
+図 10-3　展開した履歴。Version 2 のソース数、分割条件、OsakaEmbed4 を読み取る。
 
 ## 確認すること
 

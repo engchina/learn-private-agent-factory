@@ -14,9 +14,13 @@
 
 1.2　共有に許可した読み取り範囲で、あらかじめ作成された確認用課題のキーと要約が取得できることを試す。
 
-![① Jira config　② Confluence config　③ Change DB。DB切替の机上演習では設定項目を読む。](../../steps/jira-tabs.png)
+1.3　Application Settings → Jira Config を開き、Allowed Base URLs、Allowed Operations、Allowed Projects、Allowed Read Fields、Allowed Update Fields を順に読む。
 
-図 31-1　① Jira config　② Confluence config　③ Change DB。DB切替の机上演習では設定項目を読む。
+1.4　演習用の案件を読むために必要な項目だけを書き出す。
+
+![Jira Config で許可する操作・プロジェクト・読取／更新項目の範囲を確認する。](../../steps/hd-jira-policy.png)
+
+図 31-1　Jira Config で許可する操作・プロジェクト・読取／更新項目の範囲を確認する。
 
 ## Step 2　研修用のページを取り込む
 
@@ -26,9 +30,13 @@
 
 2.3　ページ名と引用文を照合する。
 
-![Allowed operations の欄で許可する操作を確認する。](../../steps/confluence-policy.png)
+2.4　Confluence Config の Allowed operations、Allowed space IDs or keys、Allowed page IDs を読む。
 
-図 31-2　Allowed operations の欄で許可する操作を確認する。
+2.5　研修ページを参照できる範囲と書き込みの可否を分けて記録する。
+
+![Confluence Config のポリシー。許可する操作、スペース、ページを限定できる。](../../steps/hd-confluence-policy.png)
+
+図 31-2　Confluence Config のポリシー。許可する操作、スペース、ページを限定できる。
 
 ## Step 3　DB切替を机上で予行する
 
@@ -36,9 +44,9 @@
 
 3.2　机上表に現行DB、新DB、対象Wallet、切替後に確かめるログイン・資料検索・フロー実行と復旧担当を記入する。
 
-![Change DB にある、切替先の Wallet ZIP を指定する欄。](../../steps/db-switch-wallet.png)
+![Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-application-settings-change-db.png)
 
-図 31-3　Change DB にある、切替先の Wallet ZIP を指定する欄。
+図 31-3　Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## 確認すること
 

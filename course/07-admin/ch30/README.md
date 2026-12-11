@@ -8,19 +8,17 @@
 
 ## Step 1　記憶用モデルを確認する
 
-1.1　Application Settings → Agent Memory を開き、Default embedding model と設定上部の注意書きを読む。
+1.1　Application Settings → Agent Memory を開く。
 
-1.2　この画面は設定後に選択モデルを変更できないと明記している。
+1.2　Default embedding model と構成後の制限を読む。
 
-1.3　研修環境の管理者が初期設定を済ませた場合のみ、演習フローのコピーで Agent Settings → Memory を有効にする。
+1.3　構成済みならモデル名を記録してStep 2に進む。
 
-![① 現在の既定モデルを読む。　② 変更するときは Configure を開く。](../../steps/memory-model.png)
+1.4　専用環境の初回構成では選択したモデルを後から変更できない点を確認してから Configure を使う。
 
-図 30-1（1）　① 現在の既定モデルを読む。　② 変更するときは Configure を開く。
+![Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-application-settings-agent-memory.png)
 
-![Agent Memory のモデルを一度構成すると変更できない、という画面上の注意を読む。](../../steps/memory-fixed.png)
-
-図 30-1（2）　Agent Memory のモデルを一度構成すると変更できない、という画面上の注意を読む。
+図 30-1　Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## Step 2　別の会話で希望を確かめる
 
@@ -34,9 +32,9 @@
 
 2.5　会話での再利用を調べるには、同じユーザーで同じAgentの新規会話を開き、保存した希望が反映されたかを別に記録する。
 
-![実機で保存した「研修用・金額の表示」。保存前は0件、保存後は1件。](../../steps/memory-one.png)
+![AobaResearchRules の記憶に、教材の金額表示の希望が1件ある。](../../steps/hd-memory-ready.png)
 
-図 30-2　実機で保存した「研修用・金額の表示」。保存前は0件、保存後は1件。
+図 30-2　AobaResearchRules の記憶に、教材の金額表示の希望が1件ある。
 
 ## Step 3　収集された実行を探す
 
@@ -44,9 +42,9 @@
 
 3.2　Utilities → Observability で対応する実行を探す。
 
-![① Traces に切り替え、調べる実行を選ぶ。](../../steps/trace-tab.png)
+![Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。](../../steps/hd-application-settings-observability.png)
 
-図 30-3　① Traces に切り替え、調べる実行を選ぶ。
+図 30-3　Application Settings の全景。左のメニューから入り、本文に示した項目を選ぶ。
 
 ## 確認すること
 
