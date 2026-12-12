@@ -1,0 +1,14 @@
+{
+  "ch31/01_api-key.png": {
+    "boxes": [
+      {"box": [922, 212, 984, 246], "badge": "top"},
+      {"box": [632, 335, 767, 381], "badge": "right"}
+    ]
+  },
+  "ch31/02_sample-code.png": {
+    "boxes": [
+      {"box": [1012, 210, 1112, 246], "badge": "top"},
+      {"box": [640, 590, 790, 620], "badge": "right"}
+    ]
+  }
+}

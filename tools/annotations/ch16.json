@@ -1,0 +1,32 @@
+{
+  "ch16/01_datasets.png": {
+    "boxes": [
+      [590, 960, 703, 1007],
+      {"box": [1443, 74, 1544, 120], "badge": "bottom"},
+      [1379, 960, 1506, 1007]
+    ]
+  },
+  "ch16/02_dataset-agent.png": {
+    "boxes": [
+      [458, 470, 738, 503]
+    ],
+    "numbered": false
+  },
+  "ch16/03_dataset-agent-chart.png": {
+    "boxes": [
+      {"box": [539, 339, 633, 372], "badge": "bottom"}
+    ]
+  },
+  "ch16/05_dataset-agent-sql.png": {
+    "boxes": [
+      {"box": [697, 500, 736, 531], "badge": "right"},
+      [1392, 563, 1455, 591]
+    ]
+  },
+  "ch16/07_odka.png": {
+    "boxes": [
+      [452, 592, 1495, 787]
+    ],
+    "numbered": false
+  }
+}

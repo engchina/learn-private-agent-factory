@@ -1,0 +1,13 @@
+{
+  "ch33/01_tracing-tool.png": {
+    "boxes": [
+      [749, 134, 1528, 462],
+      [1257, 478, 1399, 514],
+      {"box": [1414, 478, 1524, 514], "badge": "bottom"}
+    ]
+  },
+  "ch33/02_tracing-list.png": {
+    "boxes": [[862, 368, 1006, 412]],
+    "numbered": false
+  }
+}
