@@ -19,6 +19,9 @@ PAF 26.10 の画面は英語です。本書では、画面の名前やボタン�
 | | **Deep NL2SQL** | 自然文の質問を SQL にして台帳に答えるエージェント | 17、21、22 |
 | **UTILITIES** | **Agent Builder** | フローをキャンバスで組む画面 | 23〜26 |
 | | **Ingestion Service** | 取り込みサービス。データソースの文書を取り込み、版を管理する | 10、14 |
+
+| グループ | 画面 | 本書での呼び方・役割 | 章 |
+|---|---|---|---|
 | | **Prompt Lab** | プロンプトをモデルで試して比べる画面 | 8 |
 | | **Datasets** | PAF に付属するデータセットを取り込む画面 | 16 |
 | | **Observability** | オブザーバビリティ。会話のトレースを記録して見る | 33 |
@@ -28,6 +31,9 @@ PAF 26.10 の画面は英語です。本書では、画面の名前やボタン�
 | **SEMANTIC LAYER TOOLS** | **Knowledge Workbench** | Business Knowledge Graph（業務知識のグラフ）を作り、評価して公開する | 20、21 |
 | | **Memory Workbench** | エージェントが保存した記憶を確かめる | 22 |
 | | **Annotation Workbench** | 表と列に注釈（意味）を付ける | 19 |
+
+| グループ | 画面 | 本書での呼び方・役割 | 章 |
+|---|---|---|---|
 | **CONFIGURATION** | **Select AI Framework** | Select AI を使うデータベースの準備の状態を見る | 26 |
 | | **DB Agent Engine** | フローをデータベースの中で実行するための設定 | 29 |
 | | **Application Settings** | アプリケーションの設定。SMTP、SSO、Proxy、Observability、Agent Memory、Jira などのタブ（管理者だけが開ける） | 33、34 |
@@ -49,6 +55,9 @@ PAF 26.10 の画面は英語です。本書では、画面の名前やボタン�
 | **Publish agent**、**Publish** | エージェントやフローを公開する | 13、14、16、23、25、28 |
 | **New chat** | 新しい会話を始める | 13〜16、23 |
 | **Sources** | 回答の根拠にした文書 | 13、14、16 |
+
+| 画面の表記 | 意味 | 主な章 |
+|---|---|---|
 | **Refresh** | 一覧を読み直す | 10、16、27 |
 | **Actions** | 行ごとの操作（表示、共有、編集、削除など） | 6、7、14、27、32〜34 |
 | **Playground** | フローを試す画面 | 23、24、28 |
@@ -57,6 +66,9 @@ PAF 26.10 の画面は英語です。本書では、画面の名前やボタン�
 | **Import/Export**、**Import Flow**、**Export Selected**、**Export All** | フローのエクスポートとインポート | 23、30 |
 | **Integration options** | 公開したエージェントを API や A2A で呼ぶための設定（**API Key**、**Sample Code** など） | 28、31 |
 | **Persona**、**Clarification Level** | Deep NL2SQL の答え方（**Business Data User**／**SQL Database User**）と、聞き返しの度合い（**Low**／**Medium**／**High**） | 17、22 |
+
+| 画面の表記 | 意味 | 主な章 |
+|---|---|---|
 | **Remember this answer** | 聞き返しへの答えを記憶させる | 22 |
 
 公式ガイドによると、Agent Builder の部品は Agents、Language Model、Select AI、Tools、Inputs、Outputs、Data、Processing、Utilities に分かれています。本書の環境の **Components** の一覧では、**AGENTS**、**INPUTS**、**DATA** のように大文字の見出しで表示されました。
@@ -72,6 +84,9 @@ PAF 26.10 の画面は英語です。本書では、画面の名前やボタン�
 | **Active v1**、**Active v2** | **Ingestion Service** | 有効になっている取り込みの版 | 10、14、15 |
 | **available**、**importing**、**imported** | **Datasets** | 取り込める、取り込み中、取り込み済み | 16 |
 | **Ready** | RAG Agent の作成、**DB Agent Engine** | 使える状態、準備ができている | 13、29 |
+
+| 表示 | 出る画面 | 意味 | 章 |
+|---|---|---|---|
 | **Configuration required**、**Not tested** | **DB Agent Engine** | 準備が足りない、まだ確かめていない | 29 |
 | **AVAILABLE**、**MISSING** | **Select AI Framework** の **Access** | 使える、権限が足りない | 26 |
 | **Draft**、**Published** | **My Custom Flows** | まだ公開していない、公開した | 23、25 |
@@ -102,6 +117,9 @@ PAF 26.10 の画面は英語です。本書では、画面の名前やボタン�
 | ノード | node（**Components** の部品） | フローの一つひとつの処理 |
 | 業務知識 | business knowledge | 「確定延長料」のような会社の言葉の定義 |
 | 注釈 | annotation | 表と列に付ける意味の説明 |
+
+| 本書の言葉 | 英語（画面・公式ガイド） | 意味 |
+|---|---|---|
 | オブザーバビリティ | observability | 会話の処理の記録（トレース）を見て調べること |
 | 参照 SQL | reference SQL | 質問の正解を出す SQL。エージェントの答えと比べる |
 | 聞き返し | clarification | 質問があいまいなとき、エージェントが利用者に確かめること |
