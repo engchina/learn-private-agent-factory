@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="'Noto Sans CJK JP', sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="ara" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C74634"/></marker></defs>
+<rect x="0" y="0" width="1200" height="700" fill="#FFFFFF"/>
+<text x="30" y="40" font-size="24" fill="#222222" font-weight="bold" text-anchor="start">本書の進め方（部ごとに作るもの）</text>
+<rect x="30" y="80" width="330" height="110" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="48" y="114" font-size="19" fill="#222222" font-weight="bold" text-anchor="start">第1部 環境を作る</text>
+<text x="48" y="141" font-size="15" fill="#C74634" font-weight="bold" text-anchor="start">第1〜5章</text>
+<text x="48" y="164" font-size="15" fill="#666666" font-weight="normal" text-anchor="start">ADB・Suite・PAF の環境</text>
+<rect x="30" y="230" width="330" height="110" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="48" y="264" font-size="19" fill="#222222" font-weight="bold" text-anchor="start">第2部 モデルとデータ</text>
+<text x="48" y="291" font-size="15" fill="#C74634" font-weight="bold" text-anchor="start">第6〜12章</text>
+<text x="48" y="314" font-size="15" fill="#666666" font-weight="normal" text-anchor="start">モデル・AOBA スキーマ・規約 PDF</text>
+<rect x="30" y="400" width="330" height="110" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="48" y="434" font-size="19" fill="#222222" font-weight="bold" text-anchor="start">第3部 事前構築済み</text>
+<text x="48" y="461" font-size="15" fill="#C74634" font-weight="bold" text-anchor="start">第13〜16章</text>
+<text x="48" y="484" font-size="15" fill="#666666" font-weight="normal" text-anchor="start">規約 RAG Agent・Deep Research</text>
+<rect x="420" y="400" width="330" height="110" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="438" y="434" font-size="19" fill="#222222" font-weight="bold" text-anchor="start">第4部 Deep NL2SQL</text>
+<text x="438" y="461" font-size="15" fill="#C74634" font-weight="bold" text-anchor="start">第17〜22章</text>
+<text x="438" y="484" font-size="15" fill="#666666" font-weight="normal" text-anchor="start">業務知識付きの NL2SQL</text>
+<rect x="810" y="400" width="330" height="110" rx="10" fill="#FBEDEA" stroke="#C74634" stroke-width="2.5"/>
+<text x="828" y="434" font-size="19" fill="#C74634" font-weight="bold" text-anchor="start">第5部 Agent Builder</text>
+<text x="828" y="461" font-size="15" fill="#C74634" font-weight="bold" text-anchor="start">第23〜26章</text>
+<text x="828" y="484" font-size="15" fill="#222222" font-weight="normal" text-anchor="start">受付フロー</text>
+<rect x="810" y="560" width="330" height="110" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="828" y="594" font-size="19" fill="#222222" font-weight="bold" text-anchor="start">第6部 つなぐ</text>
+<text x="828" y="621" font-size="15" fill="#C74634" font-weight="bold" text-anchor="start">第27〜31章</text>
+<text x="828" y="644" font-size="15" fill="#666666" font-weight="normal" text-anchor="start">MCP・A2A・REST・SDK</text>
+<rect x="420" y="560" width="330" height="110" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="438" y="594" font-size="19" fill="#222222" font-weight="bold" text-anchor="start">第7部 運用・管理</text>
+<text x="438" y="621" font-size="15" fill="#C74634" font-weight="bold" text-anchor="start">第32〜36章</text>
+<text x="438" y="644" font-size="15" fill="#666666" font-weight="normal" text-anchor="start">共有・観測・保守・片付け</text>
+<line x1="195" y1="190" x2="195" y2="230" stroke="#666666" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="195" y1="340" x2="195" y2="400" stroke="#666666" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="360" y1="285" x2="585" y2="400" stroke="#666666" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="360" y1="455" x2="420" y2="455" stroke="#666666" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="750" y1="455" x2="810" y2="455" stroke="#666666" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="975" y1="510" x2="975" y2="560" stroke="#666666" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="810" y1="615" x2="750" y2="615" stroke="#666666" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="420" y="120" font-size="17" fill="#666666" font-weight="normal" text-anchor="start">前の部で作ったものを、次の部の材料にします。</text>
+<text x="420" y="150" font-size="17" fill="#666666" font-weight="normal" text-anchor="start">第3部の RAG Agent と第4部の Deep NL2SQL を、</text>
+<text x="420" y="180" font-size="17" fill="#666666" font-weight="normal" text-anchor="start">第5部の受付フローで組み合わせます。</text>
+</svg>

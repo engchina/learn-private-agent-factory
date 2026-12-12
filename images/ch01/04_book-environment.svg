@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="'Noto Sans CJK JP', sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="ara" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C74634"/></marker></defs>
+<rect x="0" y="0" width="1200" height="720" fill="#FFFFFF"/>
+<text x="30" y="40" font-size="24" fill="#222222" font-weight="bold" text-anchor="start">本書の環境と題材</text>
+<rect x="30" y="70" width="230" height="150" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="48" y="104" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">読者の端末</text>
+<text x="48" y="132" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Chrome・SSH</text>
+<text x="48" y="158" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">443・22 を</text>
+<text x="48" y="184" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">自分の IP だけに開ける</text>
+<rect x="290" y="70" width="880" height="400" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="308" y="104" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">OCI（大阪リージョン）</text>
+<rect x="310" y="130" width="400" height="150" rx="10" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="328" y="164" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">VCN（読者が作る・第2章）</text>
+<rect x="330" y="180" width="170" height="85" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="348" y="214" font-size="17" fill="#222222" font-weight="bold" text-anchor="start">Suite の VM</text>
+<text x="348" y="240" font-size="14" fill="#666666" font-weight="normal" text-anchor="start">RAG・NL2SQL・Agent</text>
+<rect x="520" y="180" width="170" height="85" rx="10" fill="#FBEDEA" stroke="#C74634" stroke-width="2.5"/>
+<text x="538" y="214" font-size="17" fill="#C74634" font-weight="bold" text-anchor="start">PAF の VM</text>
+<text x="538" y="240" font-size="14" fill="#222222" font-weight="normal" text-anchor="start">PAF のコンテナ</text>
+<rect x="740" y="130" width="410" height="150" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="758" y="164" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">Autonomous AI Database</text>
+<text x="758" y="192" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">1つを Suite と PAF で共有</text>
+<text x="758" y="218" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">PAF のリポジトリ・業務データ</text>
+<rect x="310" y="300" width="400" height="150" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="328" y="334" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">OCI Generative AI</text>
+<text x="328" y="362" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">openai.gpt-oss-120b（第6章）</text>
+<text x="328" y="388" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">cohere.embed-v4.0（第7章）</text>
+<rect x="740" y="300" width="410" height="150" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="758" y="334" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">第6部の連携で使うもの</text>
+<text x="758" y="362" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">MCP の入口の API Gateway</text>
+<text x="758" y="388" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Oracle AI Data Platform</text>
+<line x1="260" y1="180" x2="310" y2="200" stroke="#666666" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="30" y="520" font-size="17" fill="#222222" font-weight="bold" text-anchor="start">スタックが作るもの：ADB 1つ、Suite の VM、PAF の VM（第4章）</text>
+<rect x="30" y="545" width="1140" height="150" rx="10" fill="#FBEDEA" stroke="#C74634" stroke-width="2.5"/>
+<text x="48" y="579" font-size="20" fill="#C74634" font-weight="bold" text-anchor="start">題材：架空の機器レンタル会社「あおばレンタル」</text>
+<text x="48" y="607" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">規約：貸出規約（旧版・新版）、法人特約の PDF</text>
+<text x="48" y="633" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">台帳：機器・顧客・注文・貸出明細・予約・料金表・請求（2026年9月1日〜12月11日）</text>
+<text x="48" y="659" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">一冊を通す問い：「展示会が一日延びました。このプロジェクターは明日まで借りられますか。追加料金はいくらですか？」</text>
+</svg>

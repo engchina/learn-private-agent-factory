@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="'Noto Sans CJK JP', sans-serif">
+  <rect x="0" y="0" width="1200" height="640" fill="#ffffff"/>
+  <text x="600" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#222">DB Agent Engine でフローを DB の中で動かすための条件</text>
+
+  <!-- 帯 -->
+  <rect x="30" y="70" width="560" height="32" rx="4" fill="#f9e6e3"/>
+  <text x="310" y="92" text-anchor="middle" font-size="16" fill="#C74634">PAF の画面で選ぶ（Execution target）</text>
+  <rect x="610" y="70" width="560" height="32" rx="4" fill="#f2f2f2"/>
+  <text x="890" y="92" text-anchor="middle" font-size="16" fill="#555">DB の管理者が SQL で準備する（Administrator setup）</text>
+
+  <!-- 1 モデル -->
+  <rect x="30" y="118" width="560" height="190" rx="10" fill="#ffffff" stroke="#C74634" stroke-width="2"/>
+  <text x="54" y="156" font-size="20" font-weight="bold" fill="#222">1　モデル</text>
+  <text x="54" y="194" font-size="16" fill="#444">DB Agent Engine model：DB の中から呼ぶ生成モデル</text>
+  <text x="54" y="222" font-size="16" fill="#444">本書では openai.gpt-oss-120b（大阪）</text>
+  <text x="54" y="250" font-size="16" fill="#444">モデルや実行 DB を選び直したら readiness も確かめ直す</text>
+
+  <!-- 2 実行 DB -->
+  <rect x="30" y="326" width="560" height="190" rx="10" fill="#ffffff" stroke="#C74634" stroke-width="2"/>
+  <text x="54" y="364" font-size="20" font-weight="bold" fill="#222">2　実行 DB</text>
+  <text x="54" y="402" font-size="16" fill="#444">Execution database：フローを実行するデータベース</text>
+  <text x="54" y="430" font-size="16" fill="#444">本書では Application Database（共有の ADB、26ai）</text>
+  <text x="54" y="458" font-size="16" fill="#444">実行スキーマは AGENT_FACTORY_APP_USER</text>
+
+  <!-- 3 権限とパッケージ -->
+  <rect x="610" y="118" width="560" height="190" rx="10" fill="#ffffff" stroke="#888" stroke-width="2"/>
+  <text x="634" y="156" font-size="20" font-weight="bold" fill="#222">3　権限とパッケージ</text>
+  <text x="634" y="192" font-size="15" fill="#444">DBMS_AI_AGENT（条件分岐のパッケージ）</text>
+  <text x="634" y="218" font-size="15" fill="#444">AAI_DB_AGENT_ENGINE_MAP（Map／Parallel Map）</text>
+  <text x="634" y="244" font-size="15" fill="#444">CTXSYS.DBMS_VECTOR_CHAIN、UTL_HTTP</text>
+  <text x="634" y="270" font-size="15" fill="#444">CREATE CREDENTIAL、DBMS_CLOUD／DBMS_CLOUD_AI</text>
+
+  <!-- 4 モデルへの通信 -->
+  <rect x="610" y="326" width="560" height="190" rx="10" fill="#ffffff" stroke="#888" stroke-width="2"/>
+  <text x="634" y="364" font-size="20" font-weight="bold" fill="#222">4　モデルへの通信</text>
+  <text x="634" y="400" font-size="15" fill="#444">Model credential：モデルを呼ぶ資格情報</text>
+  <text x="634" y="426" font-size="15" fill="#444">Network ACL：実行スキーマからエンドポイントへの許可</text>
+  <text x="634" y="452" font-size="15" fill="#444">TLS trust：DB の信頼ストア</text>
+  <text x="634" y="478" font-size="15" fill="#444">Model endpoint：エンドポイントに届くか</text>
+
+  <!-- 下の注記 -->
+  <rect x="30" y="540" width="1140" height="76" rx="8" fill="#f7f7f7"/>
+  <text x="54" y="572" font-size="16" fill="#222">5　フローのノード：DB の中で動くノードだけで組んだフローが対象（対応表は公式ガイドの DB Agent Engine のページ）</text>
+  <text x="54" y="600" font-size="16" fill="#555">1〜4 がそろうと、Database readiness の項目がすべて Ready になる</text>
+</svg>
