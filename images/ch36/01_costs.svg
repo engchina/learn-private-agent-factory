@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="'Noto Sans CJK JP', sans-serif">
+  <rect x="0" y="0" width="1200" height="640" fill="#ffffff"/>
+  <text x="600" y="44" text-anchor="middle" font-size="26" font-weight="bold" fill="#222222">演習で費用がかかるものと、片付け方</text>
+  <text x="600" y="76" text-anchor="middle" font-size="16" fill="#666666">スタックが作ったものは Destroy でまとめて消え、自分で作ったものは一つずつ消す</text>
+
+  <!-- group 1 -->
+  <rect x="30" y="100" width="370" height="390" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+  <rect x="30" y="100" width="370" height="64" rx="10" fill="#C74634"/>
+  <rect x="30" y="150" width="370" height="14" fill="#C74634"/>
+  <text x="215" y="128" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">スタックが作ったもの</text>
+  <text x="215" y="153" text-anchor="middle" font-size="15" fill="#ffffff">Step 2 の Destroy で消える</text>
+  <g font-size="16" fill="#222222">
+    <text x="50" y="200">Suite の VM</text>
+    <text x="70" y="224" font-size="14" fill="#666666">E5.Flex 4 OCPU・32 GB、ブート 200 GB</text>
+    <text x="50" y="260">PAF の VM</text>
+    <text x="70" y="284" font-size="14" fill="#666666">E5.Flex 4 OCPU・32 GB、ブート 200 GB</text>
+    <text x="50" y="320">Autonomous AI Database（PAFBOOK）</text>
+    <text x="70" y="344" font-size="14" fill="#666666">2 ECPU、1 TB</text>
+    <text x="50" y="380">Oracle AI Data Platform（paf-book-aidp）</text>
+    <text x="50" y="420">MCP の入口の API Gateway</text>
+    <text x="50" y="466" font-size="14" fill="#666666">ADB だけ残すときは Step 3</text>
+  </g>
+
+  <!-- group 2 -->
+  <rect x="415" y="100" width="370" height="390" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+  <rect x="415" y="100" width="370" height="64" rx="10" fill="#C74634"/>
+  <rect x="415" y="150" width="370" height="14" fill="#C74634"/>
+  <text x="600" y="128" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">自分で作ったもの</text>
+  <text x="600" y="153" text-anchor="middle" font-size="15" fill="#ffffff">Step 4 で一つずつ消す</text>
+  <g font-size="16" fill="#222222">
+    <text x="435" y="200">Object Storage のバケット</text>
+    <text x="455" y="224" font-size="14" fill="#666666">第11章。中のオブジェクトを先に消す</text>
+    <text x="435" y="260">AIDP の Agent と計算資源</text>
+    <text x="455" y="284" font-size="14" fill="#666666">第27章。スタックの外で作ったもの</text>
+    <text x="435" y="320">Email Delivery の承認済み送信者</text>
+    <text x="455" y="344" font-size="14" fill="#666666">第34章。SMTP の資格情報も消す</text>
+  </g>
+
+  <!-- group 3 -->
+  <rect x="800" y="100" width="370" height="390" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+  <rect x="800" y="100" width="370" height="64" rx="10" fill="#C74634"/>
+  <rect x="800" y="150" width="370" height="14" fill="#C74634"/>
+  <text x="985" y="128" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">使った分だけかかるもの</text>
+  <text x="985" y="153" text-anchor="middle" font-size="15" fill="#ffffff">呼び出しを止めればかからない</text>
+  <g font-size="16" fill="#222222">
+    <text x="820" y="200">OCI Generative AI の呼び出し</text>
+    <text x="840" y="224" font-size="14" fill="#666666">openai.gpt-oss-120b、cohere.embed-v4.0</text>
+    <text x="840" y="248" font-size="14" fill="#666666">（大阪、オンデマンド）</text>
+    <text x="820" y="290">PAF と Select AI が使う API キーを</text>
+    <text x="820" y="316">Step 4 で消すと、これ以上は</text>
+    <text x="820" y="342">呼ばれない</text>
+  </g>
+
+  <!-- footer -->
+  <rect x="30" y="510" width="1140" height="104" rx="10" fill="#f2f2f2" stroke="#999999" stroke-width="1"/>
+  <text x="50" y="544" font-size="18" font-weight="bold" fill="#222222">費用はかからないが、残すと危ないもの（Step 4）</text>
+  <text x="50" y="576" font-size="16" fill="#222222">IAM のポリシー、API キー、OCR の Auth Token、アイデンティティ・ドメインのアプリと研修ユーザー、VCN、コンパートメント</text>
+  <text x="50" y="602" font-size="16" fill="#222222">端末に置いた CA 証明書・秘密鍵の PEM・SSH の鍵・.paf ファイル・診断の ZIP</text>
+</svg>

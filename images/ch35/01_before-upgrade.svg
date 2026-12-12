@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="'Noto Sans CJK JP', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666666"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="520" fill="#ffffff"/>
+  <text x="600" y="44" text-anchor="middle" font-size="26" font-weight="bold" fill="#222222">Suite のスタックで PAF の版を上げる流れ</text>
+  <text x="600" y="76" text-anchor="middle" font-size="16" fill="#666666">コンテナイメージを変える Apply は PAF の VM を作り直す。先に記録と退避を済ませる</text>
+
+  <g>
+    <rect x="30" y="110" width="255" height="230" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="30" y="110" width="255" height="48" rx="10" fill="#C74634"/>
+    <rect x="30" y="144" width="255" height="14" fill="#C74634"/>
+    <text x="157" y="142" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">1　記録する</text>
+    <text x="48" y="192" font-size="16" fill="#222222">モデル・データソース・</text>
+    <text x="48" y="218" font-size="16" fill="#222222">エージェント・ユーザーの</text>
+    <text x="48" y="244" font-size="16" fill="#222222">名前と設定を表に控える</text>
+    <text x="48" y="282" font-size="16" fill="#222222">回帰確認の質問と正解を</text>
+    <text x="48" y="308" font-size="16" fill="#222222">そろえる</text>
+  </g>
+  <line x1="285" y1="225" x2="317" y2="225" stroke="#666666" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="320" y="110" width="255" height="230" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="320" y="110" width="255" height="48" rx="10" fill="#C74634"/>
+    <rect x="320" y="144" width="255" height="14" fill="#C74634"/>
+    <text x="447" y="142" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">2　退避する</text>
+    <text x="338" y="192" font-size="16" fill="#222222">フローを .paf で</text>
+    <text x="338" y="218" font-size="16" fill="#222222">エクスポートする（第30章）</text>
+    <text x="338" y="256" font-size="16" fill="#222222">規約の PDF、OpenAPI の</text>
+    <text x="338" y="282" font-size="16" fill="#222222">JSON などの元のファイルを</text>
+    <text x="338" y="308" font-size="16" fill="#222222">手元に残す</text>
+  </g>
+  <line x1="575" y1="225" x2="607" y2="225" stroke="#666666" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="610" y="110" width="255" height="230" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="610" y="110" width="255" height="48" rx="10" fill="#C74634"/>
+    <rect x="610" y="144" width="255" height="14" fill="#C74634"/>
+    <text x="737" y="142" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">3　スタックを変える</text>
+    <text x="628" y="192" font-size="16" fill="#222222">PAF のコンテナイメージの</text>
+    <text x="628" y="218" font-size="16" fill="#222222">タグを新しい版にする</text>
+    <text x="628" y="256" font-size="16" fill="#222222">Plan で、置き換わるのが</text>
+    <text x="628" y="282" font-size="16" fill="#222222">PAF の VM だけかを</text>
+    <text x="628" y="308" font-size="16" fill="#222222">確かめてから Apply</text>
+  </g>
+  <line x1="865" y1="225" x2="897" y2="225" stroke="#666666" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="900" y="110" width="270" height="230" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="900" y="110" width="270" height="48" rx="10" fill="#C74634"/>
+    <rect x="900" y="144" width="270" height="14" fill="#C74634"/>
+    <text x="1035" y="142" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">4　戻して確かめる</text>
+    <text x="918" y="192" font-size="16" fill="#222222">初期化を見届ける（第5章）</text>
+    <text x="918" y="230" font-size="16" fill="#222222">登録し直し、.paf を</text>
+    <text x="918" y="256" font-size="16" fill="#222222">インポートする</text>
+    <text x="918" y="294" font-size="16" fill="#222222">同じ質問で回帰確認する</text>
+  </g>
+
+  <rect x="30" y="380" width="555" height="104" rx="10" fill="#f2f2f2" stroke="#999999" stroke-width="1"/>
+  <text x="50" y="416" font-size="18" font-weight="bold" fill="#222222">残るもの</text>
+  <text x="50" y="448" font-size="16" fill="#222222">ADB と、その中の台帳（AOBA・AOBA_RO）、Suite の VM</text>
+  <text x="50" y="472" font-size="16" fill="#666666">コンテナイメージの変更では置き換わらない</text>
+
+  <rect x="615" y="380" width="555" height="104" rx="10" fill="#fdf3f1" stroke="#C74634" stroke-width="1.5"/>
+  <text x="635" y="416" font-size="18" font-weight="bold" fill="#C74634">作り直されるもの</text>
+  <text x="635" y="448" font-size="16" fill="#222222">PAF の VM と専用ディスク、PAF の DB のデータ</text>
+  <text x="635" y="472" font-size="16" fill="#666666">モデル・ソース・エージェント・フロー・ユーザー・API キー</text>
+</svg>
