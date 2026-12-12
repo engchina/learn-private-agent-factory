@@ -1,0 +1,347 @@
+{
+  "ch20/01_graph-create.png": {
+    "boxes": [
+      {
+        "box": [
+          52,
+          268,
+          1045,
+          324
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          52,
+          400,
+          1045,
+          456
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          52,
+          531,
+          1045,
+          587
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          52,
+          661,
+          1045,
+          718
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          948,
+          767,
+          1045,
+          830
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch20/02_graph-creating.png": {
+    "boxes": [
+      {
+        "box": [
+          56,
+          474,
+          800,
+          576
+        ],
+        "badge": "top"
+      }
+    ]
+  },
+  "ch20/03_graph-unpublished.png": {
+    "boxes": [
+      {
+        "box": [
+          6,
+          118,
+          1535,
+          192
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          244,
+          262,
+          416,
+          455
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          1290,
+          256,
+          1350,
+          286
+        ],
+        "badge": "bottom"
+      }
+    ]
+  },
+  "ch20/04_overview-edit.png": {
+    "boxes": [
+      {
+        "box": [
+          45,
+          44,
+          790,
+          178
+        ],
+        "badge": "top"
+      },
+      {
+        "box": [
+          47,
+          360,
+          777,
+          775
+        ],
+        "badge": "topleft"
+      }
+    ]
+  },
+  "ch20/05_topic-add.png": {
+    "boxes": [
+      {
+        "box": [
+          45,
+          190,
+          408,
+          247
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          426,
+          181,
+          790,
+          248
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          45,
+          319,
+          790,
+          453
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          45,
+          489,
+          790,
+          755
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          733,
+          15,
+          811,
+          78
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch20/06_knowledge-category.png": {
+    "boxes": [
+      {
+        "box": [
+          33,
+          13,
+          301,
+          338
+        ],
+        "badge": "topleft"
+      }
+    ]
+  },
+  "ch20/07_business-knowledge.png": {
+    "boxes": [
+      {
+        "box": [
+          31,
+          287,
+          1326,
+          352
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          31,
+          365,
+          1326,
+          765
+        ],
+        "badge": "topleft"
+      }
+    ]
+  },
+  "ch20/08_graph-topics.png": {
+    "boxes": [
+      {
+        "box": [
+          486,
+          517,
+          626,
+          673
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          1299,
+          614,
+          1515,
+          656
+        ],
+        "badge": "bottom"
+      }
+    ]
+  },
+  "ch20/09_nlsql-add.png": {
+    "boxes": [
+      {
+        "box": [
+          64,
+          214,
+          637,
+          473
+        ],
+        "badge": "top"
+      },
+      {
+        "box": [
+          741,
+          214,
+          1313,
+          472
+        ],
+        "badge": "top"
+      },
+      {
+        "box": [
+          1204,
+          489,
+          1313,
+          551
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch20/10_nlsql-list.png": {
+    "boxes": [
+      {
+        "box": [
+          466,
+          108,
+          575,
+          146
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          1189,
+          300,
+          1257,
+          338
+        ],
+        "badge": "top"
+      },
+      {
+        "box": [
+          767,
+          400,
+          991,
+          630
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          1017,
+          401,
+          1139,
+          436
+        ],
+        "badge": "bottom"
+      }
+    ]
+  },
+  "ch20/11_relevant-documents.png": {
+    "boxes": [
+      {
+        "box": [
+          45,
+          388,
+          790,
+          530
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          45,
+          546,
+          790,
+          617
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          654,
+          704,
+          811,
+          767
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch20/12_topic-saved.png": {
+    "boxes": [
+      {
+        "box": [
+          30,
+          590,
+          778,
+          672
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          30,
+          710,
+          778,
+          876
+        ],
+        "badge": "topleft"
+      }
+    ]
+  }
+}
