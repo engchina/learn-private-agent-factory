@@ -216,7 +216,82 @@
       }
     ]
   },
-  "ch32/12_resource-access.png": {
+  "ch32/11_model-share.png": {
+    "boxes": [
+      {
+        "box": [
+          196,
+          160,
+          306,
+          206
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          40,
+          388,
+          872,
+          464
+        ],
+        "badge": "bottom"
+      }
+    ]
+  },
+  "ch32/12_set-default-llm.png": {
+    "boxes": [
+      {
+        "box": [
+          1392,
+          326,
+          1446,
+          362
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          1240,
+          470,
+          1438,
+          518
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch32/13_member-answer.png": {
+    "boxes": [
+      {
+        "box": [
+          86,
+          300,
+          862,
+          352
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          98,
+          436,
+          792,
+          466
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          98,
+          480,
+          1368,
+          542
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch32/14_resource-access.png": {
     "boxes": [
       [
         798,
@@ -232,7 +307,7 @@
       ]
     ]
   },
-  "ch32/13_resource-users.png": {
+  "ch32/15_resource-users.png": {
     "boxes": [
       {
         "box": [
@@ -251,7 +326,7 @@
       ]
     ]
   },
-  "ch32/14_resource-groups.png": {
+  "ch32/16_resource-groups.png": {
     "boxes": [
       {
         "box": [
