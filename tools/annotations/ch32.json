@@ -52,7 +52,17 @@
       }
     ]
   },
-  "ch32/03_create-group.png": {
+  "ch32/03_user-added.png": {
+    "boxes": [
+      [
+        37,
+        470,
+        1512,
+        535
+      ]
+    ]
+  },
+  "ch32/04_create-group.png": {
     "boxes": [
       [
         773,
@@ -77,7 +87,7 @@
       }
     ]
   },
-  "ch32/04_group.png": {
+  "ch32/05_group.png": {
     "boxes": [
       [
         1234,
@@ -87,7 +97,26 @@
       ]
     ]
   },
-  "ch32/05_share.png": {
+  "ch32/06_add-member.png": {
+    "boxes": [
+      [
+        40,
+        350,
+        898,
+        404
+      ],
+      {
+        "box": [
+          920,
+          201,
+          1077,
+          264
+        ],
+        "badge": "bottom"
+      }
+    ]
+  },
+  "ch32/07_share.png": {
     "boxes": [
       {
         "box": [
@@ -121,7 +150,73 @@
       }
     ]
   },
-  "ch32/07_resource-access.png": {
+  "ch32/08_ds-share.png": {
+    "boxes": [
+      {
+        "box": [
+          200,
+          165,
+          306,
+          210
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          40,
+          390,
+          875,
+          468
+        ],
+        "badge": "right"
+      }
+    ]
+  },
+  "ch32/09_member-agents.png": {
+    "boxes": [
+      {
+        "box": [
+          1356,
+          4,
+          1552,
+          36
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          20,
+          128,
+          1532,
+          212
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          1456,
+          148,
+          1530,
+          191
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch32/10_member-no-model.png": {
+    "boxes": [
+      {
+        "box": [
+          1174,
+          134,
+          1543,
+          168
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch32/12_resource-access.png": {
     "boxes": [
       [
         798,
@@ -134,6 +229,44 @@
         468,
         1508,
         512
+      ]
+    ]
+  },
+  "ch32/13_resource-users.png": {
+    "boxes": [
+      {
+        "box": [
+          62,
+          428,
+          172,
+          466
+        ],
+        "badge": "top"
+      },
+      [
+        52,
+        537,
+        887,
+        597
+      ]
+    ]
+  },
+  "ch32/14_resource-groups.png": {
+    "boxes": [
+      {
+        "box": [
+          196,
+          428,
+          306,
+          466
+        ],
+        "badge": "top"
+      },
+      [
+        52,
+        537,
+        887,
+        597
       ]
     ]
   }
