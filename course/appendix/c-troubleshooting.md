@@ -121,7 +121,7 @@
 
 | 方法 | 手順 | 章 |
 |---|---|---|
-| 画面から | 管理者で、右上のプロフィールのアイコン › **About** › **Collect Diagnostics** | 第35章、公式ガイド |
+| 画面から | 管理者で、右上のメールアドレス › **About** › **Collect diagnostics** | 第35章、公式ガイド |
 | キットのコマンドで | キットで導入した環境では `make diagnose`（付録 A） | 付録 A |
 | VM のログ | `journalctl -u paf` と `podman logs paf`（本書の環境） | 第5章 |
 
