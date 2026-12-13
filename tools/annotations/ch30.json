@@ -70,5 +70,49 @@
         "badge": "left"
       }
     ]
+  },
+  "ch30/04_agentspec-error.png": {
+    "boxes": [
+      {
+        "box": [
+          48,
+          354,
+          82,
+          390
+        ],
+        "badge": "top"
+      },
+      {
+        "box": [
+          478,
+          1126,
+          1172,
+          1209
+        ],
+        "badge": "top"
+      }
+    ]
+  },
+  "ch30/05_agentspec-ok.png": {
+    "boxes": [
+      {
+        "box": [
+          305,
+          253,
+          331,
+          279
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          590,
+          693,
+          978,
+          748
+        ],
+        "badge": "top"
+      }
+    ]
   }
 }
