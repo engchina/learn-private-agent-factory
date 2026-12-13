@@ -184,8 +184,9 @@ PAF の画面で作ったものは、依存の関係があるので、消す順�
 | 第13・14章 | `Aoba Rules Assistant`、`Aoba Rules Assistant New` | File source `AobaRulesNew`、取り込み `AobaRules`（Version 2） |
 | 第15章 | `Aoba Rules Research` | - |
 | 第16章 | `Movies Analysis`、あおばレンタルの Data Analysis Agent | 付属のデータセット |
-| 第17・22章 | `AobaLedgerNL2SQL`、`AobaLedgerSQL` | - |
-| 第18〜21章 | - | AI Knowledge Store `AobaKnowledge`、Database のソース `AobaOwner`、Table group と Business Knowledge Graph `AobaBilling` |
+| 第17章 | `AobaLedgerNL2SQL`、`AobaLedgerSQL` | - |
+| 第18〜21章 | - | AI Knowledge Store `AobaKnowledge`、Database のソース `AobaOwner`、Table group `AobaBilling`、Business Knowledge Graph `AobaBilling`（未公開）と `AobaBillingKG` |
+| 第21・22章 | `AobaLedgerKG` | - |
 | 第23〜26章 | 受付フローほかのカスタムフロー | Database のソース `AobaSelectAI` |
 | 第27・28章 | 延長料計算（A2A） | MCP Servers の登録、External agents の登録 |
 | 第32〜34章 | - | ローカルユーザーとグループ、tracing tool `aoba-traces`、SMTP と SSO の設定 |

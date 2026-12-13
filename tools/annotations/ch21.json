@@ -317,5 +317,301 @@
         "badge": "top"
       }
     ]
+  },
+  "ch21/11_review-changes.png": {
+    "boxes": [
+      {
+        "box": [
+          35,
+          190,
+          153,
+          605
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          322,
+          190,
+          1532,
+          228
+        ],
+        "badge": "top"
+      },
+      {
+        "box": [
+          930,
+          478,
+          1532,
+          605
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch21/12_publish-error.png": {
+    "boxes": [
+      {
+        "box": [
+          1117,
+          35,
+          1200,
+          73
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          244,
+          582,
+          725,
+          703
+        ],
+        "badge": "right"
+      }
+    ]
+  },
+  "ch21/13_edit-published.png": {
+    "boxes": [
+      {
+        "box": [
+          751,
+          231,
+          869,
+          293
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch21/14_eval-aoba-summary.png": {
+    "boxes": [
+      {
+        "box": [
+          459,
+          112,
+          539,
+          147
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          692,
+          179,
+          1251,
+          271
+        ],
+        "badge": "top"
+      },
+      {
+        "box": [
+          1422,
+          104,
+          1528,
+          154
+        ],
+        "badge": "bottom"
+      }
+    ]
+  },
+  "ch21/15_eval-aoba-standard.png": {
+    "boxes": [
+      {
+        "box": [
+          40,
+          382,
+          298,
+          410
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          505,
+          85,
+          925,
+          265
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          1008,
+          382,
+          1312,
+          410
+        ],
+        "badge": "right"
+      }
+    ]
+  },
+  "ch21/16_published-aoba.png": {
+    "boxes": [
+      {
+        "box": [
+          537,
+          160,
+          703,
+          205
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          322,
+          225,
+          397,
+          299
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          1352,
+          354,
+          1478,
+          477
+        ],
+        "badge": "bottom"
+      }
+    ]
+  },
+  "ch21/17_edit-agent-bkg-na.png": {
+    "boxes": [
+      {
+        "box": [
+          590,
+          169,
+          700,
+          197
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          590,
+          233,
+          670,
+          262
+        ],
+        "badge": "right"
+      }
+    ]
+  },
+  "ch21/18_create-kg-agent.png": {
+    "boxes": [
+      {
+        "box": [
+          62,
+          60,
+          1497,
+          167
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          61,
+          308,
+          1497,
+          353
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          1502,
+          433,
+          1566,
+          485
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch21/19_review-kg-enabled.png": {
+    "boxes": [
+      {
+        "box": [
+          62,
+          196,
+          1497,
+          396
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          1448,
+          500,
+          1566,
+          551
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch21/20_kg-answer.png": {
+    "boxes": [
+      {
+        "box": [
+          113,
+          53,
+          633,
+          119
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          141,
+          425,
+          905,
+          450
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          141,
+          632,
+          1370,
+          690
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch21/21_kg-activity.png": {
+    "boxes": [
+      {
+        "box": [
+          69,
+          391,
+          931,
+          452
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          69,
+          488,
+          931,
+          549
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          69,
+          743,
+          931,
+          816
+        ],
+        "badge": "left"
+      }
+    ]
   }
 }
