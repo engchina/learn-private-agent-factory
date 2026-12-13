@@ -1,0 +1,480 @@
+{
+  "ch22/01_memory-configured.png": {
+    "boxes": [
+      {
+        "box": [
+          290,
+          224,
+          771,
+          265
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          24,
+          284,
+          446,
+          331
+        ],
+        "badge": "right"
+      }
+    ]
+  },
+  "ch22/02_clarification-level.png": {
+    "boxes": [
+      {
+        "box": [
+          34,
+          442,
+          400,
+          482
+        ],
+        "badge": "right"
+      }
+    ]
+  },
+  "ch22/03_enable-memory.png": {
+    "boxes": [
+      {
+        "box": [
+          81,
+          117,
+          1281,
+          158
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          81,
+          416,
+          1281,
+          512
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          1242,
+          832,
+          1352,
+          877
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch22/04_clarification-card.png": {
+    "boxes": [
+      {
+        "box": [
+          48,
+          105,
+          640,
+          140
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          49,
+          174,
+          1420,
+          412
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          117,
+          481,
+          1403,
+          615
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          48,
+          678,
+          325,
+          706
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          1317,
+          659,
+          1420,
+          721
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch22/05_answer-1800.png": {
+    "boxes": [
+      {
+        "box": [
+          116,
+          68,
+          1090,
+          140
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          116,
+          148,
+          980,
+          252
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch22/06_sent-to-memory.png": {
+    "boxes": [
+      {
+        "box": [
+          64,
+          68,
+          290,
+          92
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          64,
+          170,
+          560,
+          196
+        ],
+        "badge": "right"
+      }
+    ]
+  },
+  "ch22/07_clarification-again.png": {
+    "boxes": [
+      {
+        "box": [
+          48,
+          105,
+          892,
+          140
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          49,
+          174,
+          1420,
+          242
+        ],
+        "badge": "topleft"
+      }
+    ]
+  },
+  "ch22/08_store-memory.png": {
+    "boxes": [
+      {
+        "box": [
+          16,
+          197,
+          1025,
+          251
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          16,
+          308,
+          1025,
+          456
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          16,
+          513,
+          1025,
+          567
+        ],
+        "badge": "topleft"
+      }
+    ]
+  },
+  "ch22/09_memory-workbench.png": {
+    "boxes": [
+      {
+        "box": [
+          4,
+          96,
+          150,
+          118
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          24,
+          170,
+          1080,
+          295
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          1293,
+          15,
+          1566,
+          64
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          1443,
+          169,
+          1543,
+          217
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch22/10_feedback-dialog.png": {
+    "boxes": [
+      {
+        "box": [
+          52,
+          550,
+          410,
+          580
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          52,
+          654,
+          830,
+          888
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          766,
+          975,
+          851,
+          1037
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch22/11_feedback-list.png": {
+    "boxes": [
+      {
+        "box": [
+          305,
+          116,
+          1534,
+          148
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          293,
+          177,
+          575,
+          363
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          621,
+          232,
+          1514,
+          392
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          1398,
+          334,
+          1494,
+          372
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch22/12_feedback-snapshot.png": {
+    "boxes": [
+      {
+        "box": [
+          20,
+          110,
+          700,
+          340
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          730,
+          110,
+          1515,
+          340
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          1388,
+          14,
+          1532,
+          62
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch22/13_sql-persona.png": {
+    "boxes": [
+      {
+        "box": [
+          787,
+          126,
+          1473,
+          239
+        ],
+        "badge": "topleft"
+      }
+    ]
+  },
+  "ch22/14_sql-answer.png": {
+    "boxes": [
+      {
+        "box": [
+          152,
+          293,
+          658,
+          491
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          152,
+          495,
+          660,
+          640
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          262,
+          97,
+          392,
+          128
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          1349,
+          152,
+          1387,
+          190
+        ],
+        "badge": "bottom"
+      }
+    ]
+  },
+  "ch22/15_sql-executor.png": {
+    "boxes": [
+      {
+        "box": [
+          38,
+          212,
+          952,
+          236
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          38,
+          290,
+          1520,
+          535
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          1390,
+          468,
+          1502,
+          516
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          38,
+          552,
+          1520,
+          685
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          1285,
+          173,
+          1462,
+          221
+        ],
+        "badge": "left"
+      }
+    ]
+  },
+  "ch22/16_sql-config.png": {
+    "boxes": [
+      {
+        "box": [
+          42,
+          160,
+          1516,
+          356
+        ],
+        "badge": "topleft"
+      },
+      {
+        "box": [
+          42,
+          430,
+          1516,
+          498
+        ],
+        "badge": "topleft"
+      }
+    ]
+  }
+}
