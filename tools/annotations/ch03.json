@@ -1,0 +1,8 @@
+{
+  "ch03/01_ocr-signin.png": {"boxes": [{"box": [1000, 10, 1205, 48], "badge": "left"}, {"box": [10, 85, 1215, 238], "badge": "left"}]},
+  "ch03/02_repo-signin.png": {"boxes": [{"box": [520, 455, 752, 548], "badge": "left"}]},
+  "ch03/03_license-accepted.png": {"boxes": [{"box": [858, 688, 1253, 940], "badge": "left"}]},
+  "ch03/04_tags.png": {"boxes": [{"box": [14, 284, 1334, 380], "badge": "right"}]},
+  "ch03/05_user-menu.png": {"boxes": [{"box": [296, 72, 535, 120], "badge": "left"}]},
+  "ch03/06_auth-token.png": {"boxes": [{"box": [6, 165, 880, 195], "badge": "right"}, {"box": [24, 334, 168, 376], "badge": "right"}]}
+}
