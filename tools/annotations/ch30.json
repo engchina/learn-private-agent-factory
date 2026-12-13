@@ -114,5 +114,102 @@
         "badge": "top"
       }
     ]
+  },
+  "ch30/06_import-dialog.png": {
+    "boxes": [
+      {
+        "box": [
+          524,
+          300,
+          1045,
+          352
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          524,
+          365,
+          1045,
+          458
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          970,
+          474,
+          1045,
+          518
+        ],
+        "badge": "right"
+      }
+    ]
+  },
+  "ch30/07_after-import.png": {
+    "boxes": [
+      {
+        "box": [
+          404,
+          228,
+          700,
+          256
+        ],
+        "badge": "top"
+      },
+      {
+        "box": [
+          534,
+          287,
+          745,
+          306
+        ],
+        "badge": "bottom"
+      }
+    ]
+  },
+  "ch30/08_imported-flow.png": {
+    "boxes": [
+      {
+        "box": [
+          800,
+          290,
+          918,
+          328
+        ],
+        "badge": "top"
+      },
+      {
+        "box": [
+          1192,
+          168,
+          1330,
+          206
+        ],
+        "badge": "top"
+      }
+    ]
+  },
+  "ch30/09_import-run.png": {
+    "boxes": [
+      {
+        "box": [
+          364,
+          318,
+          1180,
+          338
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          364,
+          506,
+          885,
+          526
+        ],
+        "badge": "left"
+      }
+    ]
   }
 }
