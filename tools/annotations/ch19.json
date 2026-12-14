@@ -289,5 +289,11 @@
         "badge": "none"
       }
     ]
+  },
+  "ch19/11_agent-annotation.png": {
+    "boxes": [
+      {"box": [6, 5, 955, 59], "badge": "bottom"},
+      {"box": [46, 275, 178, 323], "badge": "right"}
+    ]
   }
 }
