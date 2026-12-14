@@ -25,7 +25,7 @@
 <text x="828" y="156" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">vLLM</text>
 <text x="828" y="182" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Ollama</text>
 <text x="828" y="208" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">OpenAI Compatible</text>
-<text x="828" y="234" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Private AI Services</text>
+<text x="828" y="234" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Oracle Private AI Services</text>
 <text x="828" y="260" font-size="16" fill="#666666" font-weight="normal" text-anchor="start"></text>
 <text x="828" y="286" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">自前の推論サーバーを呼ぶ</text>
 <text x="30" y="420" font-size="19" fill="#222222" font-weight="bold" text-anchor="start">選ぶときに比べること</text>
