@@ -1,70 +1,293 @@
 {
   "ch19/01_aobaowner-test-ok.png": {
     "boxes": [
-      {"box": [480, 301, 1484, 350], "badge": "left"},
-      {"box": [480, 425, 1484, 473], "badge": "left"},
-      {"box": [480, 649, 1484, 707], "badge": "left"},
-      {"box": [480, 872, 1484, 960], "badge": "left"},
-      {"box": [1269, 1020, 1484, 1083], "badge": "top"}
+      {
+        "box": [
+          480,
+          301,
+          1484,
+          350
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          480,
+          425,
+          1484,
+          473
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          480,
+          649,
+          1484,
+          707
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          480,
+          872,
+          1484,
+          960
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          1269,
+          1020,
+          1484,
+          1083
+        ],
+        "badge": "top"
+      }
     ]
   },
   "ch19/02_workbench-home.png": {
     "boxes": [
-      {"box": [1017, 188, 1545, 555], "badge": "top"},
-      {"box": [1410, 480, 1515, 525], "badge": "left"}
+      {
+        "box": [
+          535,
+          158,
+          930,
+          432
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          832,
+          377,
+          905,
+          408
+        ],
+        "badge": "left"
+      }
     ]
   },
   "ch19/03_schema-dashboard.png": {
     "boxes": [
-      {"box": [235, 268, 1538, 440], "badge": "top"}
+      {
+        "box": [
+          344,
+          329,
+          1526,
+          495
+        ],
+        "badge": "left"
+      }
     ]
   },
   "ch19/04_create-table-group.png": {
     "boxes": [
-      {"box": [44, 238, 1499, 296], "badge": "right"},
-      {"box": [44, 358, 1499, 494], "badge": "right"},
-      {"box": [55, 870, 1499, 1058], "badge": "right"}
+      {
+        "box": [
+          44,
+          238,
+          1499,
+          296
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          44,
+          358,
+          1499,
+          494
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          55,
+          870,
+          1499,
+          1058
+        ],
+        "badge": "right"
+      }
     ]
   },
   "ch19/05_table-group.png": {
     "boxes": [
-      {"box": [32, 207, 873, 309], "badge": "right"},
-      {"box": [714, 319, 873, 367], "badge": "left"},
-      {"box": [32, 464, 873, 510], "badge": "right"},
-      {"box": [32, 675, 873, 740], "badge": "right"},
-      {"box": [942, 245, 1535, 437], "badge": "left"}
+      {
+        "box": [
+          32,
+          207,
+          873,
+          309
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          714,
+          319,
+          873,
+          367
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          32,
+          464,
+          873,
+          510
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          32,
+          675,
+          873,
+          740
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          942,
+          245,
+          1535,
+          437
+        ],
+        "badge": "left"
+      }
     ]
   },
   "ch19/06_column-annotation.png": {
     "boxes": [
-      {"box": [32, 174, 873, 276], "badge": "right"},
-      {"box": [714, 286, 873, 333], "badge": "left"},
-      {"box": [32, 432, 873, 477], "badge": "right"},
-      {"box": [32, 547, 873, 740], "badge": "right"}
+      {
+        "box": [
+          32,
+          174,
+          873,
+          276
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          714,
+          286,
+          873,
+          333
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          32,
+          432,
+          873,
+          477
+        ],
+        "badge": "right"
+      },
+      {
+        "box": [
+          32,
+          547,
+          873,
+          740
+        ],
+        "badge": "right"
+      }
     ],
-    "masks": [[1420, 670, 1470, 720]]
+    "masks": [
+      [
+        1420,
+        670,
+        1470,
+        720
+      ]
+    ]
   },
   "ch19/07_labels.png": {
     "boxes": [
-      {"box": [18, 182, 502, 522], "badge": "right"}
+      {
+        "box": [
+          147,
+          676,
+          481,
+          926
+        ],
+        "badge": "right"
+      }
     ]
   },
   "ch19/08_units.png": {
     "boxes": [
-      {"box": [942, 245, 1527, 282], "badge": "left"},
-      {"box": [32, 676, 873, 738], "badge": "right"}
+      {
+        "box": [
+          942,
+          245,
+          1527,
+          282
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          32,
+          676,
+          873,
+          738
+        ],
+        "badge": "right"
+      }
     ]
   },
   "ch19/09_annotation-workbench.png": {
     "boxes": [
-      {"box": [235, 268, 1538, 440], "badge": "top"}
+      {
+        "box": [
+          344,
+          329,
+          1526,
+          495
+        ],
+        "badge": "left"
+      }
     ]
   },
   "ch19/10_tables-annotated.png": {
     "boxes": [
-      {"box": [1113, 207, 1537, 259], "badge": "none"},
-      {"box": [675, 273, 1099, 324], "badge": "none"},
-      {"box": [1113, 273, 1537, 324], "badge": "none"}
+      {
+        "box": [
+          345,
+          333,
+          926,
+          382
+        ],
+        "badge": "none"
+      },
+      {
+        "box": [
+          345,
+          397,
+          926,
+          446
+        ],
+        "badge": "none"
+      },
+      {
+        "box": [
+          942,
+          397,
+          1523,
+          446
+        ],
+        "badge": "none"
+      }
     ]
   }
 }
