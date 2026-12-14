@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="'Noto Sans CJK JP', sans-serif">
+<rect x="0" y="0" width="1200" height="600" fill="#FFFFFF"/>
+<text x="30" y="40" font-size="24" fill="#222222" font-weight="bold">PAF の導入方法の比べ方</text>
+<rect x="976.0" y="70" width="194.0" height="460" fill="#FBEDEA" stroke="#C74634" stroke-width="2.5"/>
+<text x="115.0" y="111.0" font-size="17" fill="#222222" font-weight="bold" text-anchor="middle">方法</text>
+<text x="297.0" y="99.5" font-size="17" fill="#222222" font-weight="bold" text-anchor="middle">Marketplace の</text>
+<text x="297.0" y="122.5" font-size="17" fill="#222222" font-weight="bold" text-anchor="middle">スタック</text>
+<text x="491.0" y="99.5" font-size="17" fill="#222222" font-weight="bold" text-anchor="middle">キット</text>
+<text x="491.0" y="122.5" font-size="17" fill="#222222" font-weight="bold" text-anchor="middle">Quickstart</text>
+<text x="685.0" y="99.5" font-size="17" fill="#222222" font-weight="bold" text-anchor="middle">キット</text>
+<text x="685.0" y="122.5" font-size="17" fill="#222222" font-weight="bold" text-anchor="middle">Production</text>
+<text x="879.0" y="99.5" font-size="17" fill="#222222" font-weight="bold" text-anchor="middle">コンテナ</text>
+<text x="879.0" y="122.5" font-size="17" fill="#222222" font-weight="bold" text-anchor="middle">イメージ</text>
+<text x="1073.0" y="99.5" font-size="17" fill="#C74634" font-weight="bold" text-anchor="middle">Suite の</text>
+<text x="1073.0" y="122.5" font-size="17" fill="#C74634" font-weight="bold" text-anchor="middle">スタック（本書）</text>
+<line x1="30" y1="140" x2="1170" y2="140" stroke="#666666" stroke-width="1.5"/>
+<text x="115.0" y="184.6" font-size="16" fill="#666666" font-weight="bold" text-anchor="middle">動く場所</text>
+<text x="297.0" y="173.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">OCI の VM</text>
+<text x="297.0" y="194.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">（スタックが作る）</text>
+<text x="491.0" y="173.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">Linux・macOS</text>
+<text x="491.0" y="194.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">のホスト</text>
+<text x="685.0" y="173.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">Linux・macOS</text>
+<text x="685.0" y="194.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">のホスト</text>
+<text x="879.0" y="173.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">Podman のある</text>
+<text x="879.0" y="194.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">ホスト</text>
+<text x="1073.0" y="173.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">OCI の VM</text>
+<text x="1073.0" y="194.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">（スタックが作る）</text>
+<line x1="30" y1="218" x2="1170" y2="218" stroke="#CCCCCC" stroke-width="1"/>
+<text x="115.0" y="251.6" font-size="16" fill="#666666" font-weight="bold" text-anchor="middle">リポジトリの</text>
+<text x="115.0" y="273.6" font-size="16" fill="#666666" font-weight="bold" text-anchor="middle">データベース</text>
+<text x="297.0" y="251.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">新しい ADB か</text>
+<text x="297.0" y="272.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">既存の ADB</text>
+<text x="491.0" y="251.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">同梱の</text>
+<text x="491.0" y="272.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">26ai Free</text>
+<text x="685.0" y="251.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">用意した</text>
+<text x="685.0" y="272.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">26ai</text>
+<text x="879.0" y="251.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">用意した</text>
+<text x="879.0" y="272.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">26ai の PDB</text>
+<text x="1073.0" y="251.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">スタックが作る</text>
+<text x="1073.0" y="272.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">ADB を共有</text>
+<line x1="30" y1="296" x2="1170" y2="296" stroke="#CCCCCC" stroke-width="1"/>
+<text x="115.0" y="340.6" font-size="16" fill="#666666" font-weight="bold" text-anchor="middle">画面の入口</text>
+<text x="297.0" y="329.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">8080 番</text>
+<text x="297.0" y="350.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">（既定）</text>
+<text x="491.0" y="340.2" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">8080 番</text>
+<text x="685.0" y="340.2" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">8080 番</text>
+<text x="879.0" y="329.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">8080 番</text>
+<text x="879.0" y="350.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">（-p で公開）</text>
+<text x="1073.0" y="329.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">443 番</text>
+<text x="1073.0" y="350.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">（Nginx）</text>
+<line x1="30" y1="374" x2="1170" y2="374" stroke="#CCCCCC" stroke-width="1"/>
+<text x="115.0" y="407.6" font-size="16" fill="#666666" font-weight="bold" text-anchor="middle">秘密の値の</text>
+<text x="115.0" y="429.6" font-size="16" fill="#666666" font-weight="bold" text-anchor="middle">渡し方</text>
+<text x="297.0" y="407.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">OCI Vault の</text>
+<text x="297.0" y="428.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">シークレット</text>
+<text x="491.0" y="407.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">インストーラー</text>
+<text x="491.0" y="428.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">とブラウザー</text>
+<text x="685.0" y="407.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">インストーラー</text>
+<text x="685.0" y="428.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">とブラウザー</text>
+<text x="879.0" y="407.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">Podman の</text>
+<text x="879.0" y="428.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">secret</text>
+<text x="1073.0" y="407.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">スタックの変数</text>
+<text x="1073.0" y="428.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">（cloud-init）</text>
+<line x1="30" y1="452" x2="1170" y2="452" stroke="#CCCCCC" stroke-width="1"/>
+<text x="115.0" y="496.6" font-size="16" fill="#666666" font-weight="bold" text-anchor="middle">向く用途</text>
+<text x="297.0" y="485.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">OCI の画面から</text>
+<text x="297.0" y="506.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">手早く作る</text>
+<text x="491.0" y="485.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">評価・デモ・</text>
+<text x="491.0" y="506.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">手元の開発</text>
+<text x="685.0" y="485.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">複数の人や</text>
+<text x="685.0" y="506.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">チームで使う</text>
+<text x="879.0" y="485.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">ホストと DB を</text>
+<text x="879.0" y="506.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">自分で用意する</text>
+<text x="1073.0" y="485.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">DB から一式を</text>
+<text x="1073.0" y="506.8" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">再現する</text>
+<line x1="30" y1="530" x2="1170" y2="530" stroke="#666666" stroke-width="1.5"/>
+<text x="30" y="570" font-size="15" fill="#666666">キットと Marketplace とコンテナイメージは公式ガイド 26.10 の説明による。Suite のスタックは内部でコンテナイメージを使う。</text>
+</svg>

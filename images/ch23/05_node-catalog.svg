@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 670" width="1200" height="670" font-family="'Noto Sans CJK JP', sans-serif">
+  <rect x="0" y="0" width="1200" height="670" fill="#ffffff"/>
+  <text x="600" y="44" text-anchor="middle" font-size="26" font-weight="bold" fill="#222222">Agent Builder のノードの分類</text>
+  <text x="600" y="76" text-anchor="middle" font-size="16" fill="#666666">英語の名前は Components の表示どおり。日本語は後の章で使うノードを役割で書いたもの</text>
+
+  <!-- row 1 -->
+  <g>
+    <rect x="40" y="110" width="260" height="250" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="40" y="110" width="260" height="44" rx="10" fill="#C74634"/>
+    <rect x="40" y="140" width="260" height="14" fill="#C74634"/>
+    <text x="170" y="139" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">入力（INPUTS）</text>
+    <text x="60" y="190" font-size="17" fill="#222222">Chat input</text>
+    <text x="60" y="222" font-size="17" fill="#222222">Text input</text>
+    <text x="60" y="254" font-size="17" fill="#222222">Prompt</text>
+    <text x="60" y="286" font-size="17" fill="#222222">User Email ほか</text>
+    <text x="60" y="334" font-size="14" fill="#666666">利用者の入力や固定の文を渡す</text>
+  </g>
+  <g>
+    <rect x="320" y="110" width="260" height="250" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="320" y="110" width="260" height="44" rx="10" fill="#C74634"/>
+    <rect x="320" y="140" width="260" height="14" fill="#C74634"/>
+    <text x="450" y="139" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">モデル・エージェント</text>
+    <text x="340" y="190" font-size="17" fill="#222222">LLM</text>
+    <text x="340" y="222" font-size="17" fill="#222222">Agent（AGENTS）</text>
+    <text x="340" y="254" font-size="17" fill="#222222">External Agent（第28章）</text>
+    <text x="340" y="286" font-size="17" fill="#222222">画像を読む VLM（第24章）</text>
+    <text x="340" y="334" font-size="14" fill="#666666">生成モデルに考えさせる</text>
+  </g>
+  <g>
+    <rect x="600" y="110" width="260" height="250" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="600" y="110" width="260" height="44" rx="10" fill="#C74634"/>
+    <rect x="600" y="140" width="260" height="14" fill="#C74634"/>
+    <text x="730" y="139" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">データ（DATA）</text>
+    <text x="620" y="190" font-size="17" fill="#222222">Current Date（第25章）</text>
+    <text x="620" y="222" font-size="17" fill="#222222">Image Input（第24章）</text>
+    <text x="620" y="254" font-size="17" fill="#222222">SQL query、Read CSV file</text>
+    <text x="620" y="286" font-size="17" fill="#222222">File upload、URL Crawler</text>
+    <text x="620" y="318" font-size="17" fill="#222222">Wikipedia search ほか</text>
+    <text x="620" y="346" font-size="14" fill="#666666">日付・画像・表・Web を取り込む</text>
+  </g>
+  <g>
+    <rect x="880" y="110" width="280" height="250" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="880" y="110" width="280" height="44" rx="10" fill="#C74634"/>
+    <rect x="880" y="140" width="280" height="14" fill="#C74634"/>
+    <text x="1020" y="139" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">出力</text>
+    <text x="900" y="190" font-size="17" fill="#222222">Chat output</text>
+    <text x="900" y="334" font-size="14" fill="#666666">Playground や API に答えを返す</text>
+  </g>
+
+  <!-- row 2 -->
+  <g>
+    <rect x="40" y="390" width="360" height="250" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="40" y="390" width="360" height="44" rx="10" fill="#C74634"/>
+    <rect x="40" y="420" width="360" height="14" fill="#C74634"/>
+    <text x="220" y="419" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">加工・分岐（第24章）</text>
+    <text x="60" y="470" font-size="17" fill="#222222">Regex extractor</text>
+    <text x="60" y="502" font-size="17" fill="#222222">Condition</text>
+    <text x="60" y="614" font-size="14" fill="#666666">文から値を抜き出し、流れを分ける</text>
+  </g>
+  <g>
+    <rect x="420" y="390" width="360" height="250" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="420" y="390" width="360" height="44" rx="10" fill="#C74634"/>
+    <rect x="420" y="420" width="360" height="14" fill="#C74634"/>
+    <text x="600" y="419" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">ツール・連携</text>
+    <text x="440" y="470" font-size="17" fill="#222222">取り込んだ文書のベクトル検索（第25章）</text>
+    <text x="440" y="502" font-size="17" fill="#222222">Oracle Database の照会（第25章）</text>
+    <text x="440" y="534" font-size="17" fill="#222222">REST API の呼び出し（第25章）</text>
+    <text x="440" y="566" font-size="17" fill="#222222">MCP サーバー（第27章）</text>
+    <text x="440" y="614" font-size="14" fill="#666666">Agent の Tools につないで使わせる</text>
+  </g>
+  <g>
+    <rect x="800" y="390" width="360" height="250" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+    <rect x="800" y="390" width="360" height="44" rx="10" fill="#C74634"/>
+    <rect x="800" y="420" width="360" height="14" fill="#C74634"/>
+    <text x="980" y="419" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">Select AI（第26章）</text>
+    <text x="820" y="470" font-size="17" fill="#222222">Tool・Task・Agent・Team の</text>
+    <text x="820" y="502" font-size="17" fill="#222222">4 種のノード</text>
+    <text x="820" y="614" font-size="14" fill="#666666">DB の Select AI をフローから使う</text>
+  </g>
+</svg>

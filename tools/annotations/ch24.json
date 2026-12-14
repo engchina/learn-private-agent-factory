@@ -1,0 +1,29 @@
+{
+  "ch24/01_wire.png": {
+    "boxes": [
+      [592, 606, 748, 694],
+      {"box": [1030, 745, 1200, 905], "badge": "bottom"},
+      {"box": [378, 70, 770, 122], "badge": "bottom"},
+      {"box": [1072, 76, 1159, 115], "badge": "bottom"}
+    ]
+  },
+  "ch24/02_agent-instruction.png": {
+    "boxes": [
+      [150, 280, 1418, 715],
+      [1305, 737, 1418, 782]
+    ]
+  },
+  "ch24/03_condition.png": {
+    "boxes": [
+      {"box": [426, 384, 561, 558], "badge": "top"},
+      {"box": [644, 392, 803, 758], "badge": "top"},
+      {"box": [1016, 776, 1136, 878], "badge": "right"}
+    ]
+  },
+  "ch24/04_two-inputs.png": {
+    "boxes": [
+      {"box": [212, 505, 1248, 528], "badge": "right"},
+      {"box": [212, 728, 830, 752], "badge": "right"}
+    ]
+  }
+}

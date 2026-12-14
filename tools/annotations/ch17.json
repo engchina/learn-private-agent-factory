@@ -1,0 +1,34 @@
+{
+  "ch17/01_create-scope.png": {
+    "boxes": [
+      [219, 296, 1441, 375],
+      {"box": [224, 708, 250, 944], "badge": "left"},
+      {"box": [1441, 1011, 1502, 1056], "badge": "left"}
+    ]
+  },
+  "ch17/02_persona.png": {
+    "boxes": [
+      {"box": [240, 464, 824, 556], "badge": "left"},
+      {"box": [240, 630, 1420, 668], "badge": "left"},
+      {"box": [240, 733, 1420, 771], "badge": "left"},
+      {"box": [239, 908, 1421, 986], "badge": "left"},
+      {"box": [1441, 1011, 1502, 1056], "badge": "left"}
+    ]
+  },
+  "ch17/03_review.png": {
+    "boxes": [
+      {"box": [231, 447, 1428, 532], "badge": "left"},
+      {"box": [231, 668, 1428, 940], "badge": "left"},
+      {"box": [1393, 1011, 1502, 1056], "badge": "left"}
+    ]
+  },
+  "ch17/04_first-answer.png": {
+    "boxes": [
+      {"box": [252, 280, 634, 327], "badge": "right"},
+      {"box": [272, 530, 680, 600], "badge": "right"},
+      {"box": [894, 382, 1484, 428], "badge": "left"},
+      {"box": [911, 560, 1466, 650], "badge": "left"},
+      {"box": [911, 705, 1466, 838], "badge": "left"}
+    ]
+  }
+}

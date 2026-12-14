@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="'Noto Sans CJK JP', sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="ara" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C74634"/></marker></defs>
+<rect x="0" y="0" width="1200" height="600" fill="#FFFFFF"/>
+<text x="30" y="40" font-size="24" fill="#222222" font-weight="bold" text-anchor="start">生成モデルの接続先（LLM provider）</text>
+<rect x="30" y="70" width="360" height="300" rx="10" fill="#FBEDEA" stroke="#C74634" stroke-width="2.5"/>
+<text x="48" y="104" font-size="20" fill="#C74634" font-weight="bold" text-anchor="start">OCI Generative AI</text>
+<text x="48" y="132" font-size="16" fill="#C74634" font-weight="bold" text-anchor="start">本書の方法（第6章）</text>
+<text x="48" y="156" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">OCI GenAI</text>
+<text x="48" y="182" font-size="16" fill="#222222" font-weight="normal" text-anchor="start"></text>
+<text x="48" y="208" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">OCI のテナンシーの中で呼ぶ</text>
+<text x="48" y="234" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">認証は API key か</text>
+<text x="48" y="260" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">Instance principal</text>
+<rect x="420" y="70" width="360" height="300" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="438" y="104" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">社外のモデル API</text>
+<text x="438" y="132" font-size="16" fill="#C74634" font-weight="bold" text-anchor="start">インターネットへ出る</text>
+<text x="438" y="156" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">OpenAI</text>
+<text x="438" y="182" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Azure OpenAI</text>
+<text x="438" y="208" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Anthropic</text>
+<text x="438" y="234" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Gemini</text>
+<text x="438" y="260" font-size="16" fill="#666666" font-weight="normal" text-anchor="start"></text>
+<text x="438" y="286" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">API キーで社外のサービスを呼ぶ</text>
+<rect x="810" y="70" width="360" height="300" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="828" y="104" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">自分で動かすモデル</text>
+<text x="828" y="132" font-size="16" fill="#C74634" font-weight="bold" text-anchor="start">閉じた環境で使える</text>
+<text x="828" y="156" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">vLLM</text>
+<text x="828" y="182" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Ollama</text>
+<text x="828" y="208" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">OpenAI Compatible</text>
+<text x="828" y="234" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Private AI Services</text>
+<text x="828" y="260" font-size="16" fill="#666666" font-weight="normal" text-anchor="start"></text>
+<text x="828" y="286" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">自前の推論サーバーを呼ぶ</text>
+<text x="30" y="420" font-size="19" fill="#222222" font-weight="bold" text-anchor="start">選ぶときに比べること</text>
+<text x="30" y="455" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">・データがどこへ出るか（社外の API は、プロンプトと文書の一部がそのサービスへ送られる）</text>
+<text x="30" y="485" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">・認証の方式（API キー、OCI の署名、Instance principal）と、PAF の VM からその宛先へ通信できるか</text>
+<text x="30" y="515" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">・日本語の品質と、エージェントの機能（ツールの呼び出しなど）に使えるか</text>
+<text x="30" y="560" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">一覧に出る名前と項目は版によって変わります。Add configuration の LLM provider の一覧で確かめてください。</text>
+</svg>

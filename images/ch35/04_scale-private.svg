@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="'Noto Sans CJK JP', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666666"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="600" fill="#ffffff"/>
+  <text x="600" y="44" text-anchor="middle" font-size="26" font-weight="bold" fill="#222222">単一ホストでの拡張と、プライベート・サブネットからの接続</text>
+  <text x="600" y="76" text-anchor="middle" font-size="16" fill="#666666">公式ガイドの構成。本書の Suite のスタックの構成（パブリック・サブネット、Nginx :443）とは異なる</text>
+
+  <!-- left panel -->
+  <rect x="30" y="100" width="540" height="470" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+  <text x="300" y="136" text-anchor="middle" font-size="20" font-weight="bold" fill="#C74634">単一ホストでの拡張</text>
+  <rect x="60" y="160" width="480" height="190" rx="8" fill="#f2f2f2" stroke="#999999" stroke-width="1"/>
+  <text x="80" y="190" font-size="17" font-weight="bold" fill="#222222">PAF のホスト（1台）</text>
+  <rect x="90" y="206" width="420" height="124" rx="8" fill="#ffffff" stroke="#999999" stroke-width="1"/>
+  <text x="110" y="234" font-size="16" fill="#222222">PAF のコンテナ</text>
+  <rect x="120" y="250" width="110" height="56" rx="6" fill="#fdf3f1" stroke="#C74634" stroke-width="1.2"/>
+  <text x="175" y="284" text-anchor="middle" font-size="15" fill="#222222">ワーカー 1</text>
+  <rect x="245" y="250" width="110" height="56" rx="6" fill="#fdf3f1" stroke="#C74634" stroke-width="1.2"/>
+  <text x="300" y="284" text-anchor="middle" font-size="15" fill="#222222">ワーカー 2</text>
+  <text x="380" y="284" font-size="18" fill="#222222">…</text>
+  <rect x="405" y="250" width="90" height="56" rx="6" fill="#fdf3f1" stroke="#C74634" stroke-width="1.2"/>
+  <text x="450" y="284" text-anchor="middle" font-size="15" fill="#222222">ワーカー N</text>
+  <line x1="300" y1="350" x2="300" y2="392" stroke="#666666" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="60" y="395" width="480" height="80" rx="8" fill="#f2f2f2" stroke="#999999" stroke-width="1"/>
+  <text x="80" y="425" font-size="17" font-weight="bold" fill="#222222">データベース（Oracle AQ）</text>
+  <text x="80" y="455" font-size="16" fill="#222222">購読者 AAI_SIO_1 〜 AAI_SIO_N を先に作る</text>
+  <text x="60" y="510" font-size="15" fill="#666666">ワーカーの数（AGENT_FACTORY_ASGI_WORKERS）は、</text>
+  <text x="60" y="536" font-size="15" fill="#666666">購読者の数と上限（既定 8）を超えない</text>
+
+  <!-- right panel -->
+  <rect x="630" y="100" width="540" height="470" rx="10" fill="#ffffff" stroke="#999999" stroke-width="1.5"/>
+  <text x="900" y="136" text-anchor="middle" font-size="20" font-weight="bold" fill="#C74634">プライベート・サブネットからの接続</text>
+
+  <rect x="650" y="160" width="140" height="56" rx="6" fill="#f2f2f2" stroke="#999999" stroke-width="1"/>
+  <text x="720" y="194" text-anchor="middle" font-size="16" fill="#222222">利用者</text>
+  <line x1="790" y1="188" x2="842" y2="188" stroke="#666666" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="845" y="160" width="300" height="56" rx="6" fill="#fdf3f1" stroke="#C74634" stroke-width="1.2"/>
+  <text x="995" y="184" text-anchor="middle" font-size="15" fill="#222222">Load Balancer（パブリック・</text>
+  <text x="995" y="206" text-anchor="middle" font-size="15" fill="#222222">サブネット、TCP 443）</text>
+
+  <rect x="650" y="250" width="140" height="56" rx="6" fill="#f2f2f2" stroke="#999999" stroke-width="1"/>
+  <text x="720" y="284" text-anchor="middle" font-size="16" fill="#222222">管理者</text>
+  <line x1="790" y1="278" x2="842" y2="278" stroke="#666666" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="845" y="250" width="300" height="56" rx="6" fill="#fdf3f1" stroke="#C74634" stroke-width="1.2"/>
+  <text x="995" y="274" text-anchor="middle" font-size="15" fill="#222222">OCI Bastion（SSH ポート転送、</text>
+  <text x="995" y="296" text-anchor="middle" font-size="15" fill="#222222">localhost:8080）</text>
+
+  <line x1="995" y1="306" x2="995" y2="352" stroke="#666666" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="1160" y1="188" x2="1160" y2="380" stroke="#666666" stroke-width="2.5"/>
+  <line x1="1145" y1="188" x2="1160" y2="188" stroke="#666666" stroke-width="2.5"/>
+  <line x1="1160" y1="380" x2="1147" y2="380" stroke="#666666" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="845" y="355" width="300" height="56" rx="6" fill="#f2f2f2" stroke="#999999" stroke-width="1"/>
+  <text x="995" y="379" text-anchor="middle" font-size="15" fill="#222222">PAF の VM（プライベート・</text>
+  <text x="995" y="401" text-anchor="middle" font-size="15" fill="#222222">サブネット、8080）</text>
+  <line x1="995" y1="411" x2="995" y2="447" stroke="#666666" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="845" y="450" width="300" height="56" rx="6" fill="#f2f2f2" stroke="#999999" stroke-width="1"/>
+  <text x="995" y="474" text-anchor="middle" font-size="15" fill="#222222">NAT Gateway 経由で ADB・</text>
+  <text x="995" y="496" text-anchor="middle" font-size="15" fill="#222222">生成モデル・データソースへ</text>
+  <text x="650" y="380" font-size="15" fill="#666666">SSO・OAuth の</text>
+  <text x="650" y="404" font-size="15" fill="#666666">コールバックは</text>
+  <text x="650" y="428" font-size="15" fill="#666666">Load Balancer の</text>
+  <text x="650" y="452" font-size="15" fill="#666666">URL で登録する</text>
+</svg>

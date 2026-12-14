@@ -1,0 +1,14 @@
+{
+  "ch26/01_access-missing.png": {"boxes": [[56, 455, 310, 482], [100, 700, 1196, 900]]},
+  "ch26/02_access-after.png": {"boxes": [[58, 465, 306, 492], [100, 505, 1222, 682], [100, 693, 1222, 717]]},
+  "ch26/03_credential-form.png": {"boxes": [[16, 251, 1198, 296], [40, 430, 1175, 716], [40, 767, 1175, 890], [879, 914, 1032, 964]]},
+  "ch26/04_profile-basic.png": {"boxes": [[460, 230, 755, 305], [16, 456, 1198, 500]]},
+  "ch26/05_profile-tables.png": {"boxes": [{"box": [44, 185, 1170, 522], "badge": "right"}, {"box": [44, 532, 300, 570], "badge": "right"}]},
+  "ch26/06_profile-provider.png": {"boxes": [[40, 487, 598, 532], [617, 487, 1175, 532], [40, 583, 598, 628], [40, 793, 1175, 837]]},
+  "ch26/07_profile-list.png": {"boxes": [[24, 270, 1300, 325]]},
+  "ch26/08_action-list.png": {"boxes": [{"box": [52, 465, 350, 810], "badge": "top"}]},
+  "ch26/09_select-ai-flow.png": {"boxes": [[624, 330, 800, 455], [624, 465, 800, 522], [596, 570, 630, 600], [780, 692, 860, 716]]},
+  "ch26/11_show-sql.png": {"boxes": [{"box": [104, 235, 470, 262], "badge": "right"}]},
+  "ch26/14_show-prompt.png": {"boxes": [{"box": [14, 312, 1060, 334], "badge": "bottom"}]},
+  "ch26/16_run-sql-fixed.png": {"boxes": [{"box": [84, 276, 530, 322], "badge": "right"}, {"box": [86, 392, 1180, 460], "badge": "right"}]}
+}
