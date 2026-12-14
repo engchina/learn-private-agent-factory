@@ -29,8 +29,9 @@
 <text x="758" y="334" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">第6部の連携で使うもの</text>
 <text x="758" y="362" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">MCP の入口の API Gateway</text>
 <text x="758" y="388" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">Oracle AI Data Platform</text>
+<text x="758" y="414" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">AIDP 専用の vector DB（もう1つの ADB）</text>
 <line x1="260" y1="180" x2="310" y2="200" stroke="#666666" stroke-width="2.5" marker-end="url(#ar)"/>
-<text x="30" y="520" font-size="17" fill="#222222" font-weight="bold" text-anchor="start">スタックが作るもの：ADB 1つ、Suite の VM、PAF の VM（第4章）</text>
+<text x="30" y="520" font-size="17" fill="#222222" font-weight="bold" text-anchor="start">スタックが作るもの（第4章）：ADB、Suite の VM、PAF の VM と、点線の枠の三つ</text>
 <rect x="30" y="545" width="1140" height="150" rx="10" fill="#FBEDEA" stroke="#C74634" stroke-width="2.5"/>
 <text x="48" y="579" font-size="20" fill="#C74634" font-weight="bold" text-anchor="start">題材：架空の機器レンタル会社「あおばレンタル」</text>
 <text x="48" y="607" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">規約：貸出規約（旧版・新版）、法人特約の PDF</text>
