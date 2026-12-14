@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 564" font-family="'Noto Sans CJK JP', sans-serif">
+  <rect x="0" y="0" width="1200" height="564" fill="#ffffff"/>
+  <text x="600" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">取り込み元の種類ごとの比較</text>
+  <rect x="25" y="70" width="1130" height="44" fill="#C74634"/>
+  <text x="100" y="98" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">種類</text>
+  <text x="275" y="98" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">中身</text>
+  <text x="500" y="98" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">PAF への入れ方</text>
+  <text x="725" y="98" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">認証</text>
+  <text x="950" y="98" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">向いている用途</text>
+  <text x="1115" y="98" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">章</text>
+  <rect x="25" y="114" width="1130" height="78" fill="#f9e6e3" stroke="#ffffff" stroke-width="2"/>
+  <text x="100" y="159" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">File source</text>
+  <text x="275" y="148" text-anchor="middle" font-size="15" fill="#444">PDF・Word・Markdown・</text>
+  <text x="275" y="170" text-anchor="middle" font-size="15" fill="#444">HTML などのファイル</text>
+  <text x="500" y="148" text-anchor="middle" font-size="15" fill="#444">画面からアップロードし、</text>
+  <text x="500" y="170" text-anchor="middle" font-size="15" fill="#444">分割・埋め込みで取り込む</text>
+  <text x="725" y="159" text-anchor="middle" font-size="15" fill="#444">PAF のサインインだけ</text>
+  <text x="950" y="148" text-anchor="middle" font-size="15" fill="#444">改訂のたびに差し替える</text>
+  <text x="950" y="170" text-anchor="middle" font-size="15" fill="#444">規約・手順書</text>
+  <text x="1115" y="159" text-anchor="middle" font-size="15" fill="#444">10、13、14</text>
+  <rect x="25" y="192" width="1130" height="78" fill="#f9e6e3" stroke="#ffffff" stroke-width="2"/>
+  <text x="100" y="237" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Web source</text>
+  <text x="275" y="226" text-anchor="middle" font-size="15" fill="#444">ログインのいらない</text>
+  <text x="275" y="248" text-anchor="middle" font-size="15" fill="#444">公開の Web ページ</text>
+  <text x="500" y="226" text-anchor="middle" font-size="15" fill="#444">PAF のコンテナがクロールする</text>
+  <text x="500" y="248" text-anchor="middle" font-size="15" fill="#444">（URL filters・Crawl depth）</text>
+  <text x="725" y="237" text-anchor="middle" font-size="15" fill="#444">なし（公開ページ）</text>
+  <text x="950" y="226" text-anchor="middle" font-size="15" fill="#444">公開している製品情報や</text>
+  <text x="950" y="248" text-anchor="middle" font-size="15" fill="#444">よくある質問</text>
+  <text x="1115" y="237" text-anchor="middle" font-size="15" fill="#444">11、13</text>
+  <rect x="25" y="270" width="1130" height="78" fill="#f9e6e3" stroke="#ffffff" stroke-width="2"/>
+  <text x="100" y="315" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">OCI Source</text>
+  <text x="275" y="304" text-anchor="middle" font-size="15" fill="#444">Object Storage の</text>
+  <text x="275" y="326" text-anchor="middle" font-size="15" fill="#444">バケットのオブジェクト</text>
+  <text x="500" y="304" text-anchor="middle" font-size="15" fill="#444">一覧・読み取りして取り込み、</text>
+  <text x="500" y="326" text-anchor="middle" font-size="15" fill="#444">定期的にクロールし直す</text>
+  <text x="725" y="304" text-anchor="middle" font-size="15" fill="#444">OCI の API キーと</text>
+  <text x="725" y="326" text-anchor="middle" font-size="15" fill="#444">ユーザーのポリシー</text>
+  <text x="950" y="304" text-anchor="middle" font-size="15" fill="#444">社内でバケットに</text>
+  <text x="950" y="326" text-anchor="middle" font-size="15" fill="#444">集めている文書</text>
+  <text x="1115" y="315" text-anchor="middle" font-size="15" fill="#444">11、13</text>
+  <rect x="25" y="348" width="1130" height="78" fill="#f2f2f2" stroke="#ffffff" stroke-width="2"/>
+  <text x="100" y="393" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">REST API</text>
+  <text x="275" y="382" text-anchor="middle" font-size="15" fill="#444">OpenAPI 2.0／3.0 の</text>
+  <text x="275" y="404" text-anchor="middle" font-size="15" fill="#444">JSON に書いた操作</text>
+  <text x="500" y="382" text-anchor="middle" font-size="15" fill="#444">取り込まない。</text>
+  <text x="500" y="404" text-anchor="middle" font-size="15" fill="#444">エージェントが呼ぶツールになる</text>
+  <text x="725" y="382" text-anchor="middle" font-size="15" fill="#444">OAuth2・Basic・</text>
+  <text x="725" y="404" text-anchor="middle" font-size="15" fill="#444">Bearer・API キー</text>
+  <text x="950" y="382" text-anchor="middle" font-size="15" fill="#444">在庫や予約など、</text>
+  <text x="950" y="404" text-anchor="middle" font-size="15" fill="#444">その時の値の問い合わせ</text>
+  <text x="1115" y="393" text-anchor="middle" font-size="15" fill="#444">11、25</text>
+  <rect x="25" y="426" width="1130" height="78" fill="#f2f2f2" stroke="#ffffff" stroke-width="2"/>
+  <text x="100" y="471" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Database</text>
+  <text x="275" y="471" text-anchor="middle" font-size="15" fill="#444">表とビュー</text>
+  <text x="500" y="460" text-anchor="middle" font-size="15" fill="#444">取り込まない。</text>
+  <text x="500" y="482" text-anchor="middle" font-size="15" fill="#444">SELECT で照会する</text>
+  <text x="725" y="460" text-anchor="middle" font-size="15" fill="#444">DB ユーザー</text>
+  <text x="725" y="482" text-anchor="middle" font-size="15" fill="#444">（読み取り専用）</text>
+  <text x="950" y="471" text-anchor="middle" font-size="15" fill="#444">台帳の照会と集計</text>
+  <text x="1115" y="471" text-anchor="middle" font-size="15" fill="#444">9、16〜22</text>
+  <line x1="175" y1="114" x2="175" y2="504" stroke="#ffffff" stroke-width="2"/>
+  <line x1="375" y1="114" x2="375" y2="504" stroke="#ffffff" stroke-width="2"/>
+  <line x1="625" y1="114" x2="625" y2="504" stroke="#ffffff" stroke-width="2"/>
+  <line x1="825" y1="114" x2="825" y2="504" stroke="#ffffff" stroke-width="2"/>
+  <line x1="1075" y1="114" x2="1075" y2="504" stroke="#ffffff" stroke-width="2"/>
+  <rect x="25" y="519" width="22" height="18" fill="#f9e6e3"/>
+  <text x="55" y="534" font-size="15" fill="#555">文書を取り込み、RAG Agent で検索して答える</text>
+  <rect x="445" y="519" width="22" height="18" fill="#f2f2f2" stroke="#ccc"/>
+  <text x="475" y="534" font-size="15" fill="#555">取り込まずに、照会や呼び出しでその時の値を得る</text>
+</svg>
