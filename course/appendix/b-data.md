@@ -131,7 +131,6 @@
 
 | 章・Step | 質問 | 主な条件 |
 |---|---|---|
-| 第9章 章末の練習 | 料金表にない契約、基準日に貸出中の明細 | `NOT EXISTS`、`ITEM_STATUS = 'RENTED'` |
 | 第16章 Step 5 | A01　2026年11月の日別・機器種別の貸出開始台数 | `V_DAILY_RENTALS`、`RENTAL_DATE` が 11-01 以上 12-01 未満 |
 | 第17章 Step 5 | N01　2026年11月の確定延長料 | `STATUS = 'CONFIRMED'`、`INVOICE_DATE` が 11-01 以上 12-01 未満 |
 | 第17章 Step 5 | N01 の誤りを見分ける2本（状態ごとの内訳、開始日で月を決めた場合） | `GROUP BY STATUS`、`ORDERS.START_DATE` |
