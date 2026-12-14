@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="'Noto Sans CJK JP', sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="ara" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C74634"/></marker></defs>
+<rect x="0" y="0" width="1200" height="560" fill="#FFFFFF"/>
+<text x="30" y="40" font-size="24" fill="#222222" font-weight="bold" text-anchor="start">埋め込みモデルは「取り込み」と「質問」でそろえる</text>
+<rect x="30" y="80" width="540" height="150" rx="10" fill="#FBEDEA" stroke="#C74634" stroke-width="2.5"/>
+<text x="48" y="114" font-size="20" fill="#C74634" font-weight="bold" text-anchor="start">取り込むとき</text>
+<text x="48" y="142" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">規約 PDF などの文書を小さく分ける</text>
+<text x="48" y="168" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">↓ 埋め込みモデル A</text>
+<text x="48" y="194" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">ベクトルにして DB に保存する</text>
+<rect x="630" y="80" width="540" height="150" rx="10" fill="#FBEDEA" stroke="#C74634" stroke-width="2.5"/>
+<text x="648" y="114" font-size="20" fill="#C74634" font-weight="bold" text-anchor="start">質問するとき</text>
+<text x="648" y="142" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">利用者の質問</text>
+<text x="648" y="168" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">↓ 同じ埋め込みモデル A</text>
+<text x="648" y="194" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">ベクトルにして、近い文書を探す</text>
+<line x1="570" y1="155" x2="630" y2="155" stroke="#C74634" stroke-width="2.5" marker-end="url(#ara)" marker-start="url(#ara)"/>
+<rect x="30" y="255" width="1140" height="110" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="48" y="289" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">モデルを変えると</text>
+<text x="48" y="317" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">モデル B で作った質問のベクトルは、モデル A で作った文書のベクトルと比べられない（次元も意味もそろわない）。</text>
+<text x="48" y="343" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">モデルを変えたら、文書を取り込み直す必要がある。</text>
+<rect x="30" y="390" width="1140" height="145" rx="10" fill="#F6F6F6" stroke="#9A9A9A" stroke-width="1.5"/>
+<text x="48" y="424" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">同じ埋め込みモデルが要る場面</text>
+<text x="48" y="452" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">・複数のデータソースをまとめる RAG Agent（第13章）</text>
+<text x="48" y="478" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">・Ingestion Service の取り込みと、それを使う Deep Research RAG Agent（第10・15章）</text>
+<text x="48" y="504" font-size="16" fill="#666666" font-weight="normal" text-anchor="start">・Agent Memory（第34章）：設定すると、使う埋め込みモデルを後から変えられない</text>
+</svg>
