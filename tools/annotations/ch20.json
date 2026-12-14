@@ -61,57 +61,18 @@
       }
     ]
   },
-  "ch20/03_graph-unpublished.png": {
+  "ch20/03_graph-published.png": {
     "boxes": [
-      {
-        "box": [
-          6,
-          118,
-          1535,
-          192
-        ],
-        "badge": "bottom"
-      },
-      {
-        "box": [
-          244,
-          262,
-          416,
-          455
-        ],
-        "badge": "right"
-      },
-      {
-        "box": [
-          1290,
-          256,
-          1350,
-          286
-        ],
-        "badge": "bottom"
-      }
+      {"box": [490, 158, 659, 204], "badge": "bottom"},
+      {"box": [241, 153, 415, 347], "badge": "right"},
+      {"box": [1184, 146, 1254, 184], "badge": "bottom"},
+      {"box": [887, 785, 1384, 824], "badge": "left"}
     ]
   },
   "ch20/04_overview-edit.png": {
     "boxes": [
-      {
-        "box": [
-          45,
-          44,
-          790,
-          178
-        ],
-        "badge": "top"
-      },
-      {
-        "box": [
-          47,
-          360,
-          777,
-          775
-        ],
-        "badge": "topleft"
-      }
+      {"box": [52, 47, 565, 151], "badge": "left"},
+      {"box": [54, 280, 552, 641], "badge": "left"}
     ]
   },
   "ch20/05_topic-add.png": {
