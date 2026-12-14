@@ -184,7 +184,7 @@ PAF の画面で作ったものは、依存の関係があるので、消す順�
 | 第15章 | `Aoba Rules Research` | - |
 | 第16章 | `Movies Analysis`、あおばレンタルの Data Analysis Agent | 付属のデータセット |
 | 第17章 | `AobaLedgerNL2SQL` | - |
-| 第18〜21章 | - | AI Knowledge Store `AobaKnowledge`、Database のソース `AobaOwner`、Table group `AobaBilling`、Business Knowledge Graph `AobaBilling`（未公開）と `AobaBillingKG` |
+| 第18〜21章 | - | AI Knowledge Store `AobaKnowledge`、Database のソース `AobaOwner`、Table group `AobaBilling`、Business Knowledge Graph `AobaBilling`（第21章で公開）、AOBA_RO の空の表 `KG_TABLE_ANCHOR` |
 | 第21・22章 | `AobaLedgerKG`、`AobaLedgerSQL`（第22章） | Memory Workbench の記憶「今月の売上」の数え方、Agent Feedback の記録1件（第22章） |
 | 第23〜26章 | 受付フローほかのカスタムフロー、`REST API の練習`（第25章）、`台帳の照会（Select AI）`（第26章） | Select AI の資格情報 `AOBA_OCI_CRED` とプロファイル `AOBA_SAI`（第26章） |
 | 第27・28章 | 延長料計算（A2A） | MCP Servers の登録、External agents の登録 |

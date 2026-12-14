@@ -322,10 +322,10 @@
     "boxes": [
       {
         "box": [
-          33,
+          32,
           183,
           148,
-          888
+          897
         ],
         "badge": "bottom"
       },
@@ -341,143 +341,55 @@
       {
         "box": [
           765,
-          484,
+          282,
           1222,
-          630
+          428
         ],
         "badge": "left"
-      }
-    ]
-  },
-  "ch21/12_publish-error.png": {
-    "boxes": [
-      {
-        "box": [
-          1117,
-          35,
-          1200,
-          73
-        ],
-        "badge": "bottom"
       },
       {
         "box": [
-          244,
-          582,
-          725,
-          703
+          308,
+          787,
+          765,
+          842
         ],
         "badge": "right"
       }
     ]
   },
-  "ch21/13_edit-published.png": {
+  "ch21/12_published.png": {
     "boxes": [
       {
         "box": [
-          751,
-          231,
-          869,
-          293
+          492,
+          56,
+          657,
+          98
+        ],
+        "badge": "bottom"
+      },
+      {
+        "box": [
+          252,
+          120,
+          403,
+          192
         ],
         "badge": "left"
-      }
-    ]
-  },
-  "ch21/14_eval-aoba-summary.png": {
-    "boxes": [
-      {
-        "box": [
-          414,
-          19,
-          491,
-          56
-        ],
-        "badge": "right"
       },
       {
         "box": [
-          596,
-          85,
-          1086,
-          173
-        ],
-        "badge": "top"
-      },
-      {
-        "box": [
-          1229,
-          13,
-          1333,
-          63
-        ],
-        "badge": "bottom"
-      }
-    ]
-  },
-  "ch21/15_eval-aoba-standard.png": {
-    "boxes": [
-      {
-        "box": [
-          12,
-          283,
-          128,
-          317
-        ],
-        "badge": "right"
-      },
-      {
-        "box": [
-          365,
-          18,
-          680,
-          135
-        ],
-        "badge": "bottom"
-      },
-      {
-        "box": [
-          722,
-          303,
-          838,
-          338
+          330,
+          442,
+          403,
+          478
         ],
         "badge": "right"
       }
     ]
   },
-  "ch21/16_published-aoba.png": {
-    "boxes": [
-      {
-        "box": [
-          537,
-          160,
-          703,
-          205
-        ],
-        "badge": "bottom"
-      },
-      {
-        "box": [
-          322,
-          225,
-          397,
-          299
-        ],
-        "badge": "right"
-      },
-      {
-        "box": [
-          1352,
-          354,
-          1478,
-          477
-        ],
-        "badge": "bottom"
-      }
-    ]
-  },
-  "ch21/17_edit-agent-bkg-na.png": {
+  "ch21/13_edit-agent-bkg-na.png": {
     "boxes": [
       {
         "box": [
@@ -499,116 +411,116 @@
       }
     ]
   },
-  "ch21/18_create-kg-agent.png": {
+  "ch21/14_create-kg-agent.png": {
     "boxes": [
       {
         "box": [
+          222,
           62,
-          60,
-          1497,
-          167
+          1436,
+          246
         ],
         "badge": "left"
       },
       {
         "box": [
-          61,
-          308,
-          1497,
-          353
+          199,
+          510,
+          1460,
+          652
         ],
         "badge": "left"
       },
       {
         "box": [
-          1502,
-          433,
-          1566,
-          485
+          1442,
+          703,
+          1503,
+          750
         ],
         "badge": "left"
       }
     ]
   },
-  "ch21/19_review-kg-enabled.png": {
+  "ch21/15_review-kg-enabled.png": {
     "boxes": [
       {
         "box": [
-          62,
-          196,
-          1497,
-          396
+          222,
+          88,
+          1436,
+          268
         ],
         "badge": "left"
       },
       {
         "box": [
-          1448,
-          500,
-          1566,
-          551
+          1394,
+          363,
+          1503,
+          409
         ],
         "badge": "left"
       }
     ]
   },
-  "ch21/20_kg-answer.png": {
+  "ch21/16_kg-answer.png": {
     "boxes": [
       {
         "box": [
-          85,
-          50,
-          476,
-          103
+          82,
+          55,
+          469,
+          104
         ],
         "badge": "right"
       },
       {
         "box": [
-          105,
-          318,
-          795,
-          342
+          102,
+          322,
+          755,
+          345
         ],
         "badge": "right"
       },
       {
         "box": [
-          105,
-          409,
-          987,
-          548
+          102,
+          346,
+          940,
+          437
         ],
         "badge": "right"
       }
     ]
   },
-  "ch21/21_kg-activity.png": {
+  "ch21/17_kg-activity.png": {
     "boxes": [
       {
         "box": [
           53,
-          289,
+          291,
           639,
-          336
-        ],
-        "badge": "left"
-      },
-      {
-        "box": [
-          53,
-          361,
-          639,
-          410
+          335
         ],
         "badge": "left"
       },
       {
         "box": [
           53,
-          550,
+          434,
           639,
-          617
+          480
+        ],
+        "badge": "left"
+      },
+      {
+        "box": [
+          53,
+          624,
+          639,
+          675
         ],
         "badge": "left"
       }

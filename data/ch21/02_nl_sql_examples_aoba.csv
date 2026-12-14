@@ -1,3 +1,0 @@
-natural_language_query,sql_query
-個別契約の注文は何件ありますか？,SELECT COUNT(*) AS 注文件数 FROM AOBA.ORDERS WHERE CONTRACT_PLAN = '個別契約'
-法人の契約の顧客は何人いますか？,SELECT COUNT(*) AS 顧客数 FROM AOBA.CUSTOMERS WHERE CONTRACT_PLAN = '法人'
