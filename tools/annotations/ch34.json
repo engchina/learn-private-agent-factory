@@ -1,5 +1,5 @@
 {
-  "ch34/04_proxy.png": {
+  "ch34/02_proxy.png": {
     "boxes": [
       {
         "box": [
@@ -18,7 +18,7 @@
       ]
     ]
   },
-  "ch34/05_agent-memory.png": {
+  "ch34/03_agent-memory.png": {
     "boxes": [
       {
         "box": [
@@ -46,7 +46,7 @@
       }
     ]
   },
-  "ch34/06_jira.png": {
+  "ch34/04_jira.png": {
     "boxes": [
       {
         "box": [

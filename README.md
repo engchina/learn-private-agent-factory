@@ -86,7 +86,7 @@ Oracle AI Database Private Agent Factory（以下 PAF）26.10 を、PAF に触�
 
 - [第32章　ユーザー・グループとエージェントの共有](course/07-operations/ch32.md)
 - [第33章　Observability で一件の遅い応答を追う](course/07-operations/ch33.md)
-- [第34章　管理者の設定（SMTP・SSO・プロキシ・記憶・Jira）](course/07-operations/ch34.md)
+- [第34章　管理者の設定（SSO・プロキシ・記憶・Jira）](course/07-operations/ch34.md)
 - [第35章　保守する（診断・証明書・版の更新）](course/07-operations/ch35.md)
 - [第36章　片付ける](course/07-operations/ch36.md)
 
