@@ -37,7 +37,7 @@
 | PAF の初期化が終わらない | PAF の VM に SSH し、`sudo journalctl -u paf --no-pager` と `sudo podman logs -f paf` でログを見る。`sudo podman ps` で `paf` のコンテナが `Up` か、ログに同じエラーが繰り返し出ていないかを確かめる | 第5章 |
 | 初期化が途中で止まる | ADB に、PAF 専用の DB ユーザーと同じ名前のユーザーが既にないか。前に PAF を入れた ADB を使い回すときは、別のユーザー名を選ぶか、古いユーザーを片付けてから配備する | 第4・5章 |
 | 操作の途中で **Welcome Back!** の画面に戻される | しばらく操作しないとセッションが切れる。もう一度サインインすれば続けられる。作りかけのフローや設定は、こまめに保存する | 第5章 |
-| SSO の設定を誤ってサインインできなくなった | 設定を確かめ終えるまで、管理者のローカルアカウントでサインインしたブラウザーを閉じないでおく。公式ガイドには、コンテナの中で `aaictl sso disable` を実行して SSO を無効に戻す手順がある（公式ガイドの例のコンテナ名は、本書の環境の `paf` と違う。本書の環境では試していない） | 第34章、公式ガイド |
+| SSO の設定を誤ってサインインできなくなった | 設定を確かめ終えるまで、管理者のローカルアカウントでサインインしたブラウザーを閉じないでおく。`aaictl sso disable` で SSO を無効に戻せる（本書の環境では SSO を設定していないので、このコマンドは試していない） | 第34・35章 |
 
 ## 3　証明書
 
@@ -46,7 +46,8 @@
 | Chrome が **Privacy error** の警告を出す | PAF の VM は自作の CA で証明書を発行している。CA 証明書を端末の信頼ストアに入れる。警告を読み飛ばして使い続けない | 第5章 |
 | 証明書を信頼する前に、エージェントに質問しても答えが返らない | 公式ガイドの FAQ によると、証明書を信頼するまでは、エージェントへの質問に答えが返らないことがある。上と同じく CA を信頼させる | 第5章、公式ガイド |
 | PAF から外部の HTTPS の先（MCP サーバー、A2A の相手など）に接続できない | 相手の証明書を PAF が信頼しているか。PAF が呼ぶ先の証明書は、`/agentFactory/v1/certs` の API で管理する | 第35章、公式ガイド |
-| Suite から PAF の Agent Card に届かない | PAF の証明書は自作の CA で署名されている。呼ぶ側（Suite）がその CA を信頼できる構成かを先に確かめる | 第28章 |
+| Suite から PAF の Agent Card に届かない | PAF の証明書は自作の CA で署名されている。Suite の **信頼する CA 証明書** に PAF の CA 証明書を登録したかを確かめる | 第28章 |
+| PAF から Suite の VM の MCP に直接つなぐと「unhandled errors in a TaskGroup (1 sub-exception)」と出る | PAF が Suite の証明書を確かめられていない。Suite の CA 証明書を `/agentFactory/v1/certs` で PAF に足す | 第27章 |
 
 ## 4　モデル接続
 
@@ -64,6 +65,7 @@
 | ソースを追加できない | ソースの名前は英字だけにする（`-` や `_` を入れない） | 第10・14章 |
 | File source はアップロードできたのに、取り込みが終わらない | File source の状態と、取り込みの状態は別のもの。**Ingestion Service** で取り込みが Running から Completed になるのを待つ | 第10章 |
 | 取り込みが失敗する | 公式ガイドによると、取り込みは決まった段階を順に進み、失敗した取り込みは自動ではやり直されない。エラーの番号（`AAIKA-` で始まる）で原因を見分ける。たとえば、埋め込みの失敗、クロールで1件もファイルが見つからない、テキストを取り出せないファイル、などがある。`.md` のファイルは対象外 | 公式ガイド |
+| AI Knowledge Store をデータソースに関連付けるときに「schema AOBA_RO contains no discoverable tables or views」と出る、Business Knowledge Graph の作成や公開で `ORA-20270` が出る | 接続ユーザー `AOBA_RO` のスキーマに表やビューがない。`AOBA` の表を読むビューと、行のない表 `KG_TABLE_ANCHOR` を `AOBA_RO` に作る | 第18・20章 |
 | 取り込みを新版に更新したのに、RAG Agent の答えが変わらない | RAG Agent は File source を直接読み、取り込みは使わない。規約を差し替えるときは、新しい File source を作り、それを選んだ RAG Agent を作る | 第13・14章 |
 | RAG Agent が「対象の範囲外」と答える | 質問の頭に「あおばレンタルの貸出規約では、」のように、何について尋ねているかを入れる | 第13章 |
 
@@ -84,7 +86,7 @@
 | 症状 | 確かめること・直し方 | 章 |
 |---|---|---|
 | AI Knowledge Store の保存で `Database user is missing required Knowledge Space install grants` が出る | ADMIN で `GRANT CTXAPP` と `GRANT EXECUTE ON CTXSYS.CTX_DDL` をストアのユーザーに付ける。`CTXAPP` はロールで、定義者の権限で動く PL/SQL の中では効かないため、`EXECUTE` も直接付ける。フォームを閉じずに保存を押し直す | 第18章 |
-| tracing tool を保存したのに、トレースが空のまま | PAF の専用 DB ユーザーに `CREATE JOB` の権限が要る。ADMIN で `GRANT CREATE JOB TO AGENT_FACTORY_APP_USER;` を実行してもらう。公式ガイドによると、記録されるのは保存したあとの実行だけ | 第33章 |
+| tracing tool を保存したのに、トレースが出ない | 記録されるのは保存したあとの実行だけ。RAG Agent との会話と、A2A で届いた実行は記録されない（本書の環境）。スパンは遅れて届くので、しばらくして開き直す | 第28・33章 |
 | DB Agent Engine の判定が **Configuration required** や **Not tested** になる | 画面で生成した準備の SQL を、DBA に実行してもらってから **Check readiness** を押す。SQL は自分の画面で生成したものを使う | 第29章 |
 | DB Agent Engine の準備の SQL で、ADB なのに `ORA-20001: Configure the selected PDB outbound HTTPS wallet` が出る | `SYS_CONTEXT('USERENV','CLOUD_SERVICE')` の値（本書の ADB では `DWCS`）が、生成された SQL の判定の一覧（`'DW'`、`'OLTP'`、`'JDCS'`）にない。止まった 2 つのブロックだけ、一覧に `'DWCS'` と `'LH'` を足して実行し直す | 第29章 |
 
@@ -106,14 +108,16 @@
 
 | 症状 | 確かめること・直し方 | 章 |
 |---|---|---|
-| A2A の外部のエージェントを **Discover agent** で見つけられない（「External agent could not be discovered…」） | **Authentication** が **None** のままになっていないか。受け手の Agent Card を読むにも認証が要る。受け手で API キーを発行し、**API key** で渡す | 第28章 |
+| A2A の外部のエージェントを **Discover agent** で見つけられない（「External agent could not be discovered…」） | 本書の環境では、同じ PAF の受け手の Agent Card を読ませると、この表示になった。PAF の受け手は、別のシステム（Suite など）から呼ぶ | 第28章 |
+| Suite から PAF の受け手を呼ぶと JSON-RPC のエラー（`INVALID_MESSAGE_SHAPE` など）が返る | Suite を更新し、外部接続の **ツールを取得** で、プロトコルの版が 1.0 と表示されるかを確かめる | 第28章 |
 | A2A の外部のエージェントの情報が古い | 公式ガイドによると、相手の情報を読み直すには **Rediscover agent** を使う。フローの External Agent ノードで使うには、状態が **Connected** であること | 公式ガイド |
+| MCP サーバーの登録で「MCP server URL must use https (HTTP is disabled by admin policy)」と出る | PAF は既定で `https://` の URL にしかつながず、プライベートなアドレスも拒む。MCP サーバーを HTTPS の入口（本書では PAF の VM の nginx）の後ろに置く | 第27・34章 |
 | MCP サーバーの登録で 404 が返る | 公式ガイドによると、URL の道筋（`/mcp` や `/sse`）が違うことが多い。サーバー側の道筋と合わせる | 第27章、公式ガイド |
 | 公開の MCP サーバーが登録できなくなった | 提供元の都合で URL や提供の有無が変わることがある。第27章で作る自分の MCP サーバーで手順を確かめる | 第27章 |
 
 | 症状 | 確かめること・直し方 | 章 |
 |---|---|---|
-| API から呼ぶとエラーが返る（`INTEGRATION_AGENT_NOT_PUBLISHED`、`INTEGRATION_KEY_EXPIRED`、`INTEGRATION_KEY_NOT_AUTHORIZED_FOR_TARGET`） | 公式ガイドのエラーの一覧によると、順に、エージェントが公開されていない、API キーの期限が切れた、そのキーでは呼べない相手、を表す | 第31章、公式ガイド |
+| API から呼ぶとエラーが返る（`INTEGRATION_AGENT_NOT_PUBLISHED`、`INTEGRATION_KEY_EXPIRED`、`INTEGRATION_KEY_NOT_AUTHORIZED_FOR_TARGET`） | 公式ガイドのエラーの一覧によると、順に、エージェントが公開されていない、API キーの期限が切れた、そのキーでは呼べない相手、を表す | 公式ガイド |
 
 ## 8　診断情報を集める
 
