@@ -86,6 +86,7 @@
 | AI Knowledge Store の保存で `Database user is missing required Knowledge Space install grants` が出る | ADMIN で `GRANT CTXAPP` と `GRANT EXECUTE ON CTXSYS.CTX_DDL` をストアのユーザーに付ける。`CTXAPP` はロールで、定義者の権限で動く PL/SQL の中では効かないため、`EXECUTE` も直接付ける。フォームを閉じずに保存を押し直す | 第18章 |
 | tracing tool を保存したのに、トレースが空のまま | PAF の専用 DB ユーザーに `CREATE JOB` の権限が要る。ADMIN で `GRANT CREATE JOB TO AGENT_FACTORY_APP_USER;` を実行してもらう。公式ガイドによると、記録されるのは保存したあとの実行だけ | 第33章 |
 | DB Agent Engine の判定が **Configuration required** や **Not tested** になる | 画面で生成した準備の SQL を、DBA に実行してもらってから **Check readiness** を押す。SQL は自分の画面で生成したものを使う | 第29章 |
+| DB Agent Engine の準備の SQL で、ADB なのに `ORA-20001: Configure the selected PDB outbound HTTPS wallet` が出る | `SYS_CONTEXT('USERENV','CLOUD_SERVICE')` の値（本書の ADB では `DWCS`）が、生成された SQL の判定の一覧（`'DW'`、`'OLTP'`、`'JDCS'`）にない。止まった 2 つのブロックだけ、一覧に `'DWCS'` と `'LH'` を足して実行し直す | 第29章 |
 
 | 症状 | 確かめること・直し方 | 章 |
 |---|---|---|
