@@ -4,7 +4,7 @@
 
 Oracle AI Database Private Agent Factory（以下 PAF）26.10 を、PAF に触れたことがない人が、環境を作るところから運用まで一冊を順に進めて身につける日本語のハンズオン書籍です。原稿は Markdown で書き、JIS B5 判の PDF（[book/learn-private-agent-factory-ja.pdf](book/learn-private-agent-factory-ja.pdf)）に組みます。
 
-> **執筆中です。** 章立てと設計は [design/](design/README.md) にあります。各章は設計から作った骨子で、本文と図はこれから新しく作った環境で確かめながら書きます。前版（全36章）は [archive/v1/](archive/v1/README.md) に保存しています。
+全36章と付録 A〜E の本文と図は、2026年12月に新しく作った環境（PAF 26.10.1.0.0）で操作して確かめました。用意できない社外サービスと、環境を壊す操作（SSO の切り替え、版の更新、片付け）は解説にしています。章立てと設計は [design/](design/README.md) に、前版（全36章）は [archive/v1/](archive/v1/README.md) にあります。
 
 ## はじめに
 
@@ -24,7 +24,7 @@ Oracle AI Database Private Agent Factory（以下 PAF）26.10 を、PAF に触�
 | 項目 | 内容 |
 |---|---|
 | 構築 | no.1-production-ready-suite のスタックで、ADB・Suite・PAF を大阪リージョンに配備する |
-| PAF | Oracle Container Registry のコンテナイメージ `database/applied-ai` の 26.10 系（撮影した版を検証記録に書く） |
+| PAF | Oracle Container Registry のコンテナイメージ `database/applied-ai` の 26.10.1.0.0（2026年12月に撮影） |
 | 生成モデル | OCI Generative AI（大阪）の openai.gpt-oss-120b |
 | 埋め込みモデル | OCI Generative AI の cohere.embed-v4.0 |
 | 業務データ | Suite が作った ADB のスキーマ AOBA |
@@ -107,7 +107,6 @@ course/            章の原稿（NN-部名/chNN.md、appendix/）
 images/            図版（chNN/NN_名前.png）
 data/              演習データ（あおばレンタル）
 tools/             骨子の生成、組版、検査、撮影の補助スクリプト
-verification/      実機で確かめた記録
 book/              組版した B5 判の PDF と print.css
 archive/v1/        前版（全36章・112 Step）。内容は変更していない
 ```
