@@ -188,7 +188,7 @@ PAF の画面で作ったものは、依存の関係があるので、消す順�
 | 第21・22章 | `AobaLedgerKG`、`AobaLedgerSQL`（第22章） | Memory Workbench の記憶「今月の売上」の数え方、Agent Feedback の記録1件（第22章） |
 | 第23〜26章 | 受付フローほかのカスタムフロー、`REST API の練習`（第25章）、`台帳の照会（Select AI）`（第26章） | Select AI の資格情報 `AOBA_OCI_CRED` とプロファイル `AOBA_SAI`（第26章） |
 | 第27・28章 | 延長料計算（A2A） | MCP Servers の登録、External agents の登録 |
-| 第32〜34章 | - | ローカルユーザーとグループ、tracing tool `aoba-traces`、SSO の設定 |
+| 第32〜34章 | - | ローカルユーザーとグループ、tracing tool `aoba-traces` |
 
 ある章の時点に戻したいときは、その章より後の章で作ったものを、上の順番で消してから、その章をやり直します。環境ごと片付けるときは、第36章の手順に従います。
 
