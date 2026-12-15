@@ -82,24 +82,11 @@
 
 取消の明細、同じ日に始まって終わる予約、取消の請求、料金表にない契約、返却と請求で月がずれる注文といった境界の例は、第9章 Step 2 の表にまとめてあります。
 
-### 3か月分のデータ
+### 固定の行だけで進める
 
-第16章の Data Analysis Agent や第4部の Deep NL2SQL で傾向や集計を見るために、2026年9月1日〜12月11日の行を同じ表に足します。足したあとの行数の目安は次のとおりです。固定の行は、足したあとも同じ番号・同じ値のまま残ります。
+本書の各章の図と答えは、第9章の固定の行だけを入れた台帳で得たものです。請求は2026年11月30日から12月5日までの4件だけなので、9月・10月のように行のない月を尋ねると、行が返らないか、合計が空（NULL）になります（第20章 Step 5 の注意）。
 
-| 表 | 行数の目安 |
-|---|---|
-| `DEVICES` | 40 |
-| `CUSTOMERS` | 120 |
-| `ORDERS` | 600 |
-| `ORDER_ITEMS` | 900 |
-| `RESERVATIONS` | 150 |
-| `PRICE_LIST` | 6 |
-| `INVOICES` | 400 |
-
-> **注意　3か月分のデータを足す生成スクリプトは準備中です**
-> この版の原稿の時点では、3か月分の行を作る生成スクリプトと、その投入 SQL をまだリポジトリに置いていません。それまでは、第9章の固定の行だけで各章を進められます。そのときは、集計の結果（第16章のグラフ、第4部の月ごとの合計など）が固定の行だけの値になり、9月・10月のように固定の行がない月の照会は、行が返らないか合計が空になります。
-
-足したあとに件数を確かめるには、第9章 Step 2 の「確かめる」の件数の SQL を、そのまま使います。
+件数を確かめるには、第9章 Step 2 の「実行して確かめる」の照会を使います。
 
 ## 4　質問と正解
 
@@ -107,12 +94,11 @@
 
 | 番号 | 質問 | 章 |
 |---|---|---|
-| Q01〜Q06 | 窓口の6問（延長できるか、追加料金はいくらか） | 第13・14・25章 |
-| R01〜R03 | 規約の原則と例外の調査 | 第15章 |
-| A01〜 | 日別の貸出開始台数など、台帳の分析 | 第16章 |
-| N01〜 | 確定延長料など、業務の言葉を使った台帳の質問 | 第17・21章 |
-| E01〜 | 評価用の質問と参照 SQL（NL/SQL Collection の例とは重ねない） | 第21章 |
-| C01〜 | 聞き返しが必要な質問（「今月」など） | 第22章 |
+| Q01〜Q06 | 窓口の6問（延長できるか、追加料金はいくらか） | 第24・25章 |
+| A01 | 2026年11月の日別・機器種別の貸出開始台数 | 第16章 |
+| N01 | 2026年11月の確定延長料 | 第17章 |
+
+第15章の調査、第20・21章の質問と参照 SQL の組、第22章の聞き返しの質問には番号を付けず、各章の本文に質問と正解を載せています。
 
 窓口の6問と正解は、前版の問い合わせ票と採点表から引き継いでいます。
 
@@ -127,20 +113,20 @@
 
 ## 5　参照 SQL の一覧
 
-参照 SQL は、エージェントの答えと比べるための正解の SQL です。本文は各章にあり、ここでは場所と条件だけを並べます。どれも PAF の VM の SQLcl で `AOBA` として接続して実行します（第5章 Step 2、第9章）。
+参照 SQL は、エージェントの答えと比べるための正解の SQL です。本文は各章にあり、ここでは場所と条件だけを並べます。どれも PAF の VM の SQLcl で実行します（第5章 Step 2、第9章）。第16・17章は `AOBA`、第20・21章は `AOBA_RO` で接続します（第20・21章の SQL は表名に `AOBA_RO.` を付けている）。
 
 | 章・Step | 質問 | 主な条件 |
 |---|---|---|
 | 第16章 Step 5 | A01　2026年11月の日別・機器種別の貸出開始台数 | `V_DAILY_RENTALS`、`RENTAL_DATE` が 11-01 以上 12-01 未満 |
 | 第17章 Step 5 | N01　2026年11月の確定延長料 | `STATUS = 'CONFIRMED'`、`INVOICE_DATE` が 11-01 以上 12-01 未満 |
 | 第17章 Step 5 | N01 の誤りを見分ける2本（状態ごとの内訳、開始日で月を決めた場合） | `GROUP BY STATUS`、`ORDERS.START_DATE` |
-| 第20章 Step 4 | NL/SQL Collection の例（10月の確定延長料、10月の取消の請求の件数） | `STATUS = 'CONFIRMED'`／`'VOID'`、`INVOICE_DATE` が 10-01 以上 11-01 未満 |
-| 第21章 Step 1 | 評価用の2問（12月1日〜11日の確定延長料、9月の確定した請求の件数と合計） | `INVOICE_DATE` が 12-01 以上 12-12 未満／09-01 以上 10-01 未満 |
+| 第20章 Step 5 | 質問と参照 SQL の組（法人の顧客の確定延長料、2026年12月に取り消した請求の件数） | `STATUS = 'CONFIRMED'` と `CUSTOMERS.CUSTOMER_TYPE = '法人'`／`STATUS = 'VOID'`、`INVOICE_DATE` が 12-01 以上 翌年 01-01 未満 |
+| 第21章 Step 1 | 評価用の2問（12月1日〜11日の確定延長料、標準の契約の注文の確定延長料） | `INVOICE_DATE` が 12-01 以上 12-12 未満／`ORDERS.CONTRACT_PLAN = '標準'` |
 
-期間は、どれも「初日以上、翌日（翌月の1日）未満」の半開区間で書いています。
+期間で絞るものは、どれも「初日以上、翌日（翌月の1日）未満」の半開区間で書いています。
 
-> **ヒント　固定の行だけのときの答え**
-> 第9章の固定の行だけを入れた状態では、N01（11月の確定延長料）は `I01` の 1,000円だけです。`I02` と `I03` は請求日が12月1日なので12月に入り、`I04` は `VOID` なので数えません。3か月分のデータを足すと、答えは変わります。採点では、そのときの参照 SQL の結果を正解にしてください。
+> **ヒント　N01 の答え**
+> N01（11月の確定延長料）は `I01` の 1,000円だけです。`I02` と `I03` は請求日が12月1日なので12月に入り、`I04` は `VOID` なので数えません。台帳の行を書き換えたときは、そのときの参照 SQL の結果を正解にしてください。
 
 ## 6　やり直す
 
@@ -158,8 +144,7 @@ DROP USER AOBA CASCADE;
 
 1. 第9章 Step 1・2 で、ユーザー・表・行・権限を作り直す
 2. 第16章 Step 3 まで進めていたら、ビュー `V_DAILY_RENTALS` と、その `GRANT` を作り直す
-3. 3か月分のデータを足していたら、もう一度足す
-4. PAF の **Data Sources** で `AobaLedger` を開き、**Test connection** で接続を確かめる。`AOBA_RO` のパスワードを前と変えた場合は、ソースを編集して新しいパスワードを入れる
+3. PAF の **Data Sources** で `AobaLedger` を開き、**Test connection** で接続を確かめる。`AOBA_RO` のパスワードを前と変えた場合は、ソースを編集して新しいパスワードを入れる
 
 > **注意　ほかの章で台帳に足したものも消える**
 > `DROP USER ... CASCADE` は、そのスキーマのすべてを消します。第26章で `AOBA` に作った Select AI の資格情報とプロファイル（`AOBA_OCI_CRED`、`AOBA_SAI`）や、`AOBA` への Select AI の権限も消えるので、その章まで進めていた場合は第26章もやり直します。第18章のストア用のユーザー `AOBA_KS` は別のユーザーなので、この SQL では消えません。
@@ -176,24 +161,27 @@ PAF の画面で作ったものは、依存の関係があるので、消す順�
 
 | 章 | エージェント・フロー | 取り込み・データソース・その他 |
 |---|---|---|
-| 第6・7章 | - | 生成モデル `gpt-oss-120b-osaka`、埋め込みモデル `cohere-embed-v4-osaka` |
+| 第6〜8章 | - | 生成モデル `gpt-oss-120b-osaka`、埋め込みモデル `cohere-embed-v4-osaka`、Prompt Lab の保存したテスト `窓口の返信文（延長の問い合わせ）` |
 | 第9章 | - | Database のソース `AobaLedger` |
 | 第10章 | - | File source `AobaRules`、取り込み `AobaRules`（Version 1） |
 | 第11章 | - | Web source `PafGuideWeb`、OCI Source `AobaDocsBucket`、REST API のソース `Petstore` |
 | 第13・14章 | `Aoba Rules Assistant`、`Aoba Rules Assistant New` | File source `AobaRulesNew`、取り込み `AobaRules`（Version 2） |
 | 第15章 | `Aoba Rules Research` | - |
-| 第16章 | `Movies Analysis`、あおばレンタルの Data Analysis Agent | 付属のデータセット |
+| 第16章 | `Movies Analysis`、`Aoba Daily Rentals`、Oracle Database Knowledge Assistant | 付属のデータセット |
 | 第17章 | `AobaLedgerNL2SQL` | - |
-| 第18〜21章 | - | AI Knowledge Store `AobaKnowledge`、Database のソース `AobaOwner`、Table group `AobaBilling`、Business Knowledge Graph `AobaBilling`（第21章で公開）、AOBA_RO の空の表 `KG_TABLE_ANCHOR` |
+| 第18〜21章 | - | AI Knowledge Store `AobaKnowledge`、Database のソース `AobaOwner`、Table group `AobaBilling`、Business Knowledge Graph `AobaBilling`（第21章で公開） |
 | 第21・22章 | `AobaLedgerKG`、`AobaLedgerSQL`（第22章） | Memory Workbench の記憶「今月の売上」の数え方、Agent Feedback の記録1件（第22章） |
-| 第23〜26章 | 受付フローほかのカスタムフロー、`REST API の練習`（第25章）、`台帳の照会（Select AI）`（第26章） | Select AI の資格情報 `AOBA_OCI_CRED` とプロファイル `AOBA_SAI`（第26章） |
-| 第27・28章 | 延長料計算（A2A） | MCP Servers の登録、External agents の登録 |
-| 第32〜34章 | - | ローカルユーザーとグループ、tracing tool `aoba-traces` |
+| 第23〜26章 | 第23〜25章のカスタムフロー（受付フロー、`返却品の写真確認`、`REST API の練習` ほか）、`台帳の照会（Select AI）`（第26章） | 生成モデル `llama-4-scout-osaka`（第24章） |
+| 第27章 | `在庫と規約の問い合わせ（MCP）`、`窓口の案内（Suite 経由で AIDP）` | MCP Servers の `deepwiki`・`aoba-stock`・`suite-rag`・`suite-nl2sql`・`suite-agent`・`suite-agent-direct`、`/agentFactory/v1/certs` で足した Suite の CA 証明書 |
+| 第28〜31章 | `延長料計算`（A2A で公開）、`延長料計算 - Copy`（第29章、DB Agent Engine） | 延長料計算の A2A の API キー（第28章）、DB Agent Engine の実行先の設定（第29章）、Aoba Rules Assistant とサービス・アカウントの API キー（第31章） |
+| 第32・33章 | - | ローカルユーザー `madoguchi1@example.com`、グループ 窓口チーム とその共有、tracing tool `aoba-traces` |
+
+Select AI の資格情報とプロファイル（第26章）と、第18章の `AOBA_KS`、`AOBA_RO` のビューと空の表 `KG_TABLE_ANCHOR` は、PAF の画面ではなく ADB の中にあります。
 
 ある章の時点に戻したいときは、その章より後の章で作ったものを、上の順番で消してから、その章をやり直します。環境ごと片付けるときは、第36章の手順に従います。
 
 ## まとめ
 
-- 規約の PDF は `archive/v1/data/あおばレンタル/規約/` に、台帳を作る SQL は第9章にあります。台帳の固定の行は前版と同じ番号・同じ値です。
+- 規約の PDF は `archive/v1/data/あおばレンタル/規約/` に、台帳を作る SQL は第9章にあります。本書は、第9章の固定の行だけで進めます。
 - 参照 SQL は第16・17・20・21章にあり、期間はどれも半開区間で書いています。正解は、そのときのデータで参照 SQL を実行した結果です。
 - 台帳は `AOBA` と `AOBA_RO` を消して第9章からやり直し、PAF の中のものはエージェント、取り込み、データソースの順に消します。
