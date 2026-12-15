@@ -11,7 +11,7 @@ Oracle AI Database Private Agent Factory（以下 PAF）26.10 を、PAF に触�
 本書は、[no.1-production-ready-suite](https://github.com/engchina/no.1-production-ready-suite) の OCI Resource Manager のスタックで PAF の環境を新しく作るところから始めます。そのあと、架空の機器レンタル会社「あおばレンタル」の窓口を題材に、モデルとデータの接続、事前構築済みエージェント、Deep NL2SQL と業務知識、Agent Builder のフロー、MCP・A2A・DB Agent Engine・REST・Python SDK との連携、ユーザー管理と観測と保守までを、公式ガイド 26.10 の項目に沿ってひととおり扱います。
 
 - **最初から最後まで一本道**：第1章から順に進めると、章ごとに作ったものが次の章の材料になります。前の章へ戻る指示はありません。
-- **すべての Step に実機の画面**：新しく作った環境の画面に、操作する箇所を赤枠と番号（①②…）で示します。
+- **操作する Step には実機の画面**：新しく作った環境の画面に、操作する箇所を赤枠と番号（①②…）で示します。図は全部で284枚です。
 - **答えを自分で検算できる**：あおばレンタルの規約と台帳を使い、エージェントの回答を参照 SQL と条文で照合します。
 - **用意できない社外サービスは画面で説明**：SharePoint、Confluence、Google Drive、Jira などは、公式ガイドに沿って入力フォームまでを示します。
 
@@ -23,11 +23,12 @@ Oracle AI Database Private Agent Factory（以下 PAF）26.10 を、PAF に触�
 
 | 項目 | 内容 |
 |---|---|
-| 構築 | no.1-production-ready-suite のスタックで、ADB・Suite・PAF を大阪リージョンに配備する |
+| 用意するもの | 大阪リージョン（`ap-osaka-1`）を使える OCI テナンシー（VM・ADB などの費用がかかる。第36章で片付け方を説明）、Oracle アカウント（第3章）、SSH と `curl` が使える端末 |
+| 構築 | no.1-production-ready-suite のスタックで、ADB・Suite・PAF と、第6部で使う Oracle AI Data Platform・MCP の入口の API Gateway を大阪リージョンに配備する |
 | PAF | Oracle Container Registry のコンテナイメージ `database/applied-ai` の 26.10.1.0.0（2026年12月に撮影） |
-| 生成モデル | OCI Generative AI（大阪）の openai.gpt-oss-120b |
+| 生成モデル | OCI Generative AI（大阪）の openai.gpt-oss-120b（第24章の画像を読む処理だけ meta.llama-4-scout-17b-16e-instruct） |
 | 埋め込みモデル | OCI Generative AI の cohere.embed-v4.0 |
-| 業務データ | Suite が作った ADB のスキーマ AOBA |
+| 業務データ | あおばレンタルの台帳（第9章で ADB に作るスキーマ AOBA）と規約 PDF（付録 B） |
 
 詳しくは [design/03-環境と前提.md](design/03-環境と前提.md) を見てください。
 
