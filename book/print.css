@@ -3,8 +3,6 @@
 body {margin:0;color:#1d2a33;font:10pt/1.7 "Noto Serif CJK JP",serif;font-feature-settings:"palt"}
 .sheet {width:182mm;height:257mm;padding:14mm 17mm 16mm;position:relative;break-after:page;overflow:hidden}
 .sheet:last-child {break-after:auto}
-.sheet:nth-child(even) {padding-right:20mm;padding-left:14mm}
-.sheet:nth-child(odd) {padding-left:20mm;padding-right:14mm}
 .running,footer,.eyebrow,h1,h2,h3,.toc a,th,td,table {font-family:"Noto Sans CJK JP",sans-serif}
 .running {border-bottom:.3mm solid #8a3b2f;padding-bottom:2mm;margin-bottom:6mm;color:#7a3a2c;font-size:8pt;letter-spacing:.06em}
 footer {position:absolute;bottom:7mm;left:17mm;right:17mm;display:flex;justify-content:space-between;color:#5a646b;font-size:8pt}
