@@ -26,7 +26,7 @@ PAF 26.10 の画面は英語です。本書では、画面の名前やボタン�
 | | **Datasets** | PAF に付属するデータセットを取り込む画面 | 16 |
 | | **Observability** | オブザーバビリティ。会話のトレースを記録して見る | 33 |
 | | **MCP Servers** | MCP サーバーの登録 | 27 |
-| | **A2A** | A2A でつなぐ外部のエージェントの登録（**A2A Agents**） | 28 |
+| | **A2A** | A2A の画面（**A2A Agents**）。公開した受け手の API キーの発行と、外部のエージェントの登録（**External agents**） | 28 |
 | | **Agent Feedback** | 利用者が付けたフィードバックの一覧 | 22 |
 | **SEMANTIC LAYER TOOLS** | **Knowledge Workbench** | Business Knowledge Graph（業務知識のグラフ）を作り、評価して公開する | 20、21 |
 | | **Memory Workbench** | エージェントが保存した記憶を確かめる | 22 |
@@ -78,7 +78,7 @@ PAF 26.10 の画面は英語です。本書では、画面の名前やボタン�
 | 表示 | 出る画面 | 意味 | 章 |
 |---|---|---|---|
 | `connected` | **Data Sources**、**MCP Servers** の **Status** | 接続できている | 9、27 |
-| **Connected** | A2A の外部のエージェント、データソース | 接続できている。外部のエージェントは、この状態のときフローで使える | 26、28 |
+| **Connected** | A2A の外部のエージェント、データソース | 接続できている。公式ガイドによると、外部のエージェントは、この状態のときフローで使える | 26、公式ガイド |
 | `uploaded` | File source | ファイルを上げた。取り込みが終わったという意味ではない | 14 |
 | **Running**、**Completed** | **Ingestion Service** の **Status** | 取り込み中、取り込み済み | 10、14、15 |
 | **Active v1**、**Active v2** | **Ingestion Service** | 有効になっている取り込みの版 | 10、14、15 |
