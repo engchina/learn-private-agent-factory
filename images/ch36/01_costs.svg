@@ -16,8 +16,9 @@
     <text x="70" y="284" font-size="14" fill="#666666">E5.Flex 4 OCPU・32 GB、ブート 200 GB</text>
     <text x="50" y="320">Autonomous AI Database（PAFBOOK）</text>
     <text x="70" y="344" font-size="14" fill="#666666">2 ECPU、1 TB</text>
-    <text x="50" y="380">Oracle AI Data Platform（paf-book-aidp）</text>
-    <text x="50" y="420">MCP の入口の API Gateway</text>
+    <text x="50" y="374">Oracle AI Data Platform（paf-book-aidp）</text>
+    <text x="70" y="398" font-size="14" fill="#666666">AIDP 専用の vector DB（2 ECPU、1 TB）も</text>
+    <text x="50" y="434">MCP の入口の API Gateway</text>
     <text x="50" y="466" font-size="14" fill="#666666">ADB だけ残すときは Step 3</text>
   </g>
 
@@ -32,8 +33,6 @@
     <text x="455" y="224" font-size="14" fill="#666666">第11章。中のオブジェクトを先に消す</text>
     <text x="435" y="260">AIDP の Agent と計算資源</text>
     <text x="455" y="284" font-size="14" fill="#666666">第27章。スタックの外で作ったもの</text>
-    <text x="435" y="320">Email Delivery の承認済み送信者</text>
-    <text x="455" y="344" font-size="14" fill="#666666">第34章。SMTP の資格情報も消す</text>
   </g>
 
   <!-- group 3 -->
@@ -44,8 +43,8 @@
   <text x="985" y="153" text-anchor="middle" font-size="15" fill="#ffffff">呼び出しを止めればかからない</text>
   <g font-size="16" fill="#222222">
     <text x="820" y="200">OCI Generative AI の呼び出し</text>
-    <text x="840" y="224" font-size="14" fill="#666666">openai.gpt-oss-120b、cohere.embed-v4.0</text>
-    <text x="840" y="248" font-size="14" fill="#666666">（大阪、オンデマンド）</text>
+    <text x="840" y="224" font-size="14" fill="#666666">openai.gpt-oss-120b、cohere.embed-v4.0、</text>
+    <text x="840" y="248" font-size="14" fill="#666666">meta.llama-4-scout（大阪、オンデマンド）</text>
     <text x="820" y="290">PAF と Select AI が使う API キーを</text>
     <text x="820" y="316">Step 4 で消すと、これ以上は</text>
     <text x="820" y="342">呼ばれない</text>
@@ -54,6 +53,6 @@
   <!-- footer -->
   <rect x="30" y="510" width="1140" height="104" rx="10" fill="#f2f2f2" stroke="#999999" stroke-width="1"/>
   <text x="50" y="544" font-size="18" font-weight="bold" fill="#222222">費用はかからないが、残すと危ないもの（Step 4）</text>
-  <text x="50" y="576" font-size="16" fill="#222222">IAM のポリシー、API キー、OCR の Auth Token、アイデンティティ・ドメインのアプリと研修ユーザー、VCN、コンパートメント</text>
+  <text x="50" y="576" font-size="16" fill="#222222">IAM のポリシー、API キー、OCR の Auth Token、VCN、コンパートメント</text>
   <text x="50" y="602" font-size="16" fill="#222222">端末に置いた CA 証明書・秘密鍵の PEM・SSH の鍵・.paf ファイル・診断の ZIP</text>
 </svg>
