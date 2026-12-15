@@ -6,6 +6,8 @@ Oracle AI Database Private Agent Factory（以下 PAF）26.10 を、PAF に触�
 
 全36章と付録 A〜E の本文と図は、2026年12月に新しく作った環境（PAF 26.10.1.0.0）で操作して確かめました。用意できない社外サービスと、環境を壊す操作（SSO の切り替え、版の更新、片付け）は解説にしています。章立てと設計は [design/](design/README.md) に、前版（全36章）は [archive/v1/](archive/v1/README.md) にあります。
 
+教材の概要は、Qiita の紹介記事「[機器レンタルの窓口で学ぶ Oracle AI Database Private Agent Factory](https://qiita.com/engchina/items/67235938bb665f6f11ec)」にもまとめています。
+
 ## はじめに
 
 本書は、[no.1-production-ready-suite](https://github.com/engchina/no.1-production-ready-suite) の OCI Resource Manager のスタックで PAF の環境を新しく作るところから始めます。そのあと、架空の機器レンタル会社「あおばレンタル」の窓口を題材に、モデルとデータの接続、事前構築済みエージェント、Deep NL2SQL と業務知識、Agent Builder のフロー、MCP・A2A・DB Agent Engine・REST・Python SDK との連携、ユーザー管理と観測と保守までを、公式ガイド 26.10 の項目に沿ってひととおり扱います。
