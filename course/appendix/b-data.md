@@ -172,7 +172,7 @@ PAF の画面で作ったものは、依存の関係があるので、消す順�
 | 第18〜21章 | - | AI Knowledge Store `AobaKnowledge`、Database のソース `AobaOwner`、Table group `AobaBilling`、Business Knowledge Graph `AobaBilling`（第21章で公開） |
 | 第21・22章 | `AobaLedgerKG`、`AobaLedgerSQL`（第22章） | Memory Workbench の記憶「今月の売上」の数え方、Agent Feedback の記録1件（第22章） |
 | 第23〜26章 | 第23〜25章のカスタムフロー（受付フロー、`返却品の写真確認`、`REST API の練習` ほか）、`台帳の照会（Select AI）`（第26章） | 生成モデル `llama-4-scout-osaka`（第24章） |
-| 第27章 | `在庫と規約の問い合わせ（MCP）`、`窓口の案内（Suite 経由で AIDP）` | MCP Servers の `deepwiki`・`aoba-stock`・`suite-rag`・`suite-nl2sql`・`suite-agent`・`suite-agent-direct`、`/agentFactory/v1/certs` で足した Suite の CA 証明書 |
+| 第27章 | `在庫と規約の問い合わせ（MCP）`、`窓口の案内（Suite 経由で AIDP）`、`ファイル作成（Suite 経由）` | MCP Servers の `deepwiki`・`aoba-stock`・`suite-rag`・`suite-nl2sql`・`suite-agent`・`suite-agent-direct`、`/agentFactory/v1/certs` で足した Suite の CA 証明書 |
 | 第28〜31章 | `延長料計算`（A2A で公開）、`延長料計算 - Copy`（第29章、DB Agent Engine） | 延長料計算の A2A の API キー（第28章）、DB Agent Engine の実行先の設定（第29章）、Aoba Rules Assistant とサービス・アカウントの API キー（第31章） |
 | 第32・33章 | - | ローカルユーザー `madoguchi1@example.com`、グループ 窓口チーム とその共有、tracing tool `aoba-traces` |
 
